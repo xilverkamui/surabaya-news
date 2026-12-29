@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "mode": "poc_fixture_only",
+  "publisher_import_verified": false,
+  "publisher_publication_verified": false,
+  "last_run": null,
+  "fixture_guids": [
+    "urn:surabaya-news:poc:001:p1",
+    "urn:surabaya-news:poc:001:p2",
+    "urn:surabaya-news:poc:001:p4:2026-12-29"
+  ],
+  "recent_delivery_metadata": []
+}

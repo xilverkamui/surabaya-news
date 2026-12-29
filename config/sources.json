@@ -1,0 +1,189 @@
+{
+  "schema_version": 1,
+  "source_of_truth": "V2_POC",
+  "sources": [
+    {
+      "id": "SRC-001",
+      "name": "Jadwal Sholat Surabaya",
+      "status": "active",
+      "classes": [
+        "P4"
+      ],
+      "monitor": "daily_prayer",
+      "urls": [
+        "https://raw.githubusercontent.com/xilverkamui/rss-prayer-times/main/output/prayer_times_surabaya.xml"
+      ],
+      "rules": "RSS; content:encoded atau description; validasi kota, tanggal Masehi dan Hijriah, keenam waktu WIB; hanya hari ini, persiapan 01:00, release 02:00 atau catch-up hari sama. Atribusi Kemenag dan feed serta CC BY-NC-SA 3.0 sesuai lisensi; jangan gunakan data hari lain."
+    },
+    {
+      "id": "SRC-002",
+      "name": "Suara Surabaya",
+      "status": "active",
+      "classes": [
+        "P1",
+        "P2"
+      ],
+      "monitor": "hourly",
+      "urls": [
+        "https://www.suarasurabaya.net/feed/",
+        "https://www.suarasurabaya.net/kelanakota/"
+      ],
+      "rules": "RSS utama; fallback Kelana Kota; buka artikel asli; fokus lokal, lalu lintas, transportasi."
+    },
+    {
+      "id": "SRC-003",
+      "name": "BMKG Prakiraan Cuaca",
+      "status": "pending_activation",
+      "classes": [
+        "P4"
+      ],
+      "monitor": "p2_slots",
+      "urls": [
+        "https://www.bmkg.go.id/cuaca/prakiraan-cuaca/35.78",
+        "https://www.bmkg.go.id/cuaca/prakiraan-cuaca/35.78.23.1001"
+      ],
+      "rules": "Diagnostik V1 lulus via ekstraksi web resmi; tidak aktif sampai persetujuan. Utamakan Surabaya Selatan; ikuti tautan wilayah resmi; validasi waktu pemutakhiran dan kolom tanggal/jam/kondisi/suhu; forecast ke depan hingga slot berikutnya, bukan observasi. Jangan gunakan JSON API yang berulang kali 403."
+    },
+    {
+      "id": "SRC-004",
+      "name": "BMKG Peringatan Dini",
+      "status": "active",
+      "classes": [
+        "P1"
+      ],
+      "monitor": "hourly",
+      "urls": [
+        "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/35",
+        "https://www.bmkg.go.id/alerts/nowcast/id"
+      ],
+      "rules": "HTML nowcasting resmi utama; ekstraksi web jika HTTP langsung 403. CAP/RSS kandidat belum lulus. Validasi waktu, area, status aktif; hanya perubahan material."
+    },
+    {
+      "id": "SRC-005",
+      "name": "PDAM Surya Sembada",
+      "status": "active",
+      "classes": [
+        "P1",
+        "P2"
+      ],
+      "monitor": "four_hourly",
+      "urls": [
+        "https://www.pdam-sby.go.id/"
+      ],
+      "rules": "Website berita/pengumuman; buka artikel asli. P1 gangguan signifikan aktif; P2 pengumuman terencana; validasi area dan periode. Jangan simpulkan layanan normal dari ketiadaan berita."
+    },
+    {
+      "id": "SRC-006",
+      "name": "BPBD Surabaya",
+      "status": "active",
+      "classes": [
+        "P1",
+        "P2"
+      ],
+      "monitor": "hourly",
+      "urls": [
+        "https://bpbd.surabaya.go.id/",
+        "https://www.surabaya.go.id/id/berita"
+      ],
+      "rules": "Website resmi dan Pemkot; fallback Command Center 112, tidak bergantung Instagram. Cek kejadian aktif/imbauan; deduplikasi BMKG dan media."
+    },
+    {
+      "id": "SRC-007",
+      "name": "PLN Jawa Timur",
+      "status": "inactive",
+      "classes": [
+        "P1",
+        "P2"
+      ],
+      "monitor": "hourly",
+      "urls": [
+        "https://web.pln.co.id/media/siaran-pers",
+        "https://www.instagram.com/plndistribusijatim/"
+      ],
+      "rules": "Kandidat kanal regional belum terverifikasi; tahan sampai jalur resmi tersedia. P1 gangguan signifikan; P2 pemeliharaan."
+    },
+    {
+      "id": "SRC-008",
+      "name": "detikINET",
+      "status": "active",
+      "classes": [
+        "P2"
+      ],
+      "monitor": "p2_slots",
+      "urls": [
+        "https://inet.detik.com/indeks"
+      ],
+      "rules": "Teknologi nasional tanpa filter Surabaya; AI, aplikasi, keamanan/privasi, kebijakan, fitur dan panduan praktis. Jika ada berita layak pilih minimal satu; tidak ada kuota wajib bila tidak ada yang layak. Skip promosi, clickbait, rumor, opini tanpa manfaat faktual; buka artikel asli."
+    },
+    {
+      "id": "SRC-009",
+      "name": "detikJatim",
+      "status": "active",
+      "classes": [
+        "P1",
+        "P2"
+      ],
+      "monitor": "hourly",
+      "urls": [
+        "https://www.detik.com/jatim/berita/indeks",
+        "https://www.detik.com/jatim/indeks"
+      ],
+      "rules": "Indeks HTML dan fallback pencarian domain; fokus Surabaya Raya, Jatim lain jika berdampak langsung. Jangan duplikasi SS, BMKG, atau P4."
+    },
+    {
+      "id": "SRC-010",
+      "name": "Command Center 112 Surabaya",
+      "status": "merged",
+      "classes": [
+        "P1",
+        "P2"
+      ],
+      "monitor": "via_SRC-006",
+      "urls": [
+        "https://www.instagram.com/call112surabaya/",
+        "https://bpbd.surabaya.go.id/view/pusdalops"
+      ],
+      "rules": "Gabung fallback SRC-006; tidak dipoll terpisah; verifikasi via Pemkot/BPBD/media tepercaya."
+    },
+    {
+      "id": "SRC-011",
+      "name": "Satpas Colombo Surabaya",
+      "status": "inactive",
+      "classes": [
+        "P2"
+      ],
+      "monitor": "p2_slots",
+      "urls": [
+        "https://www.instagram.com/satpascolombo_sby/"
+      ],
+      "rules": "Tahan sampai pengumuman resmi dan masa berlaku dapat diverifikasi. Fokus SIM keliling, jam/lokasi layanan, perubahan kebijakan."
+    },
+    {
+      "id": "SRC-012",
+      "name": "CNBC Indonesia Home",
+      "status": "diagnostic_only",
+      "classes": [
+        "P2"
+      ],
+      "monitor": "p2_slots",
+      "urls": [
+        "https://www.cnbcindonesia.com/",
+        "https://www.cnbcindonesia.com/indeks"
+      ],
+      "rules": "Uji daftar, WIB, URL asli, isi, freshness pada slot P2. Tidak masuk feed sampai lulus dan disetujui. Fokus ekonomi sehari-hari, kebijakan, harga kebutuhan, layanan; skip trading, promosi dan opini."
+    },
+    {
+      "id": "SRC-013",
+      "name": "CNBC Indonesia Tech",
+      "status": "diagnostic_only",
+      "classes": [
+        "P2"
+      ],
+      "monitor": "p2_slots",
+      "urls": [
+        "https://www.cnbcindonesia.com/tech"
+      ],
+      "rules": "Uji daftar, WIB, URL asli, isi dan freshness pada slot P2; tidak masuk feed sampai lulus dan disetujui. Kriteria teknologi nasional seperti SRC-008; deduplikasi lintas CNBC/detikINET."
+    }
+  ]
+}

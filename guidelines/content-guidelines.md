@@ -1,0 +1,20 @@
+# Content guidelines
+
+**Status: Model visual Hybrid, rasio 1:1, tanpa hashtag, dan satu berita satu posting dikonfirmasi 28 Desember 2026. Desain brand dan implementasi masih menunggu review/uji.**
+## Ketentuan yang disepakati
+Bahasa Indonesia profesional, natural, ringkas. P1 urgent dipublikasikan segera; P2 Scheduled News (digest) dipilih dalam batch berkala tetapi setiap berita diterbitkan sebagai posting terpisah berupa ringkasan. Sertakan URL asli untuk tiap berita. Upayakan satu gambar relevan per posting. Model visual Hybrid, rasio 1:1, tanpa hashtag.
+## Format teks
+- P1 Urgent: judul spesifik; ringkasan fakta, area terdampak, waktu/perkembangan dan tindakan yang relevan bila terverifikasi; sumber dan URL asli.
+- P2 Scheduled News: satu posting per berita dalam batch, judul spesifik, ringkasan singkat, nama sumber dan URL artikel asli; terbitkan semua berita baru yang lolos kurasi dan deduplikasi, tanpa batas jumlah atau total kata per batch. Tidak diperlukan satu cover/digest gabungan. Panjang ringkasan per item sekitar 30–60 kata, fleksibel sesuai informasi penting.
+- P4 Daily Essentials: jadwal sholat menampilkan kota, tanggal Masehi dan Hijriah sesuai feed, Imsak, Subuh, Zuhur, Asar, Magrib, Isya, dan atribusi; pastikan kedua tanggal serta angka cocok dengan sumber; jangan menghitung sendiri tanggal Hijriah bila tidak tersedia. Untuk prakiraan cuaca, tuliskan periode mendatang, wilayah dan sumber resmi. Format P4 sholat wajib dapat dibaca langsung di Telegram tanpa membuka tautan: judul dan kota, tanggal Masehi, tanggal Hijriah, Imsak, Subuh, Zuhur, Asar, Magrib, Isya masing-masing di baris tersendiri dengan HH:MM WIB, dan atribusi sesuai lisensi. Link/preview GitHub bukan konten pengganti. Jika data tidak lengkap, tahan posting.
+## Sistem visual
+Gunakan model Hybrid: satu visual utama berbentuk 1:1 per posting. Untuk P1/P2, prioritaskan foto relevan dari artikel asli hanya jika hak penggunaan jelas dan boleh dipublikasikan ulang; jika tidak, gunakan template kategori orisinal atau link preview yang tersedia. Untuk jadwal sholat, kartu informasi dengan tanggal Masehi dan Hijriah serta waktu identik dengan caption, hanya bila dapat diverifikasi tepat. Untuk layanan publik, grafik/ikon kategori, bukan foto kejadian palsu. Hindari crop yang mengubah konteks foto.
+## Aturan gambar
+- Preferensi: gambar pendamping untuk setiap posting jika memungkinkan. Jika akses, izin, rendering, verifikasi angka, upload atau waktu menjadi kendala, fallback ke teks.
+- Gambar dari artikel asli dapat digunakan jika izin penggunaan jelas; cantumkan kredit sesuai izin. URL artikel tidak dengan sendirinya memberikan izin penggunaan foto. Jika tidak jelas, gunakan alternatif yang sah (template atau preview tautan).
+- Untuk efisiensi, rekomendasi sementara: template reusable; satu foto/ilustrasi tematik opsional. Jangan bergantung pada regenerasi AI tiap posting. Foto ilustrasi harus disebut sebagai ilustrasi jika ada risiko salah tafsir.
+- Uji ukuran, caption, tautan, unggahan dan keterbacaan Telegram sebelum mengaktifkan otomatisasi. Pertahankan teks penting dan URL di caption, bukan hanya gambar.
+## Keputusan terbuka
+Nama dan identitas brand, warna, tipografi, dan template detail.
+
+Untuk V2, caption lengkap ditulis ke description serta content:encoded; pilihan mapping Publer harus diuji. Semua publikasi melalui RSS; aturan publikasi langsung V1 tidak berlaku di POC.

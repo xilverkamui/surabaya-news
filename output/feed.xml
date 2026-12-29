@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Info Surabaya Terkini — POC TEST ONLY</title>
+    <link>https://github.com/xilverkamui/surabaya-news</link>
+    <description>Feed percobaan; tidak untuk publikasi produksi.</description>
+    <language>id-ID</language>
+    <lastBuildDate>Tue, 29 Dec 2026 14:02:00 +0700</lastBuildDate>
+    <atom:link href="https://raw.githubusercontent.com/xilverkamui/surabaya-news/main/output/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>[POC — CONTOH HISTORIS] Jadwal Sholat Kota Surabaya</title>
+      <link>https://github.com/xilverkamui/surabaya-news#p4-test</link>
+      <guid isPermaLink="false">urn:surabaya-news:poc:001:p4:2026-12-29</guid>
+      <pubDate>Tue, 29 Dec 2026 14:02:00 +0700</pubDate>
+      <category>P4</category>
+      <description>CONTOH HISTORIS — untuk uji format saja, bukan panduan waktu ibadah saat ini.
+Kota Surabaya
+29 Desember 2026
+20 Rajab 1448 H
+Imsak: 03:41 WIB
+Subuh: 03:51 WIB
+Zuhur: 11:34 WIB
+Asar: 15:01 WIB
+Magrib: 17:51 WIB
+Isya: 19:07 WIB
+Sumber: Kemenag melalui RSS jadwal sholat Surabaya (CC BY-NC-SA 3.0); contoh dari verifikasi V1.
+https://raw.githubusercontent.com/xilverkamui/rss-prayer-times/main/output/prayer_times_surabaya.xml</description>
+      <content:encoded><![CDATA[CONTOH HISTORIS — untuk uji format saja, bukan panduan waktu ibadah saat ini.<br/>
+Kota Surabaya<br/>
+29 Desember 2026<br/>
+20 Rajab 1448 H<br/>
+Imsak: 03:41 WIB<br/>
+Subuh: 03:51 WIB<br/>
+Zuhur: 11:34 WIB<br/>
+Asar: 15:01 WIB<br/>
+Magrib: 17:51 WIB<br/>
+Isya: 19:07 WIB<br/>
+Sumber: Kemenag melalui RSS jadwal sholat Surabaya (CC BY-NC-SA 3.0); contoh dari verifikasi V1.<br/>
+https://raw.githubusercontent.com/xilverkamui/rss-prayer-times/main/output/prayer_times_surabaya.xml]]></content:encoded>
+    </item>
+    <item>
+      <title>[POC — SIMULASI] Uji ringkasan berita terjadwal</title>
+      <link>https://github.com/xilverkamui/surabaya-news#p2-test</link>
+      <guid isPermaLink="false">urn:surabaya-news:poc:001:p2</guid>
+      <pubDate>Tue, 29 Dec 2026 14:01:00 +0700</pubDate>
+      <category>P2</category>
+      <description>SIMULASI TEKNIS — bukan berita nyata. Item terpisah ini digunakan untuk mengecek format ringkasan singkat, atribusi dan tautan, serta pemisahan antarposting ketika beberapa item masuk dalam satu RSS feed.
+Sumber: skenario uji internal; bukan berita.</description>
+      <content:encoded><![CDATA[SIMULASI TEKNIS — bukan berita nyata. Item terpisah ini digunakan untuk mengecek format ringkasan singkat, atribusi dan tautan, serta pemisahan antarposting ketika beberapa item masuk dalam satu RSS feed.<br/>
+Sumber: skenario uji internal; bukan berita.]]></content:encoded>
+    </item>
+    <item>
+      <title>[POC — SIMULASI] Uji format informasi mendesak</title>
+      <link>https://github.com/xilverkamui/surabaya-news#p1-test</link>
+      <guid isPermaLink="false">urn:surabaya-news:poc:001:p1</guid>
+      <pubDate>Tue, 29 Dec 2026 14:00:00 +0700</pubDate>
+      <category>P1</category>
+      <description>SIMULASI TEKNIS — bukan kejadian atau peringatan nyata. Item ini menguji apakah informasi mendesak bisa masuk RSS secara terpisah, apakah judul dan keterangan terbaca penuh, serta apakah Publer mengenali GUID yang konsisten.
+Sumber: skenario uji internal; bukan berita.</description>
+      <content:encoded><![CDATA[SIMULASI TEKNIS — bukan kejadian atau peringatan nyata. Item ini menguji apakah informasi mendesak bisa masuk RSS secara terpisah, apakah judul dan keterangan terbaca penuh, serta apakah Publer mengenali GUID yang konsisten.<br/>
+Sumber: skenario uji internal; bukan berita.]]></content:encoded>
+    </item>
+  </channel>
+</rss>

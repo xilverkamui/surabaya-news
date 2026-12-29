@@ -1,0 +1,81 @@
+{
+  "schema_version": 1,
+  "timezone": "Asia/Jakarta",
+  "mode": "poc_fixture_only",
+  "production_enabled": false,
+  "external_autopublish_authorized": false,
+  "trigger": "hourly",
+  "p1": {
+    "release": "immediately_after_verification_on_due_poll",
+    "max_age_hours": 24,
+    "require_active_if_alert": true
+  },
+  "p2": {
+    "slots": [
+      "04:00",
+      "08:00",
+      "12:00",
+      "16:00",
+      "20:00"
+    ],
+    "window": "since_previous_slot",
+    "max_items": null,
+    "max_total_words": null,
+    "summary_words": [
+      30,
+      60
+    ]
+  },
+  "p4": {
+    "prayer_prepare": "01:00",
+    "prayer_release": "02:00",
+    "same_day_catch_up": true,
+    "forecast_slots": [
+      "04:00",
+      "08:00",
+      "12:00",
+      "16:00",
+      "20:00"
+    ]
+  },
+  "monitor_groups": {
+    "hourly": "every hour",
+    "four_hourly": [
+      "00:00",
+      "04:00",
+      "08:00",
+      "12:00",
+      "16:00",
+      "20:00"
+    ],
+    "p2_slots": [
+      "04:00",
+      "08:00",
+      "12:00",
+      "16:00",
+      "20:00"
+    ],
+    "daily_prayer": [
+      "01:00",
+      "02:00",
+      "same_day_catch_up"
+    ]
+  },
+  "rss": {
+    "path": "output/feed.xml",
+    "url": "https://raw.githubusercontent.com/xilverkamui/surabaya-news/main/output/feed.xml",
+    "rolling_hours": 72,
+    "stable_guid": true
+  },
+  "publisher": {
+    "type": "publer_native_rss",
+    "initial_mode": "no_action",
+    "test_channel_required": true,
+    "target_seconds": 90,
+    "min_seconds": 60,
+    "max_target_seconds": 120
+  },
+  "diagnostic": {
+    "pending_activation_never_release": true
+  }
+}
