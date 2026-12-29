@@ -12,9 +12,9 @@
     {
       "id": "SRC-002",
       "status": "limited",
-      "last_checked_wib": "2026-12-29T17:23:23+07:00",
-      "note": "RSS tidak terbaca via ekstraksi web; Kelana Kota terbaca tetapi daftar lebih lama dari tautan berita terkini pada halaman artikel. Deduplikasi Polda dengan detikJatim; checkpoint ditahan.",
-      "origin": "V2_current_run"
+      "last_checked_wib": "2026-12-29T18:00:32+07:00",
+      "note": "Website-only disetujui pengguna; halaman Kelana Kota memuat berita bertanggal hingga 17:15 WIB, artikel penanganan banjir Sidoarjo 15:15 WIB terbaca dengan isi dan waktu sumber. Uji akses saja, bukan polling lengkap; checkpoint tidak dimajukan.",
+      "origin": "V2_website_access_check"
     },
     {
       "id": "SRC-003",

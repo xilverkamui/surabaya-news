@@ -25,10 +25,9 @@
       ],
       "monitor": "hourly",
       "urls": [
-        "https://www.suarasurabaya.net/feed/",
         "https://www.suarasurabaya.net/kelanakota/"
       ],
-      "rules": "RSS utama; fallback Kelana Kota; buka artikel asli; fokus lokal, lalu lintas, transportasi."
+      "rules": "Website Kelana Kota sebagai sumber utama dan satu-satunya jalur monitoring langsung; tanpa membaca RSS Suara Surabaya. Polling hourly; baca daftar dan waktu WIB, lanjutkan halaman/daftar lebih lama hingga mencakup jendela freshness yang berlaku. Jika daftar tidak lengkap atau snapshot usang, gunakan pencarian web domain suarasurabaya.net/kelanakota sebagai fallback, bukan RSS. Buka dan verifikasi artikel asli, waktu, lokasi, dampak; fokus lokal, lalu lintas dan transportasi. Deduplikasi lintas media; jangan majukan checkpoint bila cakupan belum terverifikasi."
     },
     {
       "id": "SRC-003",

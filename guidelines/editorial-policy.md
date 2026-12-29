@@ -2,7 +2,7 @@
 
 **Status: Kebijakan inti disetujui 28 Desember 2026; contoh penerapan dan empat klasifikasi didokumentasikan.**
 ## Prinsip yang telah disepakati
-Hybrid Curated News, multiwilayah dengan prioritas awal Surabaya Raya, untuk masyarakat lokal dan komuter. Pilar teknologi nasional detikINET dinilai berdasarkan manfaat praktis bagi pembaca Indonesia, tanpa persyaratan relevansi geografis Surabaya Raya; ikuti aturan per sumber dalam Source Registry. Tone profesional, natural, ringkas, dan brand anonim. Suara Surabaya menggunakan model Hybrid: P1 masuk RSS setelah verifikasi; P2 masuk RSS setelah verifikasi pada polling sumber, tanpa slot rilis, satu berita ringkas per posting. Wajib menyertakan URL artikel asli untuk setiap berita.
+Hybrid Curated News, multiwilayah dengan prioritas awal Surabaya Raya, untuk masyarakat lokal dan komuter. Pilar teknologi nasional detikINET dinilai berdasarkan manfaat praktis bagi pembaca Indonesia, tanpa persyaratan relevansi geografis Surabaya Raya; ikuti aturan per sumber dalam Source Registry. Tone profesional, natural, ringkas, dan brand anonim. Suara Surabaya dipantau langsung melalui website Kelana Kota (tanpa RSS sumber), menggunakan model Hybrid: P1 masuk RSS setelah verifikasi; P2 masuk RSS setelah verifikasi pada polling sumber, tanpa slot rilis, satu berita ringkas per posting. Wajib menyertakan URL artikel asli untuk setiap berita.
 ## Prinsip editorial
 - Utamakan manfaat dan dampak nyata bagi pembaca, terutama mobilitas, keselamatan, layanan publik, dan aktivitas sehari-hari; jangan menilai kelayakan dari viralitas semata.
 - Utamakan berita baru atau perkembangan material atas peristiwa lama. Bila tidak ada fakta baru, skip.
