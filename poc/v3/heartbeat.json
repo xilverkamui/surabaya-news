@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "repository": "xilverkamui/surabaya-news",
+  "branch": "poc/workspace-agent-v3",
+  "successful_runs": 0,
+  "manual_runs": 0,
+  "scheduled_runs": 0,
+  "last_run_wib": null,
+  "last_mode": null,
+  "parent_sha": null
+}
