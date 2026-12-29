@@ -12,9 +12,9 @@
     {
       "id": "SRC-002",
       "status": "limited",
-      "last_checked_wib": "2026-12-29T18:06:10+07:00",
-      "note": "Kelana Kota website terbaru memuat dan membuka artikel 15:15 WIB; berita perkembangan Sidoarjo masuk RSS. Artikel ekonomi 14:45 WIB muncul di daftar pencarian, halaman asli belum bisa dibuka; ditahan. Uji pemulihan bukan polling lengkap; checkpoint tidak dimajukan.",
-      "origin": "V2_manual_recovery"
+      "last_checked_wib": "2026-12-29T22:03:16+07:00",
+      "note": "Kelana Kota website and selected original articles opened; full pagination/freshness coverage incomplete.",
+      "origin": "V2_current_run"
     },
     {
       "id": "SRC-003",
@@ -26,9 +26,9 @@
     {
       "id": "SRC-004",
       "status": "ok",
-      "last_checked_wib": "2026-12-29T18:06:10+07:00",
-      "note": "BMKG resmi: pembaruan 17:05 WIB, periode 17:15–19:15 WIB, area berbeda; menggantikan alert 15:50 WIB, metadata lama dipertahankan.",
-      "origin": "V2_manual_recovery"
+      "last_checked_wib": "2026-12-29T22:03:16+07:00",
+      "note": "Official 20:10 WIB update expired 22:00 WIB; no active alert verified; prior expired alert removed.",
+      "origin": "V2_current_run"
     },
     {
       "id": "SRC-005",
@@ -40,9 +40,9 @@
     {
       "id": "SRC-006",
       "status": "limited",
-      "last_checked_wib": "2026-12-29T18:06:10+07:00",
-      "note": "Indeks Pemkot memuat snippet pemetaan titik rawan genangan, tetapi halaman artikel asli resmi tidak berhasil diverifikasi; kandidat ditahan, checkpoint tidak dimajukan.",
-      "origin": "V2_manual_recovery"
+      "last_checked_wib": "2026-12-29T22:03:16+07:00",
+      "note": "BPBD and Pemkot checked; original backwater article inaccessible, no current active incident verified.",
+      "origin": "V2_current_run"
     },
     {
       "id": "SRC-007",
@@ -54,15 +54,15 @@
     {
       "id": "SRC-008",
       "status": "limited",
-      "last_checked_wib": "2026-12-29T17:23:23+07:00",
-      "note": "Indeks terbaca tanpa waktu; artikel kandidat dibuka dan waktu WIB terverifikasi. Cakupan interval keseluruhan tidak dapat dipastikan; checkpoint ditahan.",
+      "last_checked_wib": "2026-12-29T22:03:16+07:00",
+      "note": "Index and original Komdigi 18:45 WIB checked; independently corroborated monitoring period; older Samsung candidate outside six-hour window; index coverage incomplete.",
       "origin": "V2_current_run"
     },
     {
       "id": "SRC-009",
       "status": "limited",
-      "last_checked_wib": "2026-12-29T17:23:23+07:00",
-      "note": "Dua indeks terbaca tetapi waktu relatif/daftar tidak konsisten; artikel asli bertanggal WIB diverifikasi, artikel lama/duplikat dilewati; checkpoint ditahan.",
+      "last_checked_wib": "2026-12-29T22:03:16+07:00",
+      "note": "Index and search checked; original 19:40 and 20:55 articles not accessible; withheld. No complete checkpoint.",
       "origin": "V2_current_run"
     },
     {
@@ -96,8 +96,8 @@
   ],
   "local_discovery": {
     "status": "limited",
-    "last_checked_wib": "2026-12-29T17:23:23+07:00",
+    "last_checked_wib": "2026-12-29T22:03:16+07:00",
     "origin": "V2_current_run",
-    "note": "Pencarian traffic, utilities, safety dan local_services; info gangguan lalu lintas/listrik/air tidak memiliki bukti terkini dan masa berlaku yang cukup. BMKG aktif terverifikasi melalui SRC-004; berita Damkar Sidoarjo berasal SRC-009. Cakupan tidak lengkap, checkpoint ditahan."
+    "note": "Traffic, utilities, safety and local services searches conducted; no active new disruption verified; coverage incomplete and checkpoint retained."
   }
 }

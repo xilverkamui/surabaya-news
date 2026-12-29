@@ -4,26 +4,29 @@
   "publisher_import_verified": false,
   "publisher_publication_verified": false,
   "last_run": {
-    "at_wib": "2026-12-29T18:06:10+07:00",
+    "started_at": "2026-12-29T22:01:57+07:00",
+    "at_wib": "2026-12-29T22:03:16+07:00",
     "mode": "live_rss",
-    "trigger": "user_requested_manual_recovery",
-    "result": "updated_feed",
-    "added": 2,
+    "trigger": "scheduled_hourly",
+    "slot_wib": "22:00",
+    "result": "prepared_feed_and_state",
+    "added": 1,
+    "removed_expired": 1,
+    "removed_superseded": 0,
     "removed_non_news": 0,
-    "removed_expired": 0,
-    "removed_superseded": 1,
     "total_items": 16,
     "categories": {
-      "P1": 1,
-      "P2": 14,
+      "P1": 0,
+      "P2": 15,
       "P4": 1
     },
     "added_categories": {
-      "P1": 1,
+      "P1": 0,
       "P2": 1,
       "P4": 0
     },
-    "note": "Recovered two independently reverified candidates from scheduled 18:00 WIB run. Two other candidates withheld due to official/original article verification limits. Not full polling; no checkpoint advanced; no external import/publication verified."
+    "coverage_complete": false,
+    "note": "Bounded verified subset; incomplete checkpoints retained. No external publication verification."
   },
   "recent_delivery_metadata": [
     {
@@ -145,8 +148,9 @@
       "category": "P1",
       "canonical_url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/35",
       "added_at": "2026-12-29T18:06:10+07:00",
-      "status": "in_rss_not_verified_imported",
-      "expires_at": "2026-12-29T19:15:00+07:00"
+      "status": "expired_removed_not_verified_imported",
+      "expires_at": "2026-12-29T19:15:00+07:00",
+      "removed_at": "2026-12-29T22:03:16+07:00"
     },
     {
       "guid": "urn:surabaya-news:ss:2026-12-29:mitigasi-banjir-anggaran-desa-sidoarjo",
@@ -154,6 +158,21 @@
       "canonical_url": "https://www.suarasurabaya.net/kelanakota/2026/subandi-libatkan-seluruh-kepala-desa-untuk-percepat-penanganan-banjir-di-sidoarjo/",
       "added_at": "2026-12-29T18:06:10+07:00",
       "status": "in_rss_not_verified_imported"
+    },
+    {
+      "guid": "urn:surabaya-news:detikinet:8818432",
+      "category": "P2",
+      "canonical_url": "https://inet.detik.com/law-and-policy/d-8818432/jelang-tahun-baru-komdigi-pastikan-akses-internet-tak-ngelag",
+      "added_at": "2026-12-29T22:03:16+07:00",
+      "status": "in_rss_not_verified_imported"
     }
-  ]
+  ],
+  "telegram_title_bold_test": {
+    "test_id": "telegram-title-bold-20261229",
+    "guid": "urn:surabaya-news:detikinet:8818432",
+    "plain_title": "Komdigi lanjutkan pemantauan jaringan internet hingga 6 Januari 2027",
+    "canonical_url": "https://inet.detik.com/law-and-policy/d-8818432/jelang-tahun-baru-komdigi-pastikan-akses-internet-tak-ngelag",
+    "applied_at_wib": "2026-12-29T22:03:16+07:00",
+    "verification_status": "pending"
+  }
 }
