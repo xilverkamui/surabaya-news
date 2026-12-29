@@ -5,8 +5,19 @@
     <link>https://github.com/xilverkamui/surabaya-news</link>
     <description>Feed percobaan; tidak untuk publikasi produksi.</description>
     <language>id-ID</language>
-    <lastBuildDate>Tue, 29 Dec 2026 14:02:00 +0700</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 14:27:43 +0700</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/xilverkamui/surabaya-news/main/output/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>[POC — SIMULASI] Uji update RSS terjadwal</title>
+      <link>https://github.com/xilverkamui/surabaya-news#p2-test</link>
+      <guid isPermaLink="false">urn:surabaya-news:poc:002:p2</guid>
+      <pubDate>Tue, 29 Dec 2026 14:27:43 +0700</pubDate>
+      <category>P2</category>
+      <description>SIMULASI TEKNIS — bukan berita nyata. Item ini dibuat melalui eksekusi uji Newsroom V2 untuk memeriksa apakah pembaruan RSS di GitHub dapat dibaca kembali, sementara identitas dan isi ketiga item sebelumnya tetap dipertahankan.
+Sumber: skenario uji internal; bukan berita.</description>
+      <content:encoded><![CDATA[SIMULASI TEKNIS — bukan berita nyata. Item ini dibuat melalui eksekusi uji Newsroom V2 untuk memeriksa apakah pembaruan RSS di GitHub dapat dibaca kembali, sementara identitas dan isi ketiga item sebelumnya tetap dipertahankan.<br/>
+Sumber: skenario uji internal; bukan berita.]]></content:encoded>
+    </item>
     <item>
       <title>[POC — CONTOH HISTORIS] Jadwal Sholat Kota Surabaya</title>
       <link>https://github.com/xilverkamui/surabaya-news#p4-test</link>
