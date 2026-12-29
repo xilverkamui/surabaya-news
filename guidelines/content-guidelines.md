@@ -17,4 +17,6 @@ Gunakan model Hybrid: satu visual utama berbentuk 1:1 per posting. Untuk P1/P2, 
 ## Keputusan terbuka
 Nama dan identitas brand, warna, tipografi, dan template detail.
 
-Untuk V2, caption lengkap ditulis ke description serta content:encoded; pilihan mapping Publer harus diuji. Semua publikasi melalui RSS; aturan publikasi langsung V1 tidak berlaku di POC.
+Untuk V2, caption lengkap ditulis ke description serta content:encoded; pilihan mapping Publer harus diuji. Semua publikasi melalui RSS; aturan publikasi langsung V1 tidak berlaku di V2.
+
+- Untuk gangguan lokal, sertakan waktu sumber (atau nyatakan jam tidak tercantum), area, dampak, status/masa berlaku dan alternatif/tindakan praktis bila terverifikasi. Jangan menyimpulkan kondisi normal dari tidak adanya laporan.

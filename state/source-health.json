@@ -1,97 +1,97 @@
 {
   "schema_version": 1,
-  "baseline": "Sanitized snapshot from V1 as of 2026-12-29 14:00 WIB; not a POC run",
+  "baseline": "Sanitized snapshot from V1 as of 2026-12-29 14:00 WIB; not a V2 verification",
   "sources": [
     {
       "id": "SRC-001",
       "status": "ok",
       "last_checked_wib": "2026-12-29T06:00:00+07:00",
       "note": "RSS 200, XML valid; tanggal dan enam jam lengkap. Uji format dan deduplikasi lintas format penting.",
-      "origin": "V1_baseline_not_POC_test"
+      "origin": "V1_baseline_not_V2_verified"
     },
     {
       "id": "SRC-002",
       "status": "ok",
       "last_checked_wib": "2026-12-29T14:00:00+07:00",
       "note": "RSS 200; fallback Kelana Kota terbaca.",
-      "origin": "V1_baseline_not_POC_test"
+      "origin": "V1_baseline_not_V2_verified"
     },
     {
       "id": "SRC-003",
       "status": "limited",
       "last_checked_wib": "2026-12-29T13:00:00+07:00",
       "note": "HTTP 403; ekstraksi web resmi lulus, cek snapshot usang; aktivasi pending.",
-      "origin": "V1_baseline_not_POC_test"
+      "origin": "V1_baseline_not_V2_verified"
     },
     {
       "id": "SRC-004",
       "status": "limited",
       "last_checked_wib": "2026-12-29T14:00:00+07:00",
       "note": "HTTP 403; ekstraksi web resmi berhasil.",
-      "origin": "V1_baseline_not_POC_test"
+      "origin": "V1_baseline_not_V2_verified"
     },
     {
       "id": "SRC-005",
       "status": "ok",
       "last_checked_wib": "2026-12-29T12:00:00+07:00",
       "note": "Website 200; tidak semua gangguan memiliki periode valid.",
-      "origin": "V1_baseline_not_POC_test"
+      "origin": "V1_baseline_not_V2_verified"
     },
     {
       "id": "SRC-006",
       "status": "limited",
       "last_checked_wib": "2026-12-29T14:00:00+07:00",
       "note": "Website 200; indeks terbatas, fallback berita Pemkot.",
-      "origin": "V1_baseline_not_POC_test"
+      "origin": "V1_baseline_not_V2_verified"
     },
     {
       "id": "SRC-007",
       "status": "error",
       "last_checked_wib": "2026-12-28T22:15:00+07:00",
       "note": "Instagram login; website 503; jalur regional belum terverifikasi.",
-      "origin": "V1_baseline_not_POC_test"
+      "origin": "V1_baseline_not_V2_verified"
     },
     {
       "id": "SRC-008",
       "status": "ok",
       "last_checked_wib": "2026-12-29T12:00:00+07:00",
       "note": "Indeks HTML 200; artikel terbaca.",
-      "origin": "V1_baseline_not_POC_test"
+      "origin": "V1_baseline_not_V2_verified"
     },
     {
       "id": "SRC-009",
       "status": "ok",
       "last_checked_wib": "2026-12-29T14:00:00+07:00",
       "note": "Indeks HTML 200; fallback artikel dapat dibaca.",
-      "origin": "V1_baseline_not_POC_test"
+      "origin": "V1_baseline_not_V2_verified"
     },
     {
       "id": "SRC-010",
       "status": "limited",
       "last_checked_wib": "2026-12-28T22:15:00+07:00",
       "note": "Instagram login; fallback SRC-006.",
-      "origin": "V1_baseline_not_POC_test"
+      "origin": "V1_baseline_not_V2_verified"
     },
     {
       "id": "SRC-011",
       "status": "limited",
       "last_checked_wib": "2026-12-28T22:15:00+07:00",
       "note": "Instagram login; website kandidat 404.",
-      "origin": "V1_baseline_not_POC_test"
+      "origin": "V1_baseline_not_V2_verified"
     },
     {
       "id": "SRC-012",
       "status": "untested",
       "last_checked_wib": null,
       "note": "Menunggu uji scheduled.",
-      "origin": "V1_baseline_not_POC_test"
+      "origin": "V1_baseline_not_V2_verified"
     },
     {
       "id": "SRC-013",
       "status": "untested",
       "last_checked_wib": null,
       "note": "Menunggu uji scheduled.",
-      "origin": "V1_baseline_not_POC_test"
+      "origin": "V1_baseline_not_V2_verified"
     }
   ]
 }

@@ -1,31 +1,14 @@
-# Surabaya News — Newsroom V2 POC
+# Surabaya News — Newsroom V2
 
-Repository khusus Info Surabaya Terkini: satu RSS editorial, LLM-agnostic, cloud-only. Status: **POC; tidak terhubung ke produksi.**
+Repository Info Surabaya Terkini: satu RSS editorial berita riil, LLM-agnostic, cloud-only. AI agent membaca konfigurasi main, mencari dan mengkurasi sumber, memvalidasi dan memperbarui XML. GitHub Raw berfungsi sebagai hosting; Publer native RSS adalah lapisan distribusi terpisah. Tidak membutuhkan PHP, GitHub Actions atau backend.
 
-AI agent membaca konfigurasi di branch main, mengkurasi sumber, memvalidasi dan memperbarui XML. GitHub Raw hanya hosting; Publer native RSS akan menjadi publisher setelah uji. Tidak membutuhkan PHP, GitHub Actions, atau backend.
+Feed: https://raw.githubusercontent.com/xilverkamui/surabaya-news/main/output/feed.xml
 
-Feed percobaan: https://raw.githubusercontent.com/xilverkamui/surabaya-news/main/output/feed.xml
+Mulai dari [AGENTS.md](AGENTS.md). Konfigurasi sumber, jadwal, aturan, prompt dan status ada di folder masing-masing. Status kesehatan awal merupakan snapshot V1, bukan hasil verifikasi terbaru V2. Status aktivasi sumber dan kesehatan terpisah.
 
-Mulai dari [AGENTS.md](AGENTS.md). Konfigurasi sumber, jadwal, aturan, prompt, dan status ada di folder masing-masing. Status kesehatan awal merupakan snapshot V1, bukan pengujian V2. Status aktivasi sumber dan status kesehatan terpisah.
-
-## Isolasi POC
-- Feed berisi fixture berlabel TEST/POC, bukan berita aktual. Jangan tautkan ke akun produksi. Mulai Publer dengan No Action. Publikasi hanya ke channel percobaan yang dikonfirmasi.
-- Semua file publik termasuk riwayat Git; jangan simpan token, akun pribadi, ID internal, log mentah, atau data sensitif. Rolling feed tidak menghapus riwayat commit. Tidak ada arsip berita terpisah.
-- Jadwal aktual dibuat di platform AI; config adalah kontrak portabel, bukan scheduler yang berjalan otomatis dengan sendirinya.
-
-## P1 test
-Simulasi format urgent, bukan peringatan nyata.
-
-## P2 test
-Simulasi format ringkasan, bukan berita nyata.
-
-## P4 test
-Contoh historis jadwal sholat untuk menguji caption lengkap. Bukan jadwal untuk digunakan saat ini.
-
-## POC checklist
-1. Validasi XML dan Raw URL.
-2. Publer No Action; cek tiga item dan teks lengkap.
-3. Jalankan task percobaan terpisah; ukur polling sejak commit.
-4. Pertahankan GUID/pubDate item lama, tambahkan satu item; periksa tidak ada duplikasi.
-5. Uji Auto-Post/Auto-Schedule, target jeda 90 detik (60–120 detik) dan format P4 pada channel test.
-6. Review hasil dan minta persetujuan migrasi. Jangan ubah V1.
+## Operasi
+- Scheduler V2 berjalan setiap jam; pencarian topik lokal melengkapi polling sumber aktif, bukan scheduler tambahan. P1 segera masuk RSS sesudah diverifikasi, P2 pada slot 04:00/08:00/12:00/16:00/20:00 WIB, P4 sesuai konfigurasi.
+- Feed rolling 72 jam sejak publikasi RSS awal; alert atau informasi bermasa berlaku yang jelas dikeluarkan lebih awal saat kedaluwarsa. GUID dan pubDate item yang dipertahankan tidak berubah. Metadata deduplikasi minimal tetap hingga 72 jam.
+- Hanya berita nyata, tanpa konten pengisi. Semua file dan riwayat Git bersifat publik; jangan simpan token, akun pribadi, log mentah atau data sensitif. Tidak ada arsip berita terpisah.
+- Jadwal aktual di platform AI; config merupakan kontrak portabel, bukan scheduler yang berjalan sendiri.
+- V1 dan Update Surabaya Raya tetap terpisah dan tidak diubah. Penulisan RSS V2 tidak memberi izin mengubah pengaturan Publer, mengaktifkan autopublish atau memposting langsung. Status import/publikasi perlu bukti terpisah.

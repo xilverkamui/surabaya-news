@@ -1,8 +1,7 @@
 {
   "schema_version": 1,
   "timezone": "Asia/Jakarta",
-  "mode": "poc_fixture_only",
-  "production_enabled": false,
+  "mode": "live_rss",
   "external_autopublish_authorized": false,
   "trigger": "hourly",
   "p1": {
@@ -65,7 +64,10 @@
     "path": "output/feed.xml",
     "url": "https://raw.githubusercontent.com/xilverkamui/surabaya-news/main/output/feed.xml",
     "rolling_hours": 72,
-    "stable_guid": true
+    "stable_guid": true,
+    "expire_time_bound_items": true,
+    "retention_basis": "original_pubDate",
+    "metadata_retention_hours": 72
   },
   "publisher": {
     "type": "publer_native_rss",
@@ -77,5 +79,12 @@
   },
   "diagnostic": {
     "pending_activation_never_release": true
+  },
+  "rss_generation_enabled": true,
+  "local_discovery": {
+    "monitor": "hourly",
+    "priority_lookback_hours": 6,
+    "source_rules": "config/sources.json#local_discovery",
+    "p2_release": "configured_slots_only"
   }
 }

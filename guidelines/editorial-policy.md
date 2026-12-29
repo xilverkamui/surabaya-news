@@ -24,4 +24,7 @@ Hybrid Curated News, multiwilayah dengan prioritas awal Surabaya Raya, untuk mas
 ## Keputusan yang perlu dikonfirmasi
 Rincian content pillars, topik yang dikecualikan, batas wilayah nasional/internasional, dan contoh ambang P1 lebih lanjut tetap dapat disempurnakan. Informasi dengan klaim material belum terverifikasi ditahan.
 
-Cakupan prioritas: Surabaya Selatan (Jambangan, Gunungsari, HR Muhammad, Wonokromo), lalu Surabaya lainnya, Sidoarjo, Gresik dan Mojokerto termasuk penghubung jalan, tol, rel. Status POC: aturan operasional ini untuk desain V2, bukan izin publikasi.
+Cakupan prioritas: Surabaya Selatan (Jambangan, Gunungsari, HR Muhammad, Wonokromo), lalu Surabaya lainnya, Sidoarjo, Gresik dan Mojokerto termasuk penghubung jalan, tol, rel. Aturan operasional ini berlaku untuk kurasi RSS V2, bukan izin mengubah distribusi eksternal.
+
+## Pencarian proaktif lokal
+Cari lalu lintas, gangguan tol/rel, event/demo berdampak mobilitas, listrik, air, bencana dan pemberitahuan layanan dengan topik dan area dalam config/sources.json. Prioritaskan temuan 6 jam terakhir; validasi waktu kejadian dan sumber, dampak yang masih berlaku serta URL asli. P1 maksimal 24 jam dan harus aktif; P2 tetap mengikuti window antar-slot. Pencarian tidak mengesampingkan aktivasi sumber atau verifikasi. Tidak ditemukan laporan bukan bukti kondisi normal; jangan buat item kosong.
