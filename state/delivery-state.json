@@ -4,18 +4,23 @@
   "publisher_import_verified": false,
   "publisher_publication_verified": false,
   "last_run": {
-    "at_wib": "2026-12-29T14:27:43+07:00",
-    "mode": "poc_fixture_only",
-    "trigger": "manual_run_now_inline",
-    "result": "generated_fixture",
-    "added": 1,
-    "total_items": 4,
+    "at_wib": "2026-12-29T14:42:23+07:00",
+    "mode": "poc_manual_live_sample",
+    "trigger": "user_requested_one_off",
+    "result": "generated_real_sample",
+    "added": 6,
+    "total_items": 10,
     "categories": {
+      "P1": 2,
+      "P2": 6,
+      "P4": 2
+    },
+    "live_categories": {
       "P1": 1,
-      "P2": 2,
+      "P2": 4,
       "P4": 1
     },
-    "test_guid": "urn:surabaya-news:poc:002:p2"
+    "note": "One-off POC sample outside P2 slots; scheduled configuration remains fixture-only. Existing fixtures preserved for dedupe probe. No publication."
   },
   "fixture_guids": [
     "urn:surabaya-news:poc:001:p1",
@@ -23,5 +28,48 @@
     "urn:surabaya-news:poc:001:p4:2026-12-29",
     "urn:surabaya-news:poc:002:p2"
   ],
-  "recent_delivery_metadata": []
+  "recent_delivery_metadata": [
+    {
+      "guid": "urn:surabaya-news:bmkg:nowcast:35:2026-12-29T13:10+07:00",
+      "category": "P1",
+      "canonical_url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/35",
+      "added_at": "2026-12-29T14:42:23+07:00",
+      "status": "in_poc_feed_not_verified_imported"
+    },
+    {
+      "guid": "urn:surabaya-news:ss:2026-12-29:mbg-higiene",
+      "category": "P2",
+      "canonical_url": "https://www.suarasurabaya.net/kelanakota/2026/jelang-2027-bgn-tutup-permanen-dapur-mbg-yang-tak-punya-sertifikat-higiene/",
+      "added_at": "2026-12-29T14:42:23+07:00",
+      "status": "in_poc_feed_not_verified_imported"
+    },
+    {
+      "guid": "urn:surabaya-news:ss:2026-12-29:aduan-perundungan",
+      "category": "P2",
+      "canonical_url": "https://www.suarasurabaya.net/kelanakota/2026/polda-jatim-terima-75-laporan-perundungan-sekolah-lewat-aplikasi-aduan/",
+      "added_at": "2026-12-29T14:42:23+07:00",
+      "status": "in_poc_feed_not_verified_imported"
+    },
+    {
+      "guid": "urn:surabaya-news:ss:2026-12-29:penanganan-banjir-sungai-buntung",
+      "category": "P2",
+      "canonical_url": "https://www.suarasurabaya.net/kelanakota/2026/kementerian-pu-turun-tangan-atasi-banjir-sidoarjo-sungai-buntung-jadi-prioritas/",
+      "added_at": "2026-12-29T14:42:23+07:00",
+      "status": "in_poc_feed_not_verified_imported"
+    },
+    {
+      "guid": "urn:surabaya-news:detikinet:8817243",
+      "category": "P2",
+      "canonical_url": "https://inet.detik.com/security/d-8817243/liburan-nataru-hati-hati-pakai-wifi-gratis-di-tempat-umum",
+      "added_at": "2026-12-29T14:42:23+07:00",
+      "status": "in_poc_feed_not_verified_imported"
+    },
+    {
+      "guid": "jadwal-sholat-surabaya-2026-12-29",
+      "category": "P4",
+      "canonical_url": "https://github.com/xilverkamui/rss-prayer-times#2026-12-29",
+      "added_at": "2026-12-29T14:42:23+07:00",
+      "status": "in_poc_feed_not_verified_imported"
+    }
+  ]
 }

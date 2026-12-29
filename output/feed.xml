@@ -3,10 +3,118 @@
   <channel>
     <title>Info Surabaya Terkini — POC TEST ONLY</title>
     <link>https://github.com/xilverkamui/surabaya-news</link>
-    <description>Feed percobaan; tidak untuk publikasi produksi.</description>
+    <description>Feed percobaan berisi berita riil terkurasi dan simulasi berlabel; tidak untuk publikasi produksi.</description>
     <language>id-ID</language>
-    <lastBuildDate>Tue, 29 Dec 2026 14:27:43 +0700</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 14:42:23 +0700</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/xilverkamui/surabaya-news/main/output/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>BMKG: Potensi hujan lebat Surabaya dan Sidoarjo hingga 16.20 WIB</title>
+      <link>https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/35</link>
+      <guid isPermaLink="false">urn:surabaya-news:bmkg:nowcast:35:2026-12-29T13:10+07:00</guid>
+      <pubDate>Tue, 29 Dec 2026 14:42:23 +0700</pubDate>
+      <category>P1</category>
+      <description>BMKG memperingatkan potensi hujan sedang hingga lebat, petir dan angin kencang pada 29 Desember pukul 13.20–16.20 WIB. Pakal, Prambon, Krian dan Sukodono termasuk wilayah awal; kondisi berpotensi meluas ke Jambangan, Wonokromo, Waru dan kawasan lain di Surabaya Raya. Waspadai perubahan cuaca saat bepergian.
+Sumber: BMKG
+Waktu sumber: 29 Desember 2026, 13.10 WIB
+https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/35</description>
+      <content:encoded><![CDATA[BMKG memperingatkan potensi hujan sedang hingga lebat, petir dan angin kencang pada 29 Desember pukul 13.20–16.20 WIB. Pakal, Prambon, Krian dan Sukodono termasuk wilayah awal; kondisi berpotensi meluas ke Jambangan, Wonokromo, Waru dan kawasan lain di Surabaya Raya. Waspadai perubahan cuaca saat bepergian.<br/>
+Sumber: BMKG<br/>
+Waktu sumber: 29 Desember 2026, 13.10 WIB<br/>
+https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/35]]></content:encoded>
+    </item>
+    <item>
+      <title>BGN perketat syarat kebersihan dapur MBG menjelang 2027</title>
+      <link>https://www.suarasurabaya.net/kelanakota/2026/jelang-2027-bgn-tutup-permanen-dapur-mbg-yang-tak-punya-sertifikat-higiene/</link>
+      <guid isPermaLink="false">urn:surabaya-news:ss:2026-12-29:mbg-higiene</guid>
+      <pubDate>Tue, 29 Dec 2026 14:42:23 +0700</pubDate>
+      <category>P2</category>
+      <description>Badan Gizi Nasional menegaskan dapur Makan Bergizi Gratis yang belum memiliki Sertifikat Laik Higiene Sanitasi akan ditutup permanen. Langkah ini ditujukan untuk memperkuat keamanan pangan. Masyarakat juga diminta ikut melaporkan kondisi dapur yang berpotensi mencemari makanan.
+Sumber: Suara Surabaya
+Waktu sumber: 29 Desember 2026, 14.00 WIB
+https://www.suarasurabaya.net/kelanakota/2026/jelang-2027-bgn-tutup-permanen-dapur-mbg-yang-tak-punya-sertifikat-higiene/</description>
+      <content:encoded><![CDATA[Badan Gizi Nasional menegaskan dapur Makan Bergizi Gratis yang belum memiliki Sertifikat Laik Higiene Sanitasi akan ditutup permanen. Langkah ini ditujukan untuk memperkuat keamanan pangan. Masyarakat juga diminta ikut melaporkan kondisi dapur yang berpotensi mencemari makanan.<br/>
+Sumber: Suara Surabaya<br/>
+Waktu sumber: 29 Desember 2026, 14.00 WIB<br/>
+https://www.suarasurabaya.net/kelanakota/2026/jelang-2027-bgn-tutup-permanen-dapur-mbg-yang-tak-punya-sertifikat-higiene/]]></content:encoded>
+    </item>
+    <item>
+      <title>Kanal aduan perundungan sekolah Polda Jatim menerima 75 laporan</title>
+      <link>https://www.suarasurabaya.net/kelanakota/2026/polda-jatim-terima-75-laporan-perundungan-sekolah-lewat-aplikasi-aduan/</link>
+      <guid isPermaLink="false">urn:surabaya-news:ss:2026-12-29:aduan-perundungan</guid>
+      <pubDate>Tue, 29 Dec 2026 14:42:23 +0700</pubDate>
+      <category>P2</category>
+      <description>Polda Jawa Timur menyatakan telah menerima 75 aduan dugaan perundungan sekolah melalui kanal Polisi Peduli Perundungan yang diluncurkan awal Desember di Surabaya. Sebanyak 70 laporan dinyatakan selesai dan lima masih ditangani. Penyelesaian mencakup proses hukum, mediasi maupun tindak lanjut pihak sekolah.
+Sumber: Suara Surabaya
+Waktu sumber: 29 Desember 2026, 13.40 WIB
+https://www.suarasurabaya.net/kelanakota/2026/polda-jatim-terima-75-laporan-perundungan-sekolah-lewat-aplikasi-aduan/</description>
+      <content:encoded><![CDATA[Polda Jawa Timur menyatakan telah menerima 75 aduan dugaan perundungan sekolah melalui kanal Polisi Peduli Perundungan yang diluncurkan awal Desember di Surabaya. Sebanyak 70 laporan dinyatakan selesai dan lima masih ditangani. Penyelesaian mencakup proses hukum, mediasi maupun tindak lanjut pihak sekolah.<br/>
+Sumber: Suara Surabaya<br/>
+Waktu sumber: 29 Desember 2026, 13.40 WIB<br/>
+https://www.suarasurabaya.net/kelanakota/2026/polda-jatim-terima-75-laporan-perundungan-sekolah-lewat-aplikasi-aduan/]]></content:encoded>
+    </item>
+    <item>
+      <title>Penanganan banjir Sidoarjo: pengerukan Sungai Buntung diprioritaskan</title>
+      <link>https://www.suarasurabaya.net/kelanakota/2026/kementerian-pu-turun-tangan-atasi-banjir-sidoarjo-sungai-buntung-jadi-prioritas/</link>
+      <guid isPermaLink="false">urn:surabaya-news:ss:2026-12-29:penanganan-banjir-sungai-buntung</guid>
+      <pubDate>Tue, 29 Dec 2026 14:42:23 +0700</pubDate>
+      <category>P2</category>
+      <description>Kementerian PU meminta pengerahan alat berat ke Sungai Buntung untuk membersihkan endapan dan eceng gondok yang menghambat aliran. Pemprov Jatim juga menyiapkan rencana pemompaan serta berkoordinasi dengan Pemkot Surabaya. Informasi ini merupakan perkembangan penanganan, bukan konfirmasi genangan aktif saat ini.
+Sumber: Suara Surabaya
+Waktu sumber: 29 Desember 2026, 10.29 WIB
+https://www.suarasurabaya.net/kelanakota/2026/kementerian-pu-turun-tangan-atasi-banjir-sidoarjo-sungai-buntung-jadi-prioritas/</description>
+      <content:encoded><![CDATA[Kementerian PU meminta pengerahan alat berat ke Sungai Buntung untuk membersihkan endapan dan eceng gondok yang menghambat aliran. Pemprov Jatim juga menyiapkan rencana pemompaan serta berkoordinasi dengan Pemkot Surabaya. Informasi ini merupakan perkembangan penanganan, bukan konfirmasi genangan aktif saat ini.<br/>
+Sumber: Suara Surabaya<br/>
+Waktu sumber: 29 Desember 2026, 10.29 WIB<br/>
+https://www.suarasurabaya.net/kelanakota/2026/kementerian-pu-turun-tangan-atasi-banjir-sidoarjo-sungai-buntung-jadi-prioritas/]]></content:encoded>
+    </item>
+    <item>
+      <title>BSSN ingatkan risiko WiFi publik selama liburan akhir tahun</title>
+      <link>https://inet.detik.com/security/d-8817243/liburan-nataru-hati-hati-pakai-wifi-gratis-di-tempat-umum</link>
+      <guid isPermaLink="false">urn:surabaya-news:detikinet:8817243</guid>
+      <pubDate>Tue, 29 Dec 2026 14:42:23 +0700</pubDate>
+      <category>P2</category>
+      <description>Selama perjalanan liburan, BSSN mengimbau pengguna memanfaatkan jaringan WiFi resmi di bandara, hotel atau stasiun. Hindari transaksi serta akses informasi sensitif melalui koneksi publik, jangan membuka tautan mencurigakan, dan nonaktifkan WiFi setelah selesai. Gunakan kanal resmi saat membeli tiket perjalanan.
+Sumber: detikINET (mengutip BSSN)
+Waktu sumber: 28 Desember 2026, 17.47 WIB
+https://inet.detik.com/security/d-8817243/liburan-nataru-hati-hati-pakai-wifi-gratis-di-tempat-umum</description>
+      <content:encoded><![CDATA[Selama perjalanan liburan, BSSN mengimbau pengguna memanfaatkan jaringan WiFi resmi di bandara, hotel atau stasiun. Hindari transaksi serta akses informasi sensitif melalui koneksi publik, jangan membuka tautan mencurigakan, dan nonaktifkan WiFi setelah selesai. Gunakan kanal resmi saat membeli tiket perjalanan.<br/>
+Sumber: detikINET (mengutip BSSN)<br/>
+Waktu sumber: 28 Desember 2026, 17.47 WIB<br/>
+https://inet.detik.com/security/d-8817243/liburan-nataru-hati-hati-pakai-wifi-gratis-di-tempat-umum]]></content:encoded>
+    </item>
+    <item>
+      <title>Jadwal Sholat Kota Surabaya — Selasa, 29 Desember 2026</title>
+      <link>https://github.com/xilverkamui/rss-prayer-times#2026-12-29</link>
+      <guid isPermaLink="false">jadwal-sholat-surabaya-2026-12-29</guid>
+      <pubDate>Tue, 29 Dec 2026 14:42:23 +0700</pubDate>
+      <category>P4</category>
+      <description>Kota Surabaya
+Selasa, 29 Desember 2026
+20 Rajab 1448 H
+Imsak: 03:41 WIB
+Subuh: 03:51 WIB
+Zuhur: 11:34 WIB
+Asar: 15:01 WIB
+Magrib: 17:51 WIB
+Isya: 19:07 WIB
+Sumber: Kemenag melalui RSS Jadwal Sholat Surabaya (CC BY-NC-SA 3.0)
+Waktu sumber: 29 Desember 2026, 04.36 WIB
+https://github.com/xilverkamui/rss-prayer-times#2026-12-29
+Lisensi: https://creativecommons.org/licenses/by-nc-sa/3.0/</description>
+      <content:encoded><![CDATA[Kota Surabaya<br/>
+Selasa, 29 Desember 2026<br/>
+20 Rajab 1448 H<br/>
+Imsak: 03:41 WIB<br/>
+Subuh: 03:51 WIB<br/>
+Zuhur: 11:34 WIB<br/>
+Asar: 15:01 WIB<br/>
+Magrib: 17:51 WIB<br/>
+Isya: 19:07 WIB<br/>
+Sumber: Kemenag melalui RSS Jadwal Sholat Surabaya (CC BY-NC-SA 3.0)<br/>
+Waktu sumber: 29 Desember 2026, 04.36 WIB<br/>
+https://github.com/xilverkamui/rss-prayer-times#2026-12-29<br/>
+Lisensi: https://creativecommons.org/licenses/by-nc-sa/3.0/]]></content:encoded>
+    </item>
     <item>
       <title>[POC — SIMULASI] Uji update RSS terjadwal</title>
       <link>https://github.com/xilverkamui/surabaya-news#p2-test</link>
