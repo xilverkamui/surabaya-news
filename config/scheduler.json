@@ -10,20 +10,16 @@
     "require_active_if_alert": true
   },
   "p2": {
-    "slots": [
-      "04:00",
-      "08:00",
-      "12:00",
-      "16:00",
-      "20:00"
-    ],
-    "window": "since_previous_slot",
+    "window": "new_since_last_successful_eligible_poll_with_24h_max_age",
     "max_items": null,
     "max_total_words": null,
     "summary_words": [
       30,
       60
-    ]
+    ],
+    "release": "immediately_after_verification_on_due_poll",
+    "max_age_hours": 24,
+    "initial_or_unverified_poll_lookback_hours": 6
   },
   "p4": {
     "prayer_prepare": "01:00",
@@ -47,17 +43,24 @@
       "16:00",
       "20:00"
     ],
-    "p2_slots": [
+    "daily_prayer": [
+      "01:00",
+      "02:00",
+      "same_day_catch_up"
+    ],
+    "forecast_slots": [
       "04:00",
       "08:00",
       "12:00",
       "16:00",
       "20:00"
     ],
-    "daily_prayer": [
-      "01:00",
-      "02:00",
-      "same_day_catch_up"
+    "diagnostic_slots": [
+      "04:00",
+      "08:00",
+      "12:00",
+      "16:00",
+      "20:00"
     ]
   },
   "rss": {
@@ -85,6 +88,6 @@
     "monitor": "hourly",
     "priority_lookback_hours": 6,
     "source_rules": "config/sources.json#local_discovery",
-    "p2_release": "configured_slots_only"
+    "p2_release": "immediately_after_verification_on_due_poll"
   }
 }

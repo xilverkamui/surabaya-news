@@ -7,7 +7,7 @@ Feed: https://raw.githubusercontent.com/xilverkamui/surabaya-news/main/output/fe
 Mulai dari [AGENTS.md](AGENTS.md). Konfigurasi sumber, jadwal, aturan, prompt dan status ada di folder masing-masing. Status kesehatan awal merupakan snapshot V1, bukan hasil verifikasi terbaru V2. Status aktivasi sumber dan kesehatan terpisah.
 
 ## Operasi
-- Scheduler V2 berjalan setiap jam; pencarian topik lokal melengkapi polling sumber aktif, bukan scheduler tambahan. P1 segera masuk RSS sesudah diverifikasi, P2 pada slot 04:00/08:00/12:00/16:00/20:00 WIB, P4 sesuai konfigurasi.
+- Scheduler V2 berjalan setiap jam; pencarian topik lokal melengkapi polling sumber aktif, bukan scheduler tambahan. P1 dan P2 masuk RSS pada polling yang memenuhi jadwal sumber, segera setelah diverifikasi tanpa slot rilis atau kuota P2. P4 sholat 02:00 WIB; P4 prakiraan BMKG aktif pada 04:00/08:00/12:00/16:00/20:00 WIB.
 - Feed rolling 72 jam sejak publikasi RSS awal; alert atau informasi bermasa berlaku yang jelas dikeluarkan lebih awal saat kedaluwarsa. GUID dan pubDate item yang dipertahankan tidak berubah. Metadata deduplikasi minimal tetap hingga 72 jam.
 - Hanya berita nyata, tanpa konten pengisi. Semua file dan riwayat Git bersifat publik; jangan simpan token, akun pribadi, log mentah atau data sensitif. Tidak ada arsip berita terpisah.
 - Jadwal aktual di platform AI; config merupakan kontrak portabel, bukan scheduler yang berjalan sendiri.

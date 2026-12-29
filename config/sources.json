@@ -33,16 +33,16 @@
     {
       "id": "SRC-003",
       "name": "BMKG Prakiraan Cuaca",
-      "status": "pending_activation",
+      "status": "active",
       "classes": [
         "P4"
       ],
-      "monitor": "p2_slots",
+      "monitor": "forecast_slots",
       "urls": [
         "https://www.bmkg.go.id/cuaca/prakiraan-cuaca/35.78",
         "https://www.bmkg.go.id/cuaca/prakiraan-cuaca/35.78.23.1001"
       ],
-      "rules": "Diagnostik V1 lulus via ekstraksi web resmi; tidak aktif sampai persetujuan. Utamakan Surabaya Selatan; ikuti tautan wilayah resmi; validasi waktu pemutakhiran dan kolom tanggal/jam/kondisi/suhu; forecast ke depan hingga slot berikutnya, bukan observasi. Jangan gunakan JSON API yang berulang kali 403."
+      "rules": "Aktivasi disetujui pengguna 29 Desember 2026; P4 pada 04:00, 08:00, 12:00, 16:00, 20:00 WIB. Website resmi BMKG melalui ekstraksi web; utamakan Surabaya Selatan, ikuti tautan wilayah resmi; validasi wilayah, waktu pemutakhiran, tanggal/jam, kondisi dan suhu pada kolom yang sama. Hanya prakiraan mendatang hingga slot prakiraan berikutnya (20:00 sampai 04:00 esok); jika data tidak lengkap/aktual atau periode tidak dapat diverifikasi, skip dan catat keterbatasan. Jangan gunakan observasi lampau, jangan menebak kode wilayah, jangan gunakan JSON API yang berulang kali 403. Satu item per area+slot WIB, GUID stabil, expires_at pada akhir periode prakiraan; tidak menggandakan item kecuali koreksi material yang jelas."
     },
     {
       "id": "SRC-004",
@@ -109,11 +109,11 @@
       "classes": [
         "P2"
       ],
-      "monitor": "p2_slots",
+      "monitor": "hourly",
       "urls": [
         "https://inet.detik.com/indeks"
       ],
-      "rules": "Teknologi nasional tanpa filter Surabaya; AI, aplikasi, keamanan/privasi, kebijakan, fitur dan panduan praktis. Jika ada berita layak pilih minimal satu; tidak ada kuota wajib bila tidak ada yang layak. Skip promosi, clickbait, rumor, opini tanpa manfaat faktual; buka artikel asli."
+      "rules": "Teknologi nasional tanpa filter Surabaya; AI, aplikasi, keamanan/privasi, kebijakan, fitur dan panduan praktis. Masukkan seluruh berita baru yang layak dan unik ke RSS segera pada polling hourly; tanpa kuota minimum/maksimum. Skip promosi, clickbait, rumor, opini tanpa manfaat faktual; buka artikel asli."
     },
     {
       "id": "SRC-009",
@@ -152,7 +152,7 @@
       "classes": [
         "P2"
       ],
-      "monitor": "p2_slots",
+      "monitor": "hourly",
       "urls": [
         "https://www.instagram.com/satpascolombo_sby/"
       ],
@@ -165,12 +165,12 @@
       "classes": [
         "P2"
       ],
-      "monitor": "p2_slots",
+      "monitor": "diagnostic_slots",
       "urls": [
         "https://www.cnbcindonesia.com/",
         "https://www.cnbcindonesia.com/indeks"
       ],
-      "rules": "Uji daftar, WIB, URL asli, isi, freshness pada slot P2. Tidak masuk feed sampai lulus dan disetujui. Fokus ekonomi sehari-hari, kebijakan, harga kebutuhan, layanan; skip trading, promosi dan opini."
+      "rules": "Uji daftar, WIB, URL asli, isi, freshness pada slot diagnostik berikutnya; catat hasil konklusif satu kali dan hentikan diagnostik berulang jika sudah konklusif. Tidak masuk feed sampai lulus dan disetujui. Fokus ekonomi sehari-hari, kebijakan, harga kebutuhan, layanan; skip trading, promosi dan opini."
     },
     {
       "id": "SRC-013",
@@ -179,17 +179,17 @@
       "classes": [
         "P2"
       ],
-      "monitor": "p2_slots",
+      "monitor": "diagnostic_slots",
       "urls": [
         "https://www.cnbcindonesia.com/tech"
       ],
-      "rules": "Uji daftar, WIB, URL asli, isi dan freshness pada slot P2; tidak masuk feed sampai lulus dan disetujui. Kriteria teknologi nasional seperti SRC-008; deduplikasi lintas CNBC/detikINET."
+      "rules": "Uji daftar, WIB, URL asli, isi dan freshness pada slot diagnostik berikutnya; catat hasil konklusif satu kali dan hentikan diagnostik berulang jika sudah konklusif; tidak masuk feed sampai lulus dan disetujui. Kriteria teknologi nasional seperti SRC-008; deduplikasi lintas CNBC/detikINET."
     }
   ],
   "local_discovery": {
     "enabled": true,
     "monitor": "hourly",
-    "purpose": "Pencarian web proaktif untuk informasi praktis yang tidak muncul pada indeks/RSS; tetap gunakan klasifikasi dan slot V2.",
+    "purpose": "Pencarian web proaktif untuk informasi praktis yang tidak muncul pada indeks/RSS; tetap gunakan klasifikasi dan aturan rilis V2.",
     "areas_priority": [
       "Surabaya Selatan: Jambangan, Gunungsari, HR Muhammad, Wonokromo",
       "Surabaya lainnya",
@@ -248,11 +248,11 @@
       }
     ],
     "rules": [
-      "Setiap run cari topik dalam area prioritas; prioritaskan informasi 6 jam terakhir, informasi lebih lama hanya jika dampak masih terverifikasi dan sesuai batas P1/P2 (jangan backfill P2 di luar window).",
+      "Setiap run cari topik dalam area prioritas; prioritaskan informasi 6 jam terakhir, informasi lebih lama hanya jika dampak masih terverifikasi dan sesuai batas usia dan freshness P1/P2; jangan backfill berita lama yang tidak lagi relevan.",
       "Cari sumber primer yang dapat dibuka dan media lokal aktif SRC-002/SRC-009; buka halaman asli, verifikasi waktu, lokasi, status, dampak dan periode. Sumber resmi yang ditemukan dapat dipakai untuk corroboration; kandidat dari luar registry tidak otomatis menjadi sumber publikasi reguler. Berita layanan PLN dapat masuk melalui sumber aktif yang mengutip pengumuman resmi terverifikasi meski SRC-007 belum aktif polling langsung.",
       "Jangan publish rumor/UGC tanpa verifikasi independen, snippet pencarian, observasi cuaca lampau sebagai forecast, atau klaim normal/lancar bila data kosong. Catat keterbatasan akses; skip kategori kosong.",
-      "P1 hanya saat dampak signifikan, aktif, terverifikasi; P2 berita baru nonmendesak pada slot; jangan duplikasi lintas pencarian dan polling. Jangan mengaktifkan SRC-003/007/011/012/013 melalui pencarian; prakiraan hanya melalui sumber P4 setelah aktivasi disetujui.",
-      "Fokus 04:00 antisipasi hari ini; 08:00 jam berangkat; 12:00 perkembangan siang; 16:00 jam pulang; 20:00 dampak hingga besok. Di luar slot tetap monitor P1. Fokus bukan kuota atau posting rangkuman."
+      "P1 hanya saat dampak signifikan, aktif, terverifikasi; P2 berita baru nonmendesak masuk pada polling setelah verifikasi tanpa menunggu slot; jangan duplikasi lintas pencarian dan polling. Jangan mengaktifkan SRC-007/011/012/013 melalui pencarian; prakiraan hanya melalui SRC-003 P4 pada slot prakiraan.",
+      "Fokus 04:00 antisipasi hari ini; 08:00 jam berangkat; 12:00 perkembangan siang; 16:00 jam pulang; 20:00 dampak hingga besok. Di jam lainnya tetap monitor P1/P2. Fokus bukan batas waktu rilis, kuota atau posting rangkuman."
     ]
   }
 }
