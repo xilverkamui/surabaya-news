@@ -5,43 +5,43 @@
     {
       "id": "SRC-001",
       "status": "ok",
-      "last_checked_wib": "2026-12-29T17:23:23+07:00",
-      "note": "GitHub Raw terbaca; tanggal Masehi/Hijriah dan enam waktu 29 Desember cocok dengan item yang sudah ada; tidak duplikasi.",
+      "last_checked_wib": "2026-12-30T04:51:33+07:00",
+      "note": "Official source RSS verified for 30 Dec: Gregorian/Hijri dates and all six times.",
       "origin": "V2_current_run"
     },
     {
       "id": "SRC-002",
       "status": "limited",
-      "last_checked_wib": "2026-12-29T22:03:16+07:00",
-      "note": "Kelana Kota website and selected original articles opened; full pagination/freshness coverage incomplete.",
+      "last_checked_wib": "2026-12-30T04:51:33+07:00",
+      "note": "Kelana Kota and selected originals opened; latest eligible window/coverage not fully established.",
       "origin": "V2_current_run"
     },
     {
       "id": "SRC-003",
       "status": "limited",
-      "last_checked_wib": "2026-12-29T13:00:00+07:00",
-      "note": "HTTP 403; ekstraksi web resmi lulus, cek snapshot usang; aktivasi pending.",
-      "origin": "V1_baseline_not_V2_verified"
+      "last_checked_wib": "2026-12-30T04:51:33+07:00",
+      "note": "Jambangan hourly forecast date and update time found, weather/temperature columns not extracted completely; withheld.",
+      "origin": "V2_current_run"
     },
     {
       "id": "SRC-004",
       "status": "ok",
-      "last_checked_wib": "2026-12-29T22:03:16+07:00",
-      "note": "Official 20:10 WIB update expired 22:00 WIB; no active alert verified; prior expired alert removed.",
+      "last_checked_wib": "2026-12-30T04:51:33+07:00",
+      "note": "Official 03:30 update verified; valid until 05:30 WIB.",
       "origin": "V2_current_run"
     },
     {
       "id": "SRC-005",
-      "status": "ok",
-      "last_checked_wib": "2026-12-29T12:00:00+07:00",
-      "note": "Website 200; tidak semua gangguan memiliki periode valid.",
-      "origin": "V1_baseline_not_V2_verified"
+      "status": "limited",
+      "last_checked_wib": "2026-12-30T04:51:33+07:00",
+      "note": "Homepage accessible; disruption listings link to external social channel; no verified current notice.",
+      "origin": "V2_current_run"
     },
     {
       "id": "SRC-006",
       "status": "limited",
-      "last_checked_wib": "2026-12-29T22:03:16+07:00",
-      "note": "BPBD and Pemkot checked; original backwater article inaccessible, no current active incident verified.",
+      "last_checked_wib": "2026-12-30T04:51:33+07:00",
+      "note": "BPBD and Pemkot listings opened; original municipal articles returned not accessible; withheld.",
       "origin": "V2_current_run"
     },
     {
@@ -54,15 +54,15 @@
     {
       "id": "SRC-008",
       "status": "limited",
-      "last_checked_wib": "2026-12-29T22:03:16+07:00",
-      "note": "Index and original Komdigi 18:45 WIB checked; independently corroborated monitoring period; older Samsung candidate outside six-hour window; index coverage incomplete.",
+      "last_checked_wib": "2026-12-30T04:51:33+07:00",
+      "note": "Index and selected originals checked; verified articles outside six-hour initial freshness window; full coverage incomplete.",
       "origin": "V2_current_run"
     },
     {
       "id": "SRC-009",
       "status": "limited",
-      "last_checked_wib": "2026-12-29T22:03:16+07:00",
-      "note": "Index and search checked; original 19:40 and 20:55 articles not accessible; withheld. No complete checkpoint.",
+      "last_checked_wib": "2026-12-30T04:51:33+07:00",
+      "note": "Index and selected originals checked; Mochokerto annual traffic/crime update verified; full coverage incomplete.",
       "origin": "V2_current_run"
     },
     {
@@ -81,23 +81,23 @@
     },
     {
       "id": "SRC-012",
-      "status": "untested",
-      "last_checked_wib": null,
-      "note": "Menunggu uji scheduled.",
-      "origin": "V1_baseline_not_V2_verified"
+      "status": "limited",
+      "last_checked_wib": "2026-12-30T04:51:33+07:00",
+      "note": "Diagnostic index opened; no conclusive original article/freshness verification.",
+      "origin": "V2_current_run"
     },
     {
       "id": "SRC-013",
-      "status": "untested",
-      "last_checked_wib": null,
-      "note": "Menunggu uji scheduled.",
-      "origin": "V1_baseline_not_V2_verified"
+      "status": "limited",
+      "last_checked_wib": "2026-12-30T04:51:33+07:00",
+      "note": "Diagnostic tech page opened; no conclusive original article/freshness verification.",
+      "origin": "V2_current_run"
     }
   ],
   "local_discovery": {
     "status": "limited",
-    "last_checked_wib": "2026-12-29T22:03:16+07:00",
+    "last_checked_wib": "2026-12-30T04:51:33+07:00",
     "origin": "V2_current_run",
-    "note": "Traffic, utilities, safety and local services searches conducted; no active new disruption verified; coverage incomplete and checkpoint retained."
+    "note": "Batched traffic, utilities, safety and services web searches; no additional eligible verified original; incomplete coverage."
   }
 }

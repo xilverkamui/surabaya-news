@@ -4,29 +4,29 @@
   "publisher_import_verified": false,
   "publisher_publication_verified": false,
   "last_run": {
-    "started_at": "2026-12-29T22:01:57+07:00",
-    "at_wib": "2026-12-29T22:03:16+07:00",
+    "started_at": "2026-12-30T04:50:18+07:00",
+    "at_wib": "2026-12-30T04:51:33+07:00",
     "mode": "live_rss",
-    "trigger": "scheduled_hourly",
-    "slot_wib": "22:00",
+    "trigger": "manual_run_now",
+    "slot_wib": "04:00",
     "result": "prepared_feed_and_state",
-    "added": 1,
-    "removed_expired": 1,
+    "added": 3,
+    "removed_expired": 0,
     "removed_superseded": 0,
     "removed_non_news": 0,
-    "total_items": 16,
+    "total_items": 19,
     "categories": {
-      "P1": 0,
-      "P2": 15,
-      "P4": 1
+      "P1": 1,
+      "P2": 16,
+      "P4": 2
     },
     "added_categories": {
-      "P1": 0,
+      "P1": 1,
       "P2": 1,
-      "P4": 0
+      "P4": 1
     },
     "coverage_complete": false,
-    "note": "Bounded verified subset; incomplete checkpoints retained. No external publication verification."
+    "note": "Bounded verified subset; incomplete checkpoints retained; no external publication verification."
   },
   "recent_delivery_metadata": [
     {
@@ -164,6 +164,28 @@
       "category": "P2",
       "canonical_url": "https://inet.detik.com/law-and-policy/d-8818432/jelang-tahun-baru-komdigi-pastikan-akses-internet-tak-ngelag",
       "added_at": "2026-12-29T22:03:16+07:00",
+      "status": "in_rss_not_verified_imported"
+    },
+    {
+      "guid": "urn:surabaya-news:bmkg:nowcast:35:2026-12-30T03:30+07:00",
+      "category": "P1",
+      "canonical_url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/35",
+      "added_at": "2026-12-30T04:51:33+07:00",
+      "status": "in_rss_not_verified_imported",
+      "expires_at": "2026-12-30T05:30:00+07:00"
+    },
+    {
+      "guid": "urn:surabaya-news:detikjatim:8819140",
+      "category": "P2",
+      "canonical_url": "https://www.detik.com/jatim/berita/d-8819140/kriminalitas-di-wilkum-polres-mojokerto-kota-turun-kecelakaan-naik-15",
+      "added_at": "2026-12-30T04:51:33+07:00",
+      "status": "in_rss_not_verified_imported"
+    },
+    {
+      "guid": "jadwal-sholat-surabaya-2026-12-30",
+      "category": "P4",
+      "canonical_url": "https://github.com/xilverkamui/rss-prayer-times#2026-12-30",
+      "added_at": "2026-12-30T04:51:33+07:00",
       "status": "in_rss_not_verified_imported"
     }
   ],
