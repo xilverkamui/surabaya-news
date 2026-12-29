@@ -89,5 +89,47 @@
     "priority_lookback_hours": 6,
     "source_rules": "config/sources.json#local_discovery",
     "p2_release": "immediately_after_verification_on_due_poll"
+  },
+  "execution": {
+    "write_priority": "mandatory_after_validation",
+    "initial_candidate_collection_target_seconds": 20,
+    "write_verify_reserve_seconds": 35,
+    "budget_kind": "soft_target_adjust_to_actual_runtime",
+    "partial_verified_candidates_commit": true,
+    "checkpoint_only_after_complete_coverage": true,
+    "heartbeat_every_run": true,
+    "stage_report_required": true,
+    "stage_report_destination": "scheduled_task_result",
+    "stages": [
+      "INIT",
+      "READ_CONFIG",
+      "CURATE",
+      "VALIDATE",
+      "GET_HEAD",
+      "CREATE_TREE",
+      "CREATE_COMMIT",
+      "UPDATE_REF",
+      "VERIFY_MAIN",
+      "VERIFY_RAW"
+    ],
+    "success_requires": [
+      "main_updated",
+      "changed_files_exact",
+      "raw_exact"
+    ],
+    "error_report_fields": [
+      "stage",
+      "operation",
+      "status",
+      "error_code_if_returned",
+      "sanitized_error_message",
+      "last_confirmed_stage",
+      "before_head",
+      "created_tree_sha_if_any",
+      "created_commit_sha_if_any",
+      "observed_main_sha_if_any",
+      "raw_verification",
+      "recovery_action"
+    ]
   }
 }
