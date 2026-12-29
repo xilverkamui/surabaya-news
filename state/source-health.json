@@ -5,16 +5,16 @@
     {
       "id": "SRC-001",
       "status": "ok",
-      "last_checked_wib": "2026-12-29T06:00:00+07:00",
-      "note": "RSS 200, XML valid; tanggal dan enam jam lengkap. Uji format dan deduplikasi lintas format penting.",
-      "origin": "V1_baseline_not_V2_verified"
+      "last_checked_wib": "2026-12-29T17:23:23+07:00",
+      "note": "GitHub Raw terbaca; tanggal Masehi/Hijriah dan enam waktu 29 Desember cocok dengan item yang sudah ada; tidak duplikasi.",
+      "origin": "V2_current_run"
     },
     {
       "id": "SRC-002",
-      "status": "ok",
-      "last_checked_wib": "2026-12-29T14:00:00+07:00",
-      "note": "RSS 200; fallback Kelana Kota terbaca.",
-      "origin": "V1_baseline_not_V2_verified"
+      "status": "limited",
+      "last_checked_wib": "2026-12-29T17:23:23+07:00",
+      "note": "RSS tidak terbaca via ekstraksi web; Kelana Kota terbaca tetapi daftar lebih lama dari tautan berita terkini pada halaman artikel. Deduplikasi Polda dengan detikJatim; checkpoint ditahan.",
+      "origin": "V2_current_run"
     },
     {
       "id": "SRC-003",
@@ -25,10 +25,10 @@
     },
     {
       "id": "SRC-004",
-      "status": "limited",
-      "last_checked_wib": "2026-12-29T14:00:00+07:00",
-      "note": "HTTP 403; ekstraksi web resmi berhasil.",
-      "origin": "V1_baseline_not_V2_verified"
+      "status": "ok",
+      "last_checked_wib": "2026-12-29T17:23:23+07:00",
+      "note": "Halaman resmi menampilkan pembaruan 15:50 WIB, periode 16:00–19:00 WIB; area dan akhir masa berlaku terverifikasi, berbeda dari alert sebelumnya.",
+      "origin": "V2_current_run"
     },
     {
       "id": "SRC-005",
@@ -40,9 +40,9 @@
     {
       "id": "SRC-006",
       "status": "limited",
-      "last_checked_wib": "2026-12-29T14:00:00+07:00",
-      "note": "Website 200; indeks terbatas, fallback berita Pemkot.",
-      "origin": "V1_baseline_not_V2_verified"
+      "last_checked_wib": "2026-12-29T17:23:23+07:00",
+      "note": "BPBD dan Pusdalops terbaca, berita lama; indeks berita Pemkot tidak menampilkan berita bertanggal/isi. Tidak konfirmasi kondisi normal; checkpoint ditahan.",
+      "origin": "V2_current_run"
     },
     {
       "id": "SRC-007",
@@ -53,17 +53,17 @@
     },
     {
       "id": "SRC-008",
-      "status": "ok",
-      "last_checked_wib": "2026-12-29T12:00:00+07:00",
-      "note": "Indeks HTML 200; artikel terbaca.",
-      "origin": "V1_baseline_not_V2_verified"
+      "status": "limited",
+      "last_checked_wib": "2026-12-29T17:23:23+07:00",
+      "note": "Indeks terbaca tanpa waktu; artikel kandidat dibuka dan waktu WIB terverifikasi. Cakupan interval keseluruhan tidak dapat dipastikan; checkpoint ditahan.",
+      "origin": "V2_current_run"
     },
     {
       "id": "SRC-009",
-      "status": "ok",
-      "last_checked_wib": "2026-12-29T14:00:00+07:00",
-      "note": "Indeks HTML 200; fallback artikel dapat dibaca.",
-      "origin": "V1_baseline_not_V2_verified"
+      "status": "limited",
+      "last_checked_wib": "2026-12-29T17:23:23+07:00",
+      "note": "Dua indeks terbaca tetapi waktu relatif/daftar tidak konsisten; artikel asli bertanggal WIB diverifikasi, artikel lama/duplikat dilewati; checkpoint ditahan.",
+      "origin": "V2_current_run"
     },
     {
       "id": "SRC-010",
@@ -93,5 +93,11 @@
       "note": "Menunggu uji scheduled.",
       "origin": "V1_baseline_not_V2_verified"
     }
-  ]
+  ],
+  "local_discovery": {
+    "status": "limited",
+    "last_checked_wib": "2026-12-29T17:23:23+07:00",
+    "origin": "V2_current_run",
+    "note": "Pencarian traffic, utilities, safety dan local_services; info gangguan lalu lintas/listrik/air tidak memiliki bukti terkini dan masa berlaku yang cukup. BMKG aktif terverifikasi melalui SRC-004; berita Damkar Sidoarjo berasal SRC-009. Cakupan tidak lengkap, checkpoint ditahan."
+  }
 }
