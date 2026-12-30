@@ -3,57 +3,56 @@
   "mode": "v3_isolated_rss",
   "external_publication_authorized": false,
   "last_run": {
-    "at_wib": "2026-12-30T21:14:39+07:00",
+    "at_wib": "2026-12-30T22:14:46+07:00",
     "trigger": "stage2b_scheduled",
-    "slot_wib": "21:00",
+    "slot_wib": "22:00",
     "result": "prepared_for_github_verification",
-    "added": 0,
-    "removed": 0,
-    "retained": 9,
+    "added": 2,
+    "removed": 1,
+    "retained": 8,
     "counts": {
       "P1": 0,
-      "P2": 0,
+      "P2": 2,
       "P4": 0
     },
     "coverage_complete": false,
-    "editorial_outcome": "INSUFFICIENT_COVERAGE",
+    "editorial_outcome": "NEWS_ADDED",
     "curation_audit": {
       "SRC-001": {
         "status": "not_due",
-        "reason": "Item sholat hari ini sudah tersedia."
+        "reason": "Jadwal tanggal ini sudah tersedia."
       },
       "SRC-002": {
-        "status": "partial",
         "discovered": null,
-        "original_opened": 0,
+        "original_opened": 1,
         "eligible": null,
         "added": 0,
         "duplicate": null,
         "rejected": null,
         "deferred_unverified": null,
-        "reason": "Indeks tidak membuktikan cakupan enam jam; kandidat lain belum diverifikasi."
+        "status": "partial",
+        "reason": "Indeks belum mencakup enam jam; artikel nasional tentang proposal riset di luar fokus lokal; kandidat lain belum tuntas."
       },
       "SRC-003": {
         "status": "not_due",
-        "reason": "Slot 21:00 bukan slot prakiraan."
+        "reason": "Bukan slot prakiraan."
       },
       "SRC-004": {
-        "status": "partial",
-        "discovered": 1,
+        "discovered": null,
         "original_opened": 1,
-        "eligible": 0,
+        "eligible": null,
         "added": 0,
-        "duplicate": 1,
-        "rejected": 0,
+        "duplicate": null,
+        "rejected": null,
         "deferred_unverified": null,
-        "reason": "Peringatan resmi 18:40 sudah ada di feed; cakupan peringatan lain belum tuntas."
+        "status": "partial",
+        "reason": "Halaman nowcast tidak menampilkan peringatan aktif; kesegaran snapshot tidak dapat dipastikan."
       },
       "SRC-005": {
         "status": "not_due",
         "reason": "Bukan slot empat jam."
       },
       "SRC-006": {
-        "status": "partial",
         "discovered": null,
         "original_opened": 0,
         "eligible": null,
@@ -61,61 +60,62 @@
         "duplicate": null,
         "rejected": null,
         "deferred_unverified": null,
+        "status": "partial",
         "reason": "BPBD tidak dapat diakses; indeks Pemkot tidak menampilkan daftar."
       },
       "SRC-008": {
-        "status": "partial",
         "discovered": null,
-        "original_opened": 1,
-        "eligible": 0,
-        "added": 0,
+        "original_opened": 6,
+        "eligible": 1,
+        "added": 1,
         "duplicate": null,
-        "rejected": 1,
+        "rejected": null,
         "deferred_unverified": null,
-        "reason": "Indeks tidak membuktikan jendela penuh; satu artikel 07:45 di luar enam jam.",
+        "status": "partial",
+        "reason": "Satu panduan kuota lolos; indeks tidak menampilkan waktu dan kandidat lain belum diperiksa seluruhnya.",
         "examples": [
           {
-            "url": "https://inet.detik.com/security/d-8819311/google-kebobolan-kode-dua-model-gemini-4-dicuri-hacker",
-            "reason": "OUTSIDE_WINDOW"
+            "url": "https://inet.detik.com/consumer/d-8820479/google-siapkan-enkripsi-tahan-kuantum-hp-android-lama-bisa-kebagian",
+            "reason": "DEFERRED_UNVERIFIED: peluncuran dan perangkat belum dikonfirmasi"
           }
         ]
       },
       "SRC-009": {
-        "status": "partial",
         "discovered": null,
-        "original_opened": 1,
-        "eligible": 0,
-        "added": 0,
+        "original_opened": 6,
+        "eligible": 1,
+        "added": 1,
         "duplicate": null,
-        "rejected": 1,
+        "rejected": null,
         "deferred_unverified": null,
-        "reason": "Satu artikel lalu lintas 11:08 di luar enam jam; indeks belum ditelusuri tuntas.",
+        "status": "partial",
+        "reason": "Satu berita gangguan air lolos; sebagian kandidat dan cakupan enam jam belum selesai.",
         "examples": [
           {
-            "url": "https://www.detik.com/jatim/berita/d-8819581/rekayasa-lalu-lintas-dan-jalur-rawan-macet-di-jatim-truk-setop-dulu",
-            "reason": "OUTSIDE_WINDOW"
+            "url": "https://www.detik.com/jatim/berita/d-8820648/pemkab-sidoarjo-soroti-enceng-gondok-hingga-sampah-kasur-di-sungai",
+            "reason": "DEFERRED_UNVERIFIED: periksa keterkaitan dengan item banjir Sidoarjo"
           }
         ]
       },
       "local_discovery": {
-        "status": "partial",
         "discovered": null,
-        "original_opened": 1,
-        "eligible": 0,
+        "original_opened": 0,
+        "eligible": null,
         "added": 0,
         "duplicate": null,
-        "rejected": 1,
+        "rejected": null,
         "deferred_unverified": null,
-        "reason": "Satu kandidat lalu lintas lama; penelusuran wilayah dan verifikasi sumber primer belum lengkap."
+        "status": "partial",
+        "reason": "Pencarian lokal menemukan kandidat lama; cakupan topik dan koroborasi primer belum lengkap."
       }
     },
     "deferrals": [
-      "SRC-002 cakupan indeks dan kandidat",
+      "SRC-002 cakupan indeks",
       "SRC-006 akses BPBD dan daftar Pemkot",
-      "SRC-008 dan SRC-009 cakupan dan kandidat",
+      "SRC-008 dan SRC-009 kandidat serta cakupan",
       "Penelusuran lokal dan koroborasi primer"
     ],
-    "note": "Checkpoint tidak dimajukan karena polling tidak lengkap."
+    "note": "Peringatan kedaluwarsa dihapus dari RSS; metadata deduplikasi tetap disimpan. Checkpoint tidak dimajukan."
   },
   "items": [
     {
@@ -228,6 +228,30 @@
       "first_added_at": "2026-12-30T19:42:26+07:00",
       "pubDate": "Wed, 30 Dec 2026 12:42:26 +0000",
       "expires_at": null
+    },
+    {
+      "guid": "urn:surabaya-news:detikjatim:8820547",
+      "category": "P2",
+      "canonical_url": "https://www.detik.com/jatim/berita/d-8820547/air-pdam-di-gresik-mampet-hampir-sebulan-ketua-dprd-sampai-turun-tangan",
+      "source_id": "SRC-009",
+      "source_time": "2026-12-30T19:45:00+07:00",
+      "event_key": "gresik-patra-raya-gangguan-air-20261230",
+      "related_urls": [],
+      "first_added_at": "2026-12-30T22:14:46+07:00",
+      "pubDate": "Wed, 30 Dec 2026 15:14:46 +0000",
+      "expires_at": null
+    },
+    {
+      "guid": "urn:surabaya-news:detikinet:8820326",
+      "category": "P2",
+      "canonical_url": "https://inet.detik.com/tips-dan-trik/d-8820326/mau-traveling-begini-cara-cek-kuota-internet-sebelum-berangkat",
+      "source_id": "SRC-008",
+      "source_time": "2026-12-30T17:45:00+07:00",
+      "event_key": "panduan-cek-kuota-operator-20261230",
+      "related_urls": [],
+      "first_added_at": "2026-12-30T22:14:46+07:00",
+      "pubDate": "Wed, 30 Dec 2026 15:14:46 +0000",
+      "expires_at": null
     }
   ],
   "checkpoints": {},
@@ -239,8 +263,8 @@
     },
     "SRC-002": {
       "status": "partial",
-      "at_wib": "2026-12-30T21:14:39+07:00",
-      "note": "Indeks tidak membuktikan cakupan enam jam; kandidat lain belum diverifikasi."
+      "at_wib": "2026-12-30T22:14:46+07:00",
+      "note": "Indeks belum mencakup enam jam; artikel nasional tentang proposal riset di luar fokus lokal; kandidat lain belum tuntas."
     },
     "SRC-003": {
       "status": "not_due",
@@ -248,8 +272,8 @@
     },
     "SRC-004": {
       "status": "partial",
-      "at_wib": "2026-12-30T21:14:39+07:00",
-      "note": "Peringatan resmi 18:40 sudah ada di feed; cakupan peringatan lain belum tuntas."
+      "at_wib": "2026-12-30T22:14:46+07:00",
+      "note": "Halaman nowcast tidak menampilkan peringatan aktif; kesegaran snapshot tidak dapat dipastikan."
     },
     "SRC-005": {
       "status": "not_due",
@@ -257,18 +281,18 @@
     },
     "SRC-006": {
       "status": "partial",
-      "at_wib": "2026-12-30T21:14:39+07:00",
+      "at_wib": "2026-12-30T22:14:46+07:00",
       "note": "BPBD tidak dapat diakses; indeks Pemkot tidak menampilkan daftar."
     },
     "SRC-008": {
       "status": "partial",
-      "at_wib": "2026-12-30T21:14:39+07:00",
-      "note": "Indeks tidak membuktikan jendela penuh; satu artikel 07:45 di luar enam jam."
+      "at_wib": "2026-12-30T22:14:46+07:00",
+      "note": "Satu panduan kuota lolos; indeks tidak menampilkan waktu dan kandidat lain belum diperiksa seluruhnya."
     },
     "SRC-009": {
       "status": "partial",
-      "at_wib": "2026-12-30T21:14:39+07:00",
-      "note": "Satu artikel lalu lintas 11:08 di luar enam jam; indeks belum ditelusuri tuntas."
+      "at_wib": "2026-12-30T22:14:46+07:00",
+      "note": "Satu berita gangguan air lolos; sebagian kandidat dan cakupan enam jam belum selesai."
     },
     "SRC-007": {
       "status": "inactive"
@@ -289,13 +313,13 @@
     },
     "local_discovery": {
       "status": "partial",
-      "at_wib": "2026-12-30T21:14:39+07:00",
-      "note": "Satu kandidat lalu lintas lama; penelusuran wilayah dan verifikasi sumber primer belum lengkap."
+      "at_wib": "2026-12-30T22:14:46+07:00",
+      "note": "Pencarian lokal menemukan kandidat lama; cakupan topik dan koroborasi primer belum lengkap."
     }
   },
   "agent_manual_runs": 1,
   "agent_scheduled_runs": 2,
   "stage2b_manual_runs": 1,
-  "stage2b_scheduled_runs": 1,
+  "stage2b_scheduled_runs": 2,
   "stage2b_manual_news_demonstrated": true
 }

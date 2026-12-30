@@ -6,7 +6,7 @@
 <description>Feed validasi V3 terisolasi; tidak terhubung ke publisher produksi.</description>
 <language>id-ID</language>
 <atom:link href="https://raw.githubusercontent.com/xilverkamui/surabaya-news/newsroom-v3/v3/output/feed.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Wed, 30 Dec 2026 12:42:26 +0000</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 15:14:46 +0000</lastBuildDate>
 <item>
 <title>BBWS Brantas siapkan penanganan sungai penyebab banjir Sidoarjo</title>
 <link>https://www.suarasurabaya.net/kelanakota/2026/lebar-sungai-buntung-sidoarjo-tinggal-6-meter-bbws-brantas-siapkan-penertiban-bangunan/</link>
@@ -64,18 +64,6 @@ Lisensi: https://creativecommons.org/licenses/by-nc-sa/3.0/</description>
 <content:encoded>Rabu, 30 Desember 2026 / 21 Rajab 1448 H&lt;br/&gt;Imsak 03:42 WIB&lt;br/&gt;Subuh 03:52 WIB&lt;br/&gt;Zuhur 11:35 WIB&lt;br/&gt;Asar 15:01 WIB&lt;br/&gt;Magrib 17:51 WIB&lt;br/&gt;Isya 19:07 WIB&lt;br/&gt;&lt;br/&gt;Sumber: Kemenag melalui feed Jadwal Sholat Surabaya (CC BY-NC-SA 3.0) | 2026-12-30&lt;br/&gt;Lisensi: https://creativecommons.org/licenses/by-nc-sa/3.0/</content:encoded>
 </item>
 <item>
-<title>BMKG: potensi hujan dan angin meluas ke empat kecamatan Mojokerto</title>
-<link>https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/35</link>
-<guid isPermaLink="false">urn:surabaya-news:bmkg:jatim:20261230:1840</guid>
-<pubDate>Wed, 30 Dec 2026 12:42:26 +0000</pubDate>
-<category>P1</category>
-<dc:creator>BMKG</dc:creator>
-<description>BMKG memperbarui peringatan cuaca Jawa Timur pada 18.40 WIB. Hujan sedang hingga lebat disertai potensi petir dan angin kencang dapat meluas ke Jatirejo, Gondang, Pacet, dan Trawas di Kabupaten Mojokerto. Peringatan diperkirakan berlaku sampai 21.50 WIB.
-
-Sumber: BMKG | 2026-12-30T18:40:00+07:00</description>
-<content:encoded>BMKG memperbarui peringatan cuaca Jawa Timur pada 18.40 WIB. Hujan sedang hingga lebat disertai potensi petir dan angin kencang dapat meluas ke Jatirejo, Gondang, Pacet, dan Trawas di Kabupaten Mojokerto. Peringatan diperkirakan berlaku sampai 21.50 WIB.&lt;br/&gt;&lt;br/&gt;Sumber: BMKG | 2026-12-30T18:40:00+07:00</content:encoded>
-</item>
-<item>
 <title>Pemkot Surabaya minta warga laporkan pohon rawan tumbang</title>
 <link>https://www.suarasurabaya.net/kelanakota/2026/waspadai-cuaca-ekstrem-pemkot-surabaya-minta-warga-laporkan-pohon-rawan-tumbang/</link>
 <guid isPermaLink="false">urn:surabaya-news:ss:20261230:pohon-rawan</guid>
@@ -122,6 +110,30 @@ Sumber: Suara Surabaya | 2026-12-30T15:03:00+07:00</description>
 
 Sumber: Suara Surabaya | 2026-12-30T14:04:00+07:00</description>
 <content:encoded>Pemerintah Kabupaten Sidoarjo mengusulkan perubahan status 1.084 PPPK paruh waktu menjadi penuh waktu. Usulan ini menyangkut aparatur daerah dan masih berupa pengajuan, bukan keputusan pengangkatan. Bupati Subandi juga meminta aparatur meningkatkan pelayanan dan kinerja dalam penyelenggaraan pemerintahan digital.&lt;br/&gt;&lt;br/&gt;Sumber: Suara Surabaya | 2026-12-30T14:04:00+07:00</content:encoded>
+</item>
+<item>
+<title>DPRD Gresik tinjau gangguan air di Perumahan Patra Raya</title>
+<link>https://www.detik.com/jatim/berita/d-8820547/air-pdam-di-gresik-mampet-hampir-sebulan-ketua-dprd-sampai-turun-tangan</link>
+<guid isPermaLink="false">urn:surabaya-news:detikjatim:8820547</guid>
+<pubDate>Wed, 30 Dec 2026 15:14:46 +0000</pubDate>
+<category>P2</category>
+<dc:creator>detikJatim</dc:creator>
+<description>Ketua DPRD Gresik meninjau keluhan pasokan air di Perumahan Patra Raya, Desa Ngabetan, Cerme. Warga di sejumlah blok dilaporkan kesulitan air hampir sebulan. DPRD menyebut telah berkoordinasi dengan Perumda Giri Tirta untuk memaksimalkan distribusi sementara dan meminta pengembang menyiapkan solusi jangka panjang.
+
+Sumber: detikJatim | 2026-12-30T19:45:00+07:00</description>
+<content:encoded>Ketua DPRD Gresik meninjau keluhan pasokan air di Perumahan Patra Raya, Desa Ngabetan, Cerme. Warga di sejumlah blok dilaporkan kesulitan air hampir sebulan. DPRD menyebut telah berkoordinasi dengan Perumda Giri Tirta untuk memaksimalkan distribusi sementara dan meminta pengembang menyiapkan solusi jangka panjang.&lt;br/&gt;&lt;br/&gt;Sumber: detikJatim | 2026-12-30T19:45:00+07:00</content:encoded>
+</item>
+<item>
+<title>Cara memeriksa kuota internet sebelum bepergian</title>
+<link>https://inet.detik.com/tips-dan-trik/d-8820326/mau-traveling-begini-cara-cek-kuota-internet-sebelum-berangkat</link>
+<guid isPermaLink="false">urn:surabaya-news:detikinet:8820326</guid>
+<pubDate>Wed, 30 Dec 2026 15:14:46 +0000</pubDate>
+<category>P2</category>
+<dc:creator>detikINET</dc:creator>
+<description>detikINET merangkum cara memeriksa sisa kuota dan masa aktif paket sejumlah operator sebelum bepergian. Pelanggan dapat menggunakan aplikasi resmi masing-masing operator atau menu panggilan yang disediakan. Pemeriksaan membantu memastikan koneksi tersedia untuk kebutuhan perjalanan seperti mencari rute dan memesan transportasi.
+
+Sumber: detikINET | 2026-12-30T17:45:00+07:00</description>
+<content:encoded>detikINET merangkum cara memeriksa sisa kuota dan masa aktif paket sejumlah operator sebelum bepergian. Pelanggan dapat menggunakan aplikasi resmi masing-masing operator atau menu panggilan yang disediakan. Pemeriksaan membantu memastikan koneksi tersedia untuk kebutuhan perjalanan seperti mencari rute dan memesan transportasi.&lt;br/&gt;&lt;br/&gt;Sumber: detikINET | 2026-12-30T17:45:00+07:00</content:encoded>
 </item>
 </channel>
 </rss>
