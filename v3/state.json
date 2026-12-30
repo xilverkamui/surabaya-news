@@ -3,9 +3,9 @@
   "mode": "v3_isolated_rss",
   "external_publication_authorized": false,
   "last_run": {
-    "at_wib": "2026-12-30T14:14:10+07:00",
+    "at_wib": "2026-12-30T15:13:53+07:00",
     "trigger": "agent_scheduled",
-    "slot_wib": "14:00",
+    "slot_wib": "15:00",
     "result": "prepared_for_github_verification",
     "added": 0,
     "removed": 0,
@@ -16,7 +16,7 @@
       "P4": 0
     },
     "coverage_complete": false,
-    "note": "Bounded discovery: SRC-002, SRC-004, SRC-008 and SRC-009 searched; incomplete source polls and local discovery deferred. BMKG alert found expired at 14:00 WIB. No eligible independently verified new items; checkpoints unchanged."
+    "note": "Bounded search for SRC-002, SRC-004, SRC-008 and SRC-009; no new candidate independently verified. Complete source polls and local discovery deferred; checkpoints unchanged."
   },
   "items": [
     {
@@ -75,41 +75,41 @@
   "source_health": {
     "SRC-001": {
       "status": "not_due",
-      "at_wib": "2026-12-30T14:14:10+07:00",
+      "at_wib": "2026-12-30T15:13:53+07:00",
       "note": "Current-day prayer item retained."
     },
     "SRC-002": {
       "status": "partial",
-      "at_wib": "2026-12-30T14:14:10+07:00",
-      "note": "Bounded web discovery only; complete original-source poll deferred."
+      "at_wib": "2026-12-30T15:13:53+07:00",
+      "note": "Search only; complete original-source poll deferred."
     },
     "SRC-003": {
       "status": "not_due",
-      "at_wib": "2026-12-30T14:14:10+07:00"
+      "at_wib": "2026-12-30T15:13:53+07:00"
     },
     "SRC-004": {
       "status": "partial",
-      "at_wib": "2026-12-30T14:14:10+07:00",
-      "note": "Bounded web discovery only; complete original-source poll deferred."
+      "at_wib": "2026-12-30T15:13:53+07:00",
+      "note": "Search only; complete original-source poll deferred."
     },
     "SRC-005": {
       "status": "not_due",
-      "at_wib": "2026-12-30T14:14:10+07:00"
+      "at_wib": "2026-12-30T15:13:53+07:00"
     },
     "SRC-006": {
       "status": "deferred",
-      "at_wib": "2026-12-30T14:14:10+07:00",
-      "note": "Complete source or topical poll not attempted in this run."
+      "at_wib": "2026-12-30T15:13:53+07:00",
+      "note": "Not attempted in this run."
     },
     "SRC-008": {
       "status": "partial",
-      "at_wib": "2026-12-30T14:14:10+07:00",
-      "note": "Bounded web discovery only; complete original-source poll deferred."
+      "at_wib": "2026-12-30T15:13:53+07:00",
+      "note": "Search only; complete original-source poll deferred."
     },
     "SRC-009": {
       "status": "partial",
-      "at_wib": "2026-12-30T14:14:10+07:00",
-      "note": "Bounded web discovery only; complete original-source poll deferred."
+      "at_wib": "2026-12-30T15:13:53+07:00",
+      "note": "Search only; complete original-source poll deferred."
     },
     "SRC-007": {
       "status": "inactive"
@@ -122,18 +122,18 @@
     },
     "SRC-012": {
       "status": "not_due",
-      "at_wib": "2026-12-30T14:14:10+07:00"
+      "at_wib": "2026-12-30T15:13:53+07:00"
     },
     "SRC-013": {
       "status": "not_due",
-      "at_wib": "2026-12-30T14:14:10+07:00"
+      "at_wib": "2026-12-30T15:13:53+07:00"
     },
     "local_discovery": {
       "status": "deferred",
-      "at_wib": "2026-12-30T14:14:10+07:00",
-      "note": "Complete source or topical poll not attempted in this run."
+      "at_wib": "2026-12-30T15:13:53+07:00",
+      "note": "Not attempted in this run."
     }
   },
   "agent_manual_runs": 1,
-  "agent_scheduled_runs": 1
+  "agent_scheduled_runs": 2
 }
