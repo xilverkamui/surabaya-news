@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "repository": "xilverkamui/surabaya-news",
+  "branch": "newsroom-v3",
+  "successful_runs": 3,
+  "manual_runs": 1,
+  "scheduled_runs": 2,
+  "last_run_wib": "2026-12-30T09:05:23+07:00",
+  "last_mode": "scheduled",
+  "parent_sha": "273a7b01edb9bd23582c46480880b10afa5aec87",
+  "migration_note": "Historical Stage 1 heartbeat record moved to the current V3 branch; counters and prior commit evidence retained. No new run was performed by this migration.",
+  "record_origin_commit": "5fff0909881f747516e18c6f269d21e15670b60d"
+}
