@@ -2,10 +2,10 @@
   "schema": 1,
   "repository": "xilverkamui/surabaya-news",
   "branch": "poc/workspace-agent-v3",
-  "successful_runs": 0,
-  "manual_runs": 0,
+  "successful_runs": 1,
+  "manual_runs": 1,
   "scheduled_runs": 0,
-  "last_run_wib": null,
-  "last_mode": null,
-  "parent_sha": null
+  "last_run_wib": "2026-12-30T07:53:41+07:00",
+  "last_mode": "manual",
+  "parent_sha": "6c689d2285afab7328b09cf2bca29c862a7c5baa"
 }
