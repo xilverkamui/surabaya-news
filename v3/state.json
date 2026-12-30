@@ -3,20 +3,106 @@
   "mode": "v3_isolated_rss",
   "external_publication_authorized": false,
   "last_run": {
-    "at_wib": "2026-12-30T15:13:53+07:00",
-    "trigger": "agent_scheduled",
-    "slot_wib": "15:00",
+    "at_wib": "2026-12-30T19:42:26+07:00",
+    "trigger": "stage2b_manual",
+    "slot_wib": "19:00",
     "result": "prepared_for_github_verification",
-    "added": 0,
+    "added": 5,
     "removed": 0,
     "retained": 4,
     "counts": {
-      "P1": 0,
-      "P2": 0,
+      "P1": 1,
+      "P2": 4,
       "P4": 0
     },
     "coverage_complete": false,
-    "note": "Bounded search for SRC-002, SRC-004, SRC-008 and SRC-009; no new candidate independently verified. Complete source polls and local discovery deferred; checkpoints unchanged."
+    "editorial_outcome": "NEWS_ADDED",
+    "curation_audit": {
+      "SRC-001": {
+        "status": "not_due",
+        "reason": "current-day item retained"
+      },
+      "SRC-002": {
+        "status": "partial",
+        "discovered": null,
+        "original_opened": 7,
+        "eligible": 4,
+        "added": 4,
+        "duplicate": 0,
+        "rejected": null,
+        "deferred_unverified": null,
+        "reason": "Index did not cover entire six-hour window; additional candidates not fully assessed."
+      },
+      "SRC-003": {
+        "status": "not_due"
+      },
+      "SRC-004": {
+        "status": "partial",
+        "discovered": 1,
+        "original_opened": 1,
+        "eligible": 1,
+        "added": 1,
+        "duplicate": 0,
+        "rejected": 0,
+        "deferred_unverified": null,
+        "reason": "Official nowcast reviewed; other alerts not exhaustively covered."
+      },
+      "SRC-005": {
+        "status": "not_due"
+      },
+      "SRC-006": {
+        "status": "partial",
+        "discovered": null,
+        "original_opened": 0,
+        "eligible": null,
+        "added": 0,
+        "duplicate": null,
+        "rejected": null,
+        "deferred_unverified": null,
+        "reason": "BPBD homepage and Pemkot index did not establish full window coverage."
+      },
+      "SRC-008": {
+        "status": "partial",
+        "discovered": null,
+        "original_opened": 3,
+        "eligible": 0,
+        "added": 0,
+        "duplicate": null,
+        "rejected": null,
+        "deferred_unverified": null,
+        "reason": "Index has no timestamps in extracted listing; remaining originals not verified."
+      },
+      "SRC-009": {
+        "status": "partial",
+        "discovered": null,
+        "original_opened": 2,
+        "eligible": 0,
+        "added": 0,
+        "duplicate": null,
+        "rejected": null,
+        "deferred_unverified": null,
+        "reason": "Index window and relevant originals not fully verified."
+      },
+      "local_discovery": {
+        "status": "partial",
+        "discovered": null,
+        "original_opened": 2,
+        "eligible": 0,
+        "added": 0,
+        "duplicate": null,
+        "rejected": 2,
+        "deferred_unverified": null,
+        "reason": "Search results examined; two Pemkot pages outside freshness window; primary corroboration and topics incomplete."
+      }
+    },
+    "deferrals": [
+      "SRC-002 older index entries and remaining leads",
+      "SRC-006 full window",
+      "SRC-008 candidate verification",
+      "SRC-009 candidate verification",
+      "local discovery and corroboration"
+    ],
+    "note": "Initial/unverified P2 lookback six hours; checkpoints unchanged. Partial coverage."
   },
   "items": [
     {
@@ -69,6 +155,66 @@
       "first_added_at": "2026-12-30T12:06:46+07:00",
       "pubDate": "Wed, 30 Dec 2026 12:06:46 +0700",
       "expires_at": "2026-12-31T00:00:00+07:00"
+    },
+    {
+      "guid": "urn:surabaya-news:bmkg:jatim:20261230:1840",
+      "category": "P1",
+      "canonical_url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/35",
+      "source_id": "SRC-004",
+      "source_time": "2026-12-30T18:40:00+07:00",
+      "event_key": "bmkg-nowcast-mojokerto-20261230-1840",
+      "related_urls": [],
+      "first_added_at": "2026-12-30T19:42:26+07:00",
+      "pubDate": "Wed, 30 Dec 2026 12:42:26 +0000",
+      "expires_at": "2026-12-30T21:50:00+07:00"
+    },
+    {
+      "guid": "urn:surabaya-news:ss:20261230:pohon-rawan",
+      "category": "P2",
+      "canonical_url": "https://www.suarasurabaya.net/kelanakota/2026/waspadai-cuaca-ekstrem-pemkot-surabaya-minta-warga-laporkan-pohon-rawan-tumbang/",
+      "source_id": "SRC-002",
+      "source_time": "2026-12-30T18:18:00+07:00",
+      "event_key": "surabaya-lapor-pohon-rawan-20261230",
+      "related_urls": [],
+      "first_added_at": "2026-12-30T19:42:26+07:00",
+      "pubDate": "Wed, 30 Dec 2026 12:42:26 +0000",
+      "expires_at": null
+    },
+    {
+      "guid": "urn:surabaya-news:ss:20261230:flyover-pelangi",
+      "category": "P2",
+      "canonical_url": "https://www.suarasurabaya.net/kelanakota/2026/pemprov-jatim-pembangunan-fly-over-taman-pelangi-surabaya-segera-dimulai/",
+      "source_id": "SRC-002",
+      "source_time": "2026-12-30T15:48:00+07:00",
+      "event_key": "flyover-taman-pelangi-tender-20261230",
+      "related_urls": [],
+      "first_added_at": "2026-12-30T19:42:26+07:00",
+      "pubDate": "Wed, 30 Dec 2026 12:42:26 +0000",
+      "expires_at": null
+    },
+    {
+      "guid": "urn:surabaya-news:ss:20261230:pengamanan-tahun-baru",
+      "category": "P2",
+      "canonical_url": "https://www.suarasurabaya.net/kelanakota/2026/malam-tahun-baru-di-surabaya-polisi-antisipasi-konvoi-dan-pesta-miras/",
+      "source_id": "SRC-002",
+      "source_time": "2026-12-30T15:03:00+07:00",
+      "event_key": "surabaya-pengamanan-tahun-baru-20261230",
+      "related_urls": [],
+      "first_added_at": "2026-12-30T19:42:26+07:00",
+      "pubDate": "Wed, 30 Dec 2026 12:42:26 +0000",
+      "expires_at": null
+    },
+    {
+      "guid": "urn:surabaya-news:ss:20261230:pppk-sidoarjo",
+      "category": "P2",
+      "canonical_url": "https://www.suarasurabaya.net/kelanakota/2026/pemkab-sidoarjo-usulkan-1-084-pppk-paruh-waktu-jadi-penuh-waktu/",
+      "source_id": "SRC-002",
+      "source_time": "2026-12-30T14:04:00+07:00",
+      "event_key": "sidoarjo-usulan-pppk-1084-20261230",
+      "related_urls": [],
+      "first_added_at": "2026-12-30T19:42:26+07:00",
+      "pubDate": "Wed, 30 Dec 2026 12:42:26 +0000",
+      "expires_at": null
     }
   ],
   "checkpoints": {},
@@ -80,8 +226,8 @@
     },
     "SRC-002": {
       "status": "partial",
-      "at_wib": "2026-12-30T15:13:53+07:00",
-      "note": "Search only; complete original-source poll deferred."
+      "at_wib": "2026-12-30T19:42:26+07:00",
+      "note": "Index did not cover entire six-hour window; additional candidates not fully assessed."
     },
     "SRC-003": {
       "status": "not_due",
@@ -89,27 +235,27 @@
     },
     "SRC-004": {
       "status": "partial",
-      "at_wib": "2026-12-30T15:13:53+07:00",
-      "note": "Search only; complete original-source poll deferred."
+      "at_wib": "2026-12-30T19:42:26+07:00",
+      "note": "Official nowcast reviewed; other alerts not exhaustively covered."
     },
     "SRC-005": {
       "status": "not_due",
       "at_wib": "2026-12-30T15:13:53+07:00"
     },
     "SRC-006": {
-      "status": "deferred",
-      "at_wib": "2026-12-30T15:13:53+07:00",
-      "note": "Not attempted in this run."
+      "status": "partial",
+      "at_wib": "2026-12-30T19:42:26+07:00",
+      "note": "BPBD homepage and Pemkot index did not establish full window coverage."
     },
     "SRC-008": {
       "status": "partial",
-      "at_wib": "2026-12-30T15:13:53+07:00",
-      "note": "Search only; complete original-source poll deferred."
+      "at_wib": "2026-12-30T19:42:26+07:00",
+      "note": "Index has no timestamps in extracted listing; remaining originals not verified."
     },
     "SRC-009": {
       "status": "partial",
-      "at_wib": "2026-12-30T15:13:53+07:00",
-      "note": "Search only; complete original-source poll deferred."
+      "at_wib": "2026-12-30T19:42:26+07:00",
+      "note": "Index window and relevant originals not fully verified."
     },
     "SRC-007": {
       "status": "inactive"
@@ -129,11 +275,14 @@
       "at_wib": "2026-12-30T15:13:53+07:00"
     },
     "local_discovery": {
-      "status": "deferred",
-      "at_wib": "2026-12-30T15:13:53+07:00",
-      "note": "Not attempted in this run."
+      "status": "partial",
+      "at_wib": "2026-12-30T19:42:26+07:00",
+      "note": "Search results examined; two Pemkot pages outside freshness window; primary corroboration and topics incomplete."
     }
   },
   "agent_manual_runs": 1,
-  "agent_scheduled_runs": 2
+  "agent_scheduled_runs": 2,
+  "stage2b_manual_runs": 1,
+  "stage2b_scheduled_runs": 0,
+  "stage2b_manual_news_demonstrated": true
 }
