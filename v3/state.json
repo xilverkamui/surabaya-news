@@ -3,19 +3,20 @@
   "mode": "v3_isolated_rss",
   "external_publication_authorized": false,
   "last_run": {
-    "at_wib": "2026-12-30T12:06:46+07:00",
-    "trigger": "chat_manual_seed",
-    "slot_wib": "12:00",
-    "result": "prepared_seed_partial_coverage",
-    "added": 4,
+    "at_wib": "2026-12-30T13:51:12+07:00",
+    "trigger": "agent_manual",
+    "slot_wib": "13:00",
+    "result": "prepared_for_github_verification",
+    "added": 0,
     "removed": 0,
+    "retained": 4,
     "counts": {
       "P1": 0,
-      "P2": 3,
-      "P4": 1
+      "P2": 0,
+      "P4": 0
     },
     "coverage_complete": false,
-    "note": "Manual validation and initialization via GitHub connector, not a Workspace Agent scheduled run; publication not verified or authorized."
+    "note": "Bounded web discovery only; no independently verified eligible new items. Complete source polls deferred; checkpoints unchanged."
   },
   "items": [
     {
@@ -73,36 +74,42 @@
   "checkpoints": {},
   "source_health": {
     "SRC-001": {
-      "status": "ok",
-      "note": "Verified date, Hijri and six times via source repo."
+      "status": "not_due",
+      "at_wib": "2026-12-30T13:51:12+07:00",
+      "note": "Current-day prayer item already retained."
     },
     "SRC-002": {
       "status": "partial",
-      "note": "Kelana Kota and selected articles verified; full window not covered."
+      "at_wib": "2026-12-30T13:51:12+07:00",
+      "note": "Bounded search discovery only; original-source polling and complete coverage deferred."
     },
     "SRC-003": {
-      "status": "partial",
-      "note": "Official hourly table found; matching hour/weather/temp extraction incomplete; withheld."
+      "status": "not_due",
+      "at_wib": "2026-12-30T13:51:12+07:00"
     },
     "SRC-004": {
       "status": "partial",
-      "note": "Official 10:25 nowcast until 13:00; no qualifying priority mainland locations identified; no alert inserted."
+      "at_wib": "2026-12-30T13:51:12+07:00",
+      "note": "Bounded search discovery only; original-source polling and complete coverage deferred."
     },
     "SRC-005": {
-      "status": "partial",
-      "note": "Homepage accessible, no verified current notice in bounded trial."
+      "status": "not_due",
+      "at_wib": "2026-12-30T13:51:12+07:00"
     },
     "SRC-006": {
       "status": "partial",
-      "note": "Official homepage accessible, full current incident coverage not verified."
+      "at_wib": "2026-12-30T13:51:12+07:00",
+      "note": "Bounded search discovery only; original-source polling and complete coverage deferred."
     },
     "SRC-008": {
       "status": "partial",
-      "note": "Index and selected articles opened; Dukcapil article verified; complete window not checked."
+      "at_wib": "2026-12-30T13:51:12+07:00",
+      "note": "Bounded search discovery only; original-source polling and complete coverage deferred."
     },
     "SRC-009": {
       "status": "partial",
-      "note": "Index and sources checked; one flood story merged into same-event SS item; traffic article inaccessible."
+      "at_wib": "2026-12-30T13:51:12+07:00",
+      "note": "Bounded search discovery only; original-source polling and complete coverage deferred."
     },
     "SRC-007": {
       "status": "inactive"
@@ -114,14 +121,19 @@
       "status": "inactive"
     },
     "SRC-012": {
-      "status": "diagnostic_deferred"
+      "status": "not_due",
+      "at_wib": "2026-12-30T13:51:12+07:00"
     },
     "SRC-013": {
-      "status": "diagnostic_deferred"
+      "status": "not_due",
+      "at_wib": "2026-12-30T13:51:12+07:00"
     },
     "local_discovery": {
       "status": "partial",
-      "note": "Bounded search; no complete coverage asserted."
+      "at_wib": "2026-12-30T13:51:12+07:00",
+      "note": "Bounded search discovery only; original-source polling and complete coverage deferred."
     }
-  }
+  },
+  "agent_manual_runs": 1,
+  "agent_scheduled_runs": 0
 }
