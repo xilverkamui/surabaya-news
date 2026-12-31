@@ -4,26 +4,26 @@
   "publisher_import_verified": false,
   "publisher_publication_verified": false,
   "last_run": {
-    "started_at": "2026-12-31T09:12:17+07:00",
-    "at_wib": "2026-12-31T09:16:40+07:00",
+    "started_at": "2026-12-31T10:12:17+07:00",
+    "at_wib": "2026-12-31T10:16:19+07:00",
     "trigger": "schedule",
-    "slot_wib": "09:00",
+    "slot_wib": "10:00",
     "mode": "live_rss",
     "result": "prepared_for_github_verification",
-    "added": 2,
+    "added": 3,
     "removed_expired": 0,
     "removed_superseded": 0,
     "removed_non_news": 0,
-    "retained": 21,
-    "total_items": 23,
+    "retained": 23,
+    "total_items": 26,
     "categories": {
-      "P1": 0,
-      "P2": 22,
+      "P1": 2,
+      "P2": 23,
       "P4": 1
     },
     "added_categories": {
-      "P1": 0,
-      "P2": 2,
+      "P1": 2,
+      "P2": 1,
       "P4": 0
     },
     "coverage_complete": false,
@@ -31,47 +31,70 @@
     "curation_audit": {
       "SRC-001": {
         "status": "not_due",
-        "reason": "Jadwal 31 Desember sudah di RSS; catch-up tidak diperlukan."
+        "reason": "Jadwal hari ini sudah ada; tidak perlu catch-up."
+      },
+      "SRC-003": {
+        "status": "not_due",
+        "reason": "Bukan slot prakiraan."
+      },
+      "SRC-005": {
+        "status": "not_due",
+        "reason": "Bukan slot empat jam."
+      },
+      "SRC-007": {
+        "status": "inactive",
+        "reason": "Tidak dipoll."
+      },
+      "SRC-011": {
+        "status": "inactive",
+        "reason": "Tidak dipoll."
+      },
+      "SRC-010": {
+        "status": "merged",
+        "reason": "Pusdalops diperiksa melalui SRC-006."
+      },
+      "SRC-012": {
+        "status": "not_due",
+        "reason": "Bukan slot diagnostik."
+      },
+      "SRC-013": {
+        "status": "not_due",
+        "reason": "Bukan slot diagnostik."
       },
       "SRC-002": {
         "status": "partial",
         "discovered": null,
         "original_opened": 6,
-        "eligible": null,
-        "added": 0,
-        "duplicate": 0,
-        "rejected": 6,
+        "eligible": 2,
+        "added": 2,
+        "duplicate": 1,
+        "rejected": 3,
         "deferred_unverified": null,
-        "reason": "Indeks bertanggal 31 Desember melewati batas awal P2 menurut waktu WIB, tetapi ekstraksi tautannya tidak konsisten; dua prakiraan tidak masuk P1/P2, Jakarta di luar area, dan tiga artikel tanggal 30 Desember di luar jendela P2.",
+        "reason": "KAI dan panduan lima lokasi lolos. Gempa digabung sebagai konteks KAI; dua berita 30 Desember di luar jendela dan satu artikel teknologi di luar Kelana Kota. Cakupan belum tuntas.",
         "examples": [
           {
-            "url": "https://www.suarasurabaya.net/kelanakota/"
+            "url": "https://www.suarasurabaya.net/kelanakota/2026/kai-daop-8-surabaya-hentikan-sementara-15-perjalanan-ka-imbas-gempa-trenggalek/"
+          },
+          {
+            "url": "https://www.suarasurabaya.net/kelanakota/2026/5-tempat-gratis-rayakan-malam-tahun-baru-2027-di-surabaya-ada-pesta-kembang-api/"
           }
         ]
-      },
-      "SRC-003": {
-        "status": "not_due",
-        "reason": "09:00 bukan slot prakiraan; tidak backfill."
       },
       "SRC-004": {
         "status": "partial",
         "discovered": null,
         "original_opened": 1,
-        "eligible": null,
-        "added": 0,
+        "eligible": 1,
+        "added": 1,
         "duplicate": 0,
-        "rejected": null,
+        "rejected": 0,
         "deferred_unverified": null,
-        "reason": "Halaman Jawa Timur tidak menampilkan alert aktif dan tidak mencantumkan waktu pemutakhiran; URL alternatif tidak dapat diakses. Tidak menyimpulkan kondisi normal.",
+        "reason": "Nowcasting resmi 08:30 memuat area dan akhir 11:00 WIB; URL alternatif tidak dapat diakses.",
         "examples": [
           {
             "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/35"
           }
         ]
-      },
-      "SRC-005": {
-        "status": "not_due",
-        "reason": "09:00 bukan slot empat jam."
       },
       "SRC-006": {
         "status": "partial",
@@ -82,83 +105,62 @@
         "duplicate": 0,
         "rejected": null,
         "deferred_unverified": null,
-        "reason": "Indeks Pemkot tidak mengekstrak daftar; situs BPBD dan fallback Pusdalops tidak menunjukkan daftar kejadian aktual yang dapat divalidasi.",
+        "reason": "Indeks Pemkot tidak memuat daftar; BPBD dan Pusdalops tidak memberi cakupan kejadian terbaru yang cukup.",
         "examples": [
           {
             "url": "https://bpbd.surabaya.go.id/view/pusdalops"
           }
         ]
       },
-      "SRC-007": {
-        "status": "inactive",
-        "reason": "Tidak dipoll."
-      },
       "SRC-008": {
         "status": "partial",
-        "discovered": 20,
-        "original_opened": 4,
-        "eligible": 1,
-        "added": 1,
-        "duplicate": 0,
+        "discovered": null,
+        "original_opened": 3,
+        "eligible": null,
+        "added": 0,
+        "duplicate": 2,
         "rejected": 3,
         "deferred_unverified": null,
-        "reason": "Indeks tanpa waktu WIB; empat artikel asli terbaca, tiga di luar jendela P2, satu Doodle baru layak. Video AI tidak dapat dibuka dan kandidat lain belum tuntas.",
+        "reason": "Dua kilas balik dan satu laporan fenomena astronomi dari pengumuman lama tidak memberi perkembangan baru. Dua URL sudah di RSS. Indeks tanpa jam; kandidat lain belum tuntas.",
         "examples": [
           {
-            "url": "https://inet.detik.com/cyberlife/d-8820901/google-doodle-hari-ini-sambut-malam-tahun-baru-2027-ada-kembang-api"
+            "url": "https://inet.detik.com/cyberlife/d-8820971/juli-2026-registrasi-sim-card-pakai-biometrik-peluncuran-galaxy-z-fold8"
           }
         ]
       },
       "SRC-009": {
         "status": "partial",
         "discovered": null,
-        "original_opened": 5,
-        "eligible": 1,
-        "added": 1,
-        "duplicate": 1,
-        "rejected": 3,
+        "original_opened": 3,
+        "eligible": null,
+        "added": 0,
+        "duplicate": 2,
+        "rejected": 2,
         "deferred_unverified": null,
-        "reason": "Dua indeks memakai waktu relatif. Artikel aduan baru memuat pernyataan polisi; artikel Gresik sudah di feed, tiga kandidat malam sebelumnya di luar jendela P2 atau bukan alert aktif terverifikasi. Kandidat lain belum diperiksa tuntas.",
+        "reason": "Indeks relatif dan beberapa tautan berbeda dari judul. SIM dan posko aduan sudah di RSS; sholat bukan dari sumber P4 dan DBD Tulungagung di luar area langsung.",
         "examples": [
           {
-            "url": "https://www.detik.com/jatim/hukum-dan-kriminal/d-8820923/siasat-guru-sd-surabaya-pakai-data-wali-murid-untuk-pinjol-hingga-rp-2-m"
+            "url": "https://www.detik.com/jatim/berita/indeks"
           }
         ]
-      },
-      "SRC-010": {
-        "status": "merged",
-        "reason": "Fallback diperiksa melalui SRC-006; tidak dipoll terpisah."
-      },
-      "SRC-011": {
-        "status": "inactive",
-        "reason": "Tidak dipoll."
-      },
-      "SRC-012": {
-        "status": "not_due",
-        "reason": "09:00 bukan slot diagnostik."
-      },
-      "SRC-013": {
-        "status": "not_due",
-        "reason": "09:00 bukan slot diagnostik."
       },
       "local_discovery": {
         "status": "partial",
         "discovered": null,
-        "original_opened": 1,
+        "original_opened": 2,
         "eligible": null,
         "added": 0,
-        "duplicate": 0,
-        "rejected": 1,
+        "duplicate": 1,
+        "rejected": null,
         "deferred_unverified": null,
-        "reason": "Pencarian transportasi, utilitas, keselamatan, dan layanan: artikel konvoi asli di luar jendela, temuan lama dan laporan warga bukan bukti gangguan aktif, jadwal pajak hanya petunjuk di luar registry. Cakupan wilayah tidak tuntas.",
+        "reason": "Pencarian mobilitas, utilitas, keselamatan dan layanan terutama menemukan laporan lama; konfirmasi gempa dari BMKG digabung pada item KAI. Wilayah belum tuntas.",
         "examples": [
           {
-            "url": "https://www.suarasurabaya.net/kelanakota/2026/malam-tahun-baru-di-surabaya-polisi-antisipasi-konvoi-dan-pesta-miras/"
+            "url": "https://www.bmkg.go.id/?lang=EN"
           }
         ]
       }
-    },
-    "note": "Cakupan parsial; checkpoint tidak dimajukan. Tidak ada bukti impor atau publikasi eksternal pada run ini."
+    }
   },
   "recent_delivery_metadata": [
     {
@@ -393,6 +395,37 @@
       "canonical_url": "https://www.detik.com/jatim/hukum-dan-kriminal/d-8820923/siasat-guru-sd-surabaya-pakai-data-wali-murid-untuk-pinjol-hingga-rp-2-m",
       "category": "P2",
       "added_at": "2026-12-31T09:16:40+07:00",
+      "status": "in_rss_not_verified_imported"
+    },
+    {
+      "source_id": "SRC-004",
+      "guid": "urn:surabaya-news:bmkg:nowcast:35:2026-12-31T08:30+07:00",
+      "event_key": "jatim-nowcast-2026-12-31-0830",
+      "source_time": "2026-12-31T08:30:00+07:00",
+      "expires_at": "2026-12-31T11:00:00+07:00",
+      "canonical_url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/35",
+      "category": "P1",
+      "added_at": "2026-12-31T10:16:19+07:00",
+      "status": "in_rss_not_verified_imported"
+    },
+    {
+      "source_id": "SRC-002",
+      "guid": "urn:surabaya-news:ss:2026-12-31:gempa-trenggalek-gangguan-kai-daop8",
+      "event_key": "gempa-trenggalek-2026-12-31-091657-kai-daop8",
+      "source_time": "2026-12-31T09:57:00+07:00",
+      "canonical_url": "https://www.suarasurabaya.net/kelanakota/2026/kai-daop-8-surabaya-hentikan-sementara-15-perjalanan-ka-imbas-gempa-trenggalek/",
+      "category": "P1",
+      "added_at": "2026-12-31T10:16:19+07:00",
+      "status": "in_rss_not_verified_imported"
+    },
+    {
+      "source_id": "SRC-002",
+      "guid": "urn:surabaya-news:ss:2026-12-31:lokasi-perayaan-tahun-baru-surabaya",
+      "event_key": "surabaya-lokasi-perayaan-malam-tahun-baru-2026-12-31",
+      "source_time": "2026-12-31T09:29:00+07:00",
+      "canonical_url": "https://www.suarasurabaya.net/kelanakota/2026/5-tempat-gratis-rayakan-malam-tahun-baru-2027-di-surabaya-ada-pesta-kembang-api/",
+      "category": "P2",
+      "added_at": "2026-12-31T10:16:19+07:00",
       "status": "in_rss_not_verified_imported"
     }
   ],
