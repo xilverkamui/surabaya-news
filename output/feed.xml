@@ -5,22 +5,37 @@
     <link>https://github.com/xilverkamui/surabaya-news</link>
     <description>Berita riil terkurasi Surabaya Raya, layanan publik, dan teknologi nasional.</description>
     <language>id-ID</language>
-    <lastBuildDate>Thu, 31 Dec 2026 10:16:19 +0700</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 11:15:14 +0700</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/xilverkamui/surabaya-news/main/output/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
-      <title>BMKG: Waspadai hujan lebat di Surabaya dan sekitarnya hingga pukul 11.00 WIB</title>
+      <title>BMKG: Peringatan hujan lebat di Surabaya berlaku hingga pukul 13.00 WIB</title>
       <link>https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/35</link>
-      <guid isPermaLink="false">urn:surabaya-news:bmkg:nowcast:35:2026-12-31T08:30+07:00</guid>
-      <pubDate>Thu, 31 Dec 2026 10:16:19 +0700</pubDate>
+      <guid isPermaLink="false">urn:surabaya-news:bmkg:nowcast:35:2026-12-31T10:20+07:00</guid>
+      <pubDate>Thu, 31 Dec 2026 11:15:14 +0700</pubDate>
       <category>P1</category>
-      <description>Peringatan dini BMKG Jawa Timur pukul 08.30 WIB menyebut hujan sedang hingga lebat yang dapat disertai petir dan angin kencang berpotensi meluas ke Surabaya, termasuk Jambangan dan Wonokromo, serta sebagian Sidoarjo, Gresik, dan Kabupaten Mojokerto. Peringatan berlaku hingga pukul 11.00 WIB.
+      <description>BMKG Jawa Timur memperbarui peringatan pada pukul 10.20 WIB. Hujan sedang hingga lebat, disertai kemungkinan petir dan angin kencang, berpotensi meluas ke Surabaya, termasuk Jambangan dan Wonokromo, serta sejumlah kecamatan di Gresik. Peringatan berlaku hingga pukul 13.00 WIB.
 Sumber: BMKG Jawa Timur
-Waktu sumber: 31 Desember 2026, 08.30 WIB
+Waktu sumber: 31 Desember 2026, 10.20 WIB
 https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/35</description>
-      <content:encoded><![CDATA[Peringatan dini BMKG Jawa Timur pukul 08.30 WIB menyebut hujan sedang hingga lebat yang dapat disertai petir dan angin kencang berpotensi meluas ke Surabaya, termasuk Jambangan dan Wonokromo, serta sebagian Sidoarjo, Gresik, dan Kabupaten Mojokerto. Peringatan berlaku hingga pukul 11.00 WIB.<br/>
+      <content:encoded><![CDATA[BMKG Jawa Timur memperbarui peringatan pada pukul 10.20 WIB. Hujan sedang hingga lebat, disertai kemungkinan petir dan angin kencang, berpotensi meluas ke Surabaya, termasuk Jambangan dan Wonokromo, serta sejumlah kecamatan di Gresik. Peringatan berlaku hingga pukul 13.00 WIB.<br/>
 Sumber: BMKG Jawa Timur<br/>
-Waktu sumber: 31 Desember 2026, 08.30 WIB<br/>
+Waktu sumber: 31 Desember 2026, 10.20 WIB<br/>
 https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/35]]></content:encoded>
+    </item>
+    <item>
+      <title>BMKG revisi magnitudo gempa Trenggalek dari 6,8 menjadi 6,4</title>
+      <link>https://www.suarasurabaya.net/kelanakota/2026/bmkg-update-gempa-trenggalek-magnitudo-64-masyarakat-diminta-tetap-tenang/</link>
+      <guid isPermaLink="false">urn:surabaya-news:ss:2026-12-31:gempa-trenggalek-revisi-m64</guid>
+      <pubDate>Thu, 31 Dec 2026 11:15:14 +0700</pubDate>
+      <category>P2</category>
+      <description>BMKG memperbarui hasil analisis gempa yang terjadi pukul 09.16 WIB di laut tenggara Trenggalek. Magnitudo direvisi dari 6,8 menjadi 6,4, dengan kedalaman terbaru 71 kilometer. BMKG menyatakan gempa ini tidak berpotensi tsunami dan mengimbau warga menghindari bangunan yang retak atau rusak.
+Sumber: Suara Surabaya dan BMKG
+Waktu sumber: 31 Desember 2026, 10.49 WIB
+https://www.suarasurabaya.net/kelanakota/2026/bmkg-update-gempa-trenggalek-magnitudo-64-masyarakat-diminta-tetap-tenang/</description>
+      <content:encoded><![CDATA[BMKG memperbarui hasil analisis gempa yang terjadi pukul 09.16 WIB di laut tenggara Trenggalek. Magnitudo direvisi dari 6,8 menjadi 6,4, dengan kedalaman terbaru 71 kilometer. BMKG menyatakan gempa ini tidak berpotensi tsunami dan mengimbau warga menghindari bangunan yang retak atau rusak.<br/>
+Sumber: Suara Surabaya dan BMKG<br/>
+Waktu sumber: 31 Desember 2026, 10.49 WIB<br/>
+https://www.suarasurabaya.net/kelanakota/2026/bmkg-update-gempa-trenggalek-magnitudo-64-masyarakat-diminta-tetap-tenang/]]></content:encoded>
     </item>
     <item>
       <title>KAI Daop 8 Surabaya hentikan sementara 15 perjalanan usai gempa Trenggalek</title>

@@ -12,8 +12,8 @@
     {
       "id": "SRC-002",
       "status": "limited",
-      "last_checked_wib": "2026-12-31T10:16:19+07:00",
-      "note": "KAI dan panduan lima lokasi lolos. Gempa digabung sebagai konteks KAI; dua berita 30 Desember di luar jendela dan satu artikel teknologi di luar Kelana Kota. Cakupan belum tuntas.",
+      "last_checked_wib": "2026-12-31T11:15:14+07:00",
+      "note": "Koreksi resmi magnitudo lolos. Dua artikel 30 Desember di luar jendela; liputan KAI/Kalimas sudah terwakili. Indeks bukan bukti semua kandidat tuntas.",
       "origin": "Newsroom_current_run"
     },
     {
@@ -26,8 +26,8 @@
     {
       "id": "SRC-004",
       "status": "limited",
-      "last_checked_wib": "2026-12-31T10:16:19+07:00",
-      "note": "Nowcasting resmi 08:30 memuat area dan akhir 11:00 WIB; URL alternatif tidak dapat diakses.",
+      "last_checked_wib": "2026-12-31T11:15:14+07:00",
+      "note": "Nowcast 10.20 berlaku sampai 13.00 dan menggantikan alert yang berakhir 11.00; endpoint alternatif tidak dapat dibuka.",
       "origin": "Newsroom_current_run"
     },
     {
@@ -40,8 +40,8 @@
     {
       "id": "SRC-006",
       "status": "limited",
-      "last_checked_wib": "2026-12-31T10:16:19+07:00",
-      "note": "Indeks Pemkot tidak memuat daftar; BPBD dan Pusdalops tidak memberi cakupan kejadian terbaru yang cukup.",
+      "last_checked_wib": "2026-12-31T11:15:14+07:00",
+      "note": "Indeks Pemkot tidak memuat daftar artikel; situs BPBD dan Pusdalops tidak menetapkan cakupan kejadian terkini.",
       "origin": "Newsroom_current_run"
     },
     {
@@ -54,15 +54,15 @@
     {
       "id": "SRC-008",
       "status": "limited",
-      "last_checked_wib": "2026-12-31T10:16:19+07:00",
-      "note": "Dua kilas balik dan satu laporan fenomena astronomi dari pengumuman lama tidak memberi perkembangan baru. Dua URL sudah di RSS. Indeks tanpa jam; kandidat lain belum tuntas.",
+      "last_checked_wib": "2026-12-31T11:15:14+07:00",
+      "note": "Tautan indeks tidak selalu cocok dengan judul; galeri meme ditolak, berita lain belum diverifikasi tuntas.",
       "origin": "Newsroom_current_run"
     },
     {
       "id": "SRC-009",
       "status": "limited",
-      "last_checked_wib": "2026-12-31T10:16:19+07:00",
-      "note": "Indeks relatif dan beberapa tautan berbeda dari judul. SIM dan posko aduan sudah di RSS; sholat bukan dari sumber P4 dan DBD Tulungagung di luar area langsung.",
+      "last_checked_wib": "2026-12-31T11:15:14+07:00",
+      "note": "Waktu indeks relatif; tautan yang dibuka tidak sesuai judul indeks. Liputan gempa belum memberi pembaruan lokal terverifikasi di luar koreksi BMKG.",
       "origin": "Newsroom_current_run"
     },
     {
@@ -96,8 +96,8 @@
   ],
   "local_discovery": {
     "status": "limited",
-    "last_checked_wib": "2026-12-31T10:16:19+07:00",
+    "last_checked_wib": "2026-12-31T11:15:14+07:00",
     "origin": "Newsroom_current_run",
-    "note": "Pencarian mobilitas, utilitas, keselamatan dan layanan terutama menemukan laporan lama; konfirmasi gempa dari BMKG digabung pada item KAI. Wilayah belum tuntas."
+    "note": "Siaran BMKG menguatkan koreksi gempa; tidak ada konfirmasi yang cukup untuk status terbaru KAI, utilitas atau layanan lain. Cakupan parsial."
   }
 }
