@@ -4,73 +4,53 @@
   "publisher_import_verified": false,
   "publisher_publication_verified": false,
   "last_run": {
-    "started_at": "2027-01-01T04:12:17+07:00",
-    "at_wib": "2027-01-01T04:15:35+07:00",
+    "started_at": "2027-01-01T05:12:17+07:00",
+    "at_wib": "2027-01-01T05:16:38+07:00",
     "trigger": "schedule",
-    "slot_wib": "04:00",
+    "slot_wib": "05:00",
     "mode": "live_rss",
     "result": "prepared_for_github_verification",
     "added": 1,
     "removed_expired": 0,
     "removed_superseded": 0,
     "removed_non_news": 0,
-    "retained": 28,
-    "total_items": 29,
+    "retained": 29,
+    "total_items": 30,
     "categories": {
       "P1": 2,
-      "P2": 26,
+      "P2": 27,
       "P4": 1
     },
     "added_categories": {
       "P1": 0,
-      "P2": 0,
-      "P4": 1
+      "P2": 1,
+      "P4": 0
     },
     "coverage_complete": false,
     "editorial_outcome": "NEWS_ADDED",
     "curation_audit": {
       "SRC-001": {
-        "status": "complete",
-        "discovered": 1,
-        "original_opened": 1,
-        "eligible": 1,
-        "added": 1,
-        "duplicate": 0,
-        "rejected": 0,
-        "deferred_unverified": 0,
-        "reason": "Feed Kemenag: tanggal Masehi dan Hijriah serta enam waktu WIB cocok untuk catch-up Surabaya.",
-        "examples": [
-          "https://raw.githubusercontent.com/xilverkamui/rss-prayer-times/main/output/prayer_times_surabaya.xml"
-        ]
+        "status": "not_due",
+        "reason": "Jadwal hari ini sudah ada dalam RSS."
       },
       "SRC-002": {
         "status": "partial",
         "discovered": null,
-        "original_opened": 0,
-        "eligible": null,
+        "original_opened": 4,
+        "eligible": 0,
         "added": 0,
-        "duplicate": null,
-        "rejected": null,
+        "duplicate": 0,
+        "rejected": 4,
         "deferred_unverified": null,
-        "reason": "Indeks Kelana Kota bertanggal dibaca sebagian; tiga petunjuk lokal belum diperiksa di halaman asli.",
+        "reason": "Dua halaman Kelana Kota bertanggal; artikel Kalimas 22.50 di luar lookback 6 jam, tiga laporan perayaan tidak memberi perkembangan praktis yang masih berlaku.",
         "examples": [
-          "https://www.suarasurabaya.net/kelanakota/"
+          "https://www.suarasurabaya.net/kelanakota/",
+          "https://www.suarasurabaya.net/kelanakota/2026/pemkot-surabaya-launching-ulang-wisata-kalimas-jadi-opsi-wisata-masyarakat-tiap-akhir-pekan/"
         ]
       },
       "SRC-003": {
-        "status": "partial",
-        "discovered": null,
-        "original_opened": 2,
-        "eligible": null,
-        "added": 0,
-        "duplicate": null,
-        "rejected": null,
-        "deferred_unverified": null,
-        "reason": "Halaman resmi Kota Surabaya dan Jambangan dibuka; jam, suhu dan waktu pemutakhiran untuk sisa slot belum dicocokkan.",
-        "examples": [
-          "https://www.bmkg.go.id/cuaca/prakiraan-cuaca/35.78",
-          "https://www.bmkg.go.id/cuaca/prakiraan-cuaca/35.78.23.1001"
-        ]
+        "status": "not_due",
+        "reason": "Bukan slot prakiraan."
       },
       "SRC-004": {
         "status": "complete",
@@ -81,24 +61,14 @@
         "duplicate": 0,
         "rejected": 0,
         "deferred_unverified": 0,
-        "reason": "Halaman resmi BMKG menampilkan tidak ada nowcasting aktif di Jawa Timur pada pemeriksaan.",
+        "reason": "Halaman resmi menyatakan tidak ada nowcasting aktif di Jawa Timur saat diperiksa.",
         "examples": [
           "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/35"
         ]
       },
       "SRC-005": {
-        "status": "partial",
-        "discovered": null,
-        "original_opened": 0,
-        "eligible": null,
-        "added": 0,
-        "duplicate": null,
-        "rejected": null,
-        "deferred_unverified": null,
-        "reason": "Beranda PDAM dibuka; indeks bertanggal dan pengumuman asli belum diperiksa.",
-        "examples": [
-          "https://www.pdam-sby.go.id/"
-        ]
+        "status": "not_due",
+        "reason": "Bukan slot empat-jam."
       },
       "SRC-006": {
         "status": "partial",
@@ -109,96 +79,79 @@
         "duplicate": null,
         "rejected": null,
         "deferred_unverified": null,
-        "reason": "Beranda BPBD dibuka; kejadian aktif dan cakupan Pemkot belum diperiksa tuntas.",
+        "reason": "Indeks BPBD menampilkan berita lama dan ekstraksi daftar Pemkot tidak lengkap; fallback belum menutup jendela.",
         "examples": [
-          "https://bpbd.surabaya.go.id/"
+          "https://bpbd.surabaya.go.id/",
+          "https://www.surabaya.go.id/id/berita"
         ]
       },
       "SRC-007": {
         "status": "inactive",
-        "reason": "Tidak dipantau terpisah pada produksi."
+        "reason": "Tidak aktif."
       },
       "SRC-008": {
         "status": "partial",
         "discovered": null,
-        "original_opened": 0,
-        "eligible": null,
+        "original_opened": 4,
+        "eligible": 0,
         "added": 0,
-        "duplicate": null,
-        "rejected": null,
+        "duplicate": 0,
+        "rejected": 4,
         "deferred_unverified": null,
-        "reason": "Indeks dibuka; waktu dan artikel asli belum diperiksa.",
+        "reason": "Indeks dan pencarian fallback dibaca sebagian; laporan ASUS 22.30 serta tiga artikel lain dibuka tetapi lebih tua dari lookback 6 jam. Cakupan belum tuntas.",
         "examples": [
-          "https://inet.detik.com/indeks"
+          "https://inet.detik.com/indeks",
+          "https://inet.detik.com/security/d-8822046/asus-sarankan-239-model-laptop-dipensiunkan-celah-keamanan-tak-bisa-ditambal"
         ]
       },
       "SRC-009": {
         "status": "partial",
         "discovered": null,
-        "original_opened": 0,
-        "eligible": null,
-        "added": 0,
-        "duplicate": null,
-        "rejected": null,
+        "original_opened": 3,
+        "eligible": 1,
+        "added": 1,
+        "duplicate": 0,
+        "rejected": 2,
         "deferred_unverified": null,
-        "reason": "Indeks dibuka; petunjuk prakiraan dan jadwal sholat tidak dipakai melalui indeks berita. Cakupan dan artikel asli belum lengkap.",
+        "reason": "Dua halaman indeks dengan waktu relatif dan fallback; peluncuran Kalimas 00.10 WIB menambah konfirmasi operasi rutin setelah pengumuman awal. Berita limbah 22.30 di luar lookback; penyekatan Cito tidak terverifikasi masih aktif.",
         "examples": [
-          "https://www.detik.com/jatim/berita/indeks"
+          "https://www.detik.com/jatim/berita/indeks",
+          "https://www.detik.com/jatim/wisata/d-8822524/ganti-tahun-wisata-perahu-kalimas-surabaya-punya-wajah-baru",
+          "https://www.detik.com/jatim/berita/d-8821871/limbah-b3-dibersihkan-usai-7-bulan-cemari-permukiman-di-mojokerto"
         ]
       },
       "SRC-010": {
         "status": "merged",
-        "reason": "Tidak dipantau terpisah pada produksi."
+        "reason": "Melalui SRC-006."
       },
       "SRC-011": {
         "status": "inactive",
-        "reason": "Tidak dipantau terpisah pada produksi."
+        "reason": "Tidak aktif."
       },
       "SRC-012": {
-        "status": "partial",
-        "discovered": null,
-        "original_opened": 0,
-        "eligible": null,
-        "added": 0,
-        "duplicate": null,
-        "rejected": null,
-        "deferred_unverified": null,
-        "reason": "Beranda diagnostik dibuka; jam absolut, URL asli dan freshness belum diverifikasi. Tidak untuk rilis.",
-        "examples": [
-          "https://www.cnbcindonesia.com/"
-        ]
+        "status": "not_due",
+        "reason": "Bukan slot diagnostik."
       },
       "SRC-013": {
-        "status": "partial",
-        "discovered": null,
-        "original_opened": 0,
-        "eligible": null,
-        "added": 0,
-        "duplicate": null,
-        "rejected": null,
-        "deferred_unverified": null,
-        "reason": "Halaman Tech diagnostik dibuka; jam absolut, URL asli dan freshness belum diverifikasi. Tidak untuk rilis.",
-        "examples": [
-          "https://www.cnbcindonesia.com/tech"
-        ]
+        "status": "not_due",
+        "reason": "Bukan slot diagnostik."
       },
       "local_discovery": {
         "status": "partial",
         "discovered": null,
-        "original_opened": 0,
+        "original_opened": 1,
         "eligible": null,
         "added": 0,
         "duplicate": null,
         "rejected": null,
         "deferred_unverified": null,
-        "reason": "Pencarian lokal mengembalikan petunjuk cuaca dan kesiapsiagaan, termasuk laporan lama; tidak ada artikel asli dibuka.",
+        "reason": "Pencarian mobilitas, utilitas, keselamatan dan layanan dilakukan. Hasil didominasi pemberitahuan lama dan agenda pergantian tahun; tidak ada tambahan unik yang terverifikasi.",
         "examples": [
-          "https://www.surabaya.go.id/id/berita/26111/bpbd-surabaya-minta-warga-waspada-cuaca-ekstrem-hingga-4-januari-2027",
-          "https://www.surabaya.go.id/id/berita/26115/antisipasi-cuaca-ekstrem-pemkot-surabaya-petakan-titik-rawan-genangan"
+          "https://www.detik.com/jatim/berita/d-8821694/malam-tahun-baru-2027-cek-rekayasa-lalu-lintas-di-sejumlah-wilayah-jatim"
         ]
       }
     },
-    "note": "Kurasi dihentikan pada cutoff 120 detik sejak awal run. Jadwal sholat dirilis pada slot susulan; cakupan lain belum lengkap. Checkpoint yang belum lengkap dan riwayat distribusi dipertahankan."
+    "note": "Subset terverifikasi. Tidak ada checkpoint P2 yang dimajukan. Distribusi eksternal tidak diperiksa."
   },
   "recent_delivery_metadata": [
     {
@@ -585,6 +538,16 @@
       "expires_at": "2027-01-02T00:00:00+07:00",
       "canonical_url": "https://github.com/xilverkamui/rss-prayer-times#2027-01-01",
       "added_at": "2027-01-01T04:15:35+07:00",
+      "status": "in_rss_not_verified_imported"
+    },
+    {
+      "guid": "urn:surabaya-news:detikjatim:8822524",
+      "category": "P2",
+      "source_id": "SRC-009",
+      "event_key": "surabaya-kalimas-resmi-buka-atraksi-rutin-2026-12-31",
+      "source_time": "2027-01-01T00:10:00+07:00",
+      "canonical_url": "https://www.detik.com/jatim/wisata/d-8822524/ganti-tahun-wisata-perahu-kalimas-surabaya-punya-wajah-baru",
+      "added_at": "2027-01-01T05:16:38+07:00",
       "status": "in_rss_not_verified_imported"
     }
   ],

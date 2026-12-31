@@ -12,8 +12,8 @@
     {
       "id": "SRC-002",
       "status": "limited",
-      "last_checked_wib": "2027-01-01T04:15:35+07:00",
-      "note": "Indeks Kelana Kota bertanggal dibaca sebagian; tiga petunjuk lokal belum diperiksa di halaman asli.",
+      "last_checked_wib": "2027-01-01T05:16:38+07:00",
+      "note": "Dua halaman Kelana Kota bertanggal; artikel Kalimas 22.50 di luar lookback 6 jam, tiga laporan perayaan tidak memberi perkembangan praktis yang masih berlaku.",
       "origin": "Newsroom_current_run"
     },
     {
@@ -26,8 +26,8 @@
     {
       "id": "SRC-004",
       "status": "ok",
-      "last_checked_wib": "2027-01-01T04:15:35+07:00",
-      "note": "Halaman resmi BMKG menampilkan tidak ada nowcasting aktif di Jawa Timur pada pemeriksaan.",
+      "last_checked_wib": "2027-01-01T05:16:38+07:00",
+      "note": "Halaman resmi menyatakan tidak ada nowcasting aktif di Jawa Timur saat diperiksa.",
       "origin": "Newsroom_current_run"
     },
     {
@@ -40,8 +40,8 @@
     {
       "id": "SRC-006",
       "status": "limited",
-      "last_checked_wib": "2027-01-01T04:15:35+07:00",
-      "note": "Beranda BPBD dibuka; kejadian aktif dan cakupan Pemkot belum diperiksa tuntas.",
+      "last_checked_wib": "2027-01-01T05:16:38+07:00",
+      "note": "Indeks BPBD menampilkan berita lama dan ekstraksi daftar Pemkot tidak lengkap; fallback belum menutup jendela.",
       "origin": "Newsroom_current_run"
     },
     {
@@ -54,15 +54,15 @@
     {
       "id": "SRC-008",
       "status": "limited",
-      "last_checked_wib": "2027-01-01T04:15:35+07:00",
-      "note": "Indeks dibuka; waktu dan artikel asli belum diperiksa.",
+      "last_checked_wib": "2027-01-01T05:16:38+07:00",
+      "note": "Indeks dan pencarian fallback dibaca sebagian; laporan ASUS 22.30 serta tiga artikel lain dibuka tetapi lebih tua dari lookback 6 jam. Cakupan belum tuntas.",
       "origin": "Newsroom_current_run"
     },
     {
       "id": "SRC-009",
       "status": "limited",
-      "last_checked_wib": "2027-01-01T04:15:35+07:00",
-      "note": "Indeks dibuka; petunjuk prakiraan dan jadwal sholat tidak dipakai melalui indeks berita. Cakupan dan artikel asli belum lengkap.",
+      "last_checked_wib": "2027-01-01T05:16:38+07:00",
+      "note": "Dua halaman indeks dengan waktu relatif dan fallback; peluncuran Kalimas 00.10 WIB menambah konfirmasi operasi rutin setelah pengumuman awal. Berita limbah 22.30 di luar lookback; penyekatan Cito tidak terverifikasi masih aktif.",
       "origin": "Newsroom_current_run"
     },
     {
@@ -96,8 +96,8 @@
   ],
   "local_discovery": {
     "status": "limited",
-    "last_checked_wib": "2027-01-01T04:15:35+07:00",
+    "last_checked_wib": "2027-01-01T05:16:38+07:00",
     "origin": "Newsroom_current_run",
-    "note": "Pencarian lokal mengembalikan petunjuk cuaca dan kesiapsiagaan, termasuk laporan lama; tidak ada artikel asli dibuka."
+    "note": "Pencarian mobilitas, utilitas, keselamatan dan layanan dilakukan. Hasil didominasi pemberitahuan lama dan agenda pergantian tahun; tidak ada tambahan unik yang terverifikasi."
   }
 }
