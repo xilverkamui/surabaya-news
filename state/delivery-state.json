@@ -4,10 +4,10 @@
   "publisher_import_verified": false,
   "publisher_publication_verified": false,
   "last_run": {
-    "started_at": "2027-01-01T01:12:18+07:00",
-    "at_wib": "2027-01-01T01:26:26+07:00",
+    "started_at": "2027-01-01T02:12:17+07:00",
+    "at_wib": "2027-01-01T02:26:48+07:00",
     "trigger": "schedule",
-    "slot_wib": "01:00",
+    "slot_wib": "02:00",
     "mode": "live_rss",
     "result": "prepared_for_github_verification",
     "added": 0,
@@ -38,7 +38,7 @@
         "duplicate": null,
         "rejected": null,
         "deferred_unverified": null,
-        "reason": "Batas riset 120 detik sejak pemanggilan terjadwal sudah terlewati ketika pembacaan input wajib selesai. Slot 01:00 hanya untuk persiapan; belum masuk slot rilis.",
+        "reason": "Batas riset 120 detik sejak pemanggilan terjadwal telah terlewati sebelum kurasi.",
         "examples": []
       },
       "SRC-002": {
@@ -50,7 +50,7 @@
         "duplicate": null,
         "rejected": null,
         "deferred_unverified": null,
-        "reason": "Batas riset 120 detik sejak pemanggilan terjadwal sudah terlewati ketika pembacaan input wajib selesai.",
+        "reason": "Batas riset 120 detik sejak pemanggilan terjadwal telah terlewati sebelum kurasi.",
         "examples": []
       },
       "SRC-003": {
@@ -66,7 +66,7 @@
         "duplicate": null,
         "rejected": null,
         "deferred_unverified": null,
-        "reason": "Batas riset 120 detik sejak pemanggilan terjadwal sudah terlewati ketika pembacaan input wajib selesai.",
+        "reason": "Batas riset 120 detik sejak pemanggilan terjadwal telah terlewati sebelum kurasi.",
         "examples": []
       },
       "SRC-005": {
@@ -82,7 +82,7 @@
         "duplicate": null,
         "rejected": null,
         "deferred_unverified": null,
-        "reason": "Batas riset 120 detik sejak pemanggilan terjadwal sudah terlewati ketika pembacaan input wajib selesai.",
+        "reason": "Batas riset 120 detik sejak pemanggilan terjadwal telah terlewati sebelum kurasi.",
         "examples": []
       },
       "SRC-007": {
@@ -98,7 +98,7 @@
         "duplicate": null,
         "rejected": null,
         "deferred_unverified": null,
-        "reason": "Batas riset 120 detik sejak pemanggilan terjadwal sudah terlewati ketika pembacaan input wajib selesai.",
+        "reason": "Batas riset 120 detik sejak pemanggilan terjadwal telah terlewati sebelum kurasi.",
         "examples": []
       },
       "SRC-009": {
@@ -110,7 +110,7 @@
         "duplicate": null,
         "rejected": null,
         "deferred_unverified": null,
-        "reason": "Batas riset 120 detik sejak pemanggilan terjadwal sudah terlewati ketika pembacaan input wajib selesai.",
+        "reason": "Batas riset 120 detik sejak pemanggilan terjadwal telah terlewati sebelum kurasi.",
         "examples": []
       },
       "SRC-010": {
@@ -138,11 +138,11 @@
         "duplicate": null,
         "rejected": null,
         "deferred_unverified": null,
-        "reason": "Batas riset 120 detik sejak pemanggilan terjadwal sudah terlewati ketika pembacaan input wajib selesai.",
+        "reason": "Batas riset 120 detik sejak pemanggilan terjadwal telah terlewati sebelum kurasi.",
         "examples": []
       }
     },
-    "note": "Batas riset 120 detik sejak pemanggilan terjadwal sudah terlewati ketika pembacaan input wajib selesai. Tidak ada kandidat dinilai; checkpoint, status sumber dan distribusi historis dipertahankan."
+    "note": "Batas riset 120 detik sejak pemanggilan terjadwal telah terlewati sebelum kurasi. Sumber belum diperiksa, termasuk jadwal sholat pada slot rilis; tidak ada kandidat dinilai. Checkpoint, status sumber dan riwayat distribusi dipertahankan."
   },
   "recent_delivery_metadata": [
     {
