@@ -4,26 +4,26 @@
   "publisher_import_verified": false,
   "publisher_publication_verified": false,
   "last_run": {
-    "started_at": "2026-12-31T13:12:17+07:00",
-    "at_wib": "2026-12-31T13:15:31+07:00",
+    "started_at": "2026-12-31T14:12:21+07:00",
+    "at_wib": "2026-12-31T14:15:21+07:00",
     "trigger": "schedule",
-    "slot_wib": "13:00",
+    "slot_wib": "14:00",
     "mode": "live_rss",
     "result": "prepared_for_github_verification",
-    "added": 3,
-    "removed_expired": 2,
+    "added": 2,
+    "removed_expired": 0,
     "removed_superseded": 0,
     "removed_non_news": 0,
-    "retained": 25,
-    "total_items": 28,
+    "retained": 28,
+    "total_items": 30,
     "categories": {
-      "P1": 2,
-      "P2": 25,
+      "P1": 3,
+      "P2": 26,
       "P4": 1
     },
     "added_categories": {
       "P1": 1,
-      "P2": 2,
+      "P2": 1,
       "P4": 0
     },
     "coverage_complete": false,
@@ -31,38 +31,41 @@
     "curation_audit": {
       "SRC-001": {
         "status": "not_due",
-        "reason": "Jadwal hari ini sudah ada; catch-up tidak diperlukan."
+        "reason": "Jadwal 31 Desember sudah ada; catch-up tidak diperlukan."
       },
       "SRC-002": {
         "status": "partial",
         "discovered": null,
-        "original_opened": 3,
-        "eligible": 1,
-        "added": 1,
-        "duplicate": 4,
-        "rejected": 2,
+        "original_opened": 2,
+        "eligible": 2,
+        "added": 2,
+        "duplicate": null,
+        "rejected": null,
         "deferred_unverified": null,
-        "reason": "Laporan kerusakan BNPB terkonfirmasi; liputan terkait magnitudo, Kalimas, KAI dan agenda tahun baru sesuai kejadian yang sudah tercatat. Dua liputan sidang tidak dipilih; halaman lama belum dicakup.",
+        "reason": "Dua artikel asli mengenai penyekatan dan Terminal Purabaya lolos; indeks tidak mencakup seluruh jendela enam jam.",
         "examples": [
           {
-            "url": "https://www.suarasurabaya.net/kelanakota/2026/bnpb-belum-ada-laporan-korban-jiwa-akibat-gempa-m-64-trenggalek-tapi-sejumlah-bangunan-rusak/"
+            "url": "https://www.suarasurabaya.net/kelanakota/2026/polres-pelabuhan-tanjung-perak-terapkan-penyekatan-2-titik-jelang-tahun-baru-2027-ini-rekayasanya/"
+          },
+          {
+            "url": "https://www.suarasurabaya.net/kelanakota/2026/puncak-gelombang-ii-nataru-terminal-purabaya-perkirakan-penumpang-tembus-55-ribu-orang/"
           }
         ]
       },
       "SRC-003": {
         "status": "not_due",
-        "reason": "Di luar slot."
+        "reason": "Di luar slot prakiraan."
       },
       "SRC-004": {
         "status": "partial",
         "discovered": null,
         "original_opened": 1,
-        "eligible": 1,
-        "added": 1,
-        "duplicate": 0,
-        "rejected": 0,
+        "eligible": 0,
+        "added": 0,
+        "duplicate": 1,
+        "rejected": null,
         "deferred_unverified": null,
-        "reason": "Nowcast 12.30 berlaku sampai 15.00; endpoint alternatif tidak dapat diakses.",
+        "reason": "Nowcast Jawa Timur 12.30 sudah tercatat; kanal alternatif tidak dapat diakses.",
         "examples": [
           {
             "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/35"
@@ -71,7 +74,7 @@
       },
       "SRC-005": {
         "status": "not_due",
-        "reason": "Di luar slot."
+        "reason": "Di luar slot empat jam."
       },
       "SRC-006": {
         "status": "partial",
@@ -82,10 +85,13 @@
         "duplicate": null,
         "rejected": null,
         "deferred_unverified": null,
-        "reason": "Indeks Pemkot tidak menampilkan artikel dan halaman BPBD/Pusdalops tidak memberikan daftar kejadian terkini.",
+        "reason": "Situs BPBD menampilkan daftar lama; indeks Pemkot tidak menyajikan daftar artikel. Temuan pencarian tidak memberi pembaruan terverifikasi.",
         "examples": [
           {
-            "url": "https://bpbd.surabaya.go.id/view/pusdalops"
+            "url": "https://bpbd.surabaya.go.id/"
+          },
+          {
+            "url": "https://www.surabaya.go.id/id/berita"
           }
         ]
       },
@@ -96,16 +102,16 @@
       "SRC-008": {
         "status": "partial",
         "discovered": null,
-        "original_opened": 1,
-        "eligible": 1,
-        "added": 1,
-        "duplicate": 2,
-        "rejected": 1,
-        "deferred_unverified": null,
-        "reason": "Pemberitahuan Astro diverifikasi melalui artikel asli; dua calon sudah ada dan unggahan reaksi gempa tidak layak. Indeks tanpa waktu absolut.",
+        "original_opened": 2,
+        "eligible": null,
+        "added": 0,
+        "duplicate": null,
+        "rejected": 2,
+        "deferred_unverified": 1,
+        "reason": "Indeks tanpa jam, dua tautan tidak cocok dengan judul indeks; berita dugaan revisi PP 71 tanpa artikel asli yang cocok ditahan.",
         "examples": [
           {
-            "url": "https://inet.detik.com/security/d-8821243/astro-alami-insiden-siber-data-pribadi-pengguna-bocor"
+            "url": "https://inet.detik.com/indeks"
           }
         ]
       },
@@ -113,21 +119,24 @@
         "status": "partial",
         "discovered": null,
         "original_opened": 2,
-        "eligible": null,
+        "eligible": 0,
         "added": 0,
-        "duplicate": null,
-        "rejected": 2,
+        "duplicate": 1,
+        "rejected": 1,
         "deferred_unverified": null,
-        "reason": "Dua tautan asli tidak cocok dengan judul indeks dan tidak menjelaskan dampak baru di Surabaya Raya; cakupan tidak lengkap.",
+        "reason": "Halaman lanjutan tidak mutakhir; laporan Taman Cahaya bertumpang tindih dengan agenda yang sudah ada, dan pembaruan gempa tidak menetapkan dampak material baru di Surabaya Raya.",
         "examples": [
           {
             "url": "https://www.detik.com/jatim/berita/indeks"
+          },
+          {
+            "url": "https://www.detik.com/jatim/berita/d-8821296/ada-pesta-kembang-api-di-taman-cahaya-surabaya-saat-tahun-baru"
           }
         ]
       },
       "SRC-010": {
         "status": "merged",
-        "reason": "Diperiksa melalui SRC-006."
+        "reason": "Bagian dari SRC-006; tidak dipoll terpisah."
       },
       "SRC-011": {
         "status": "inactive",
@@ -135,30 +144,33 @@
       },
       "SRC-012": {
         "status": "not_due",
-        "reason": "Di luar slot."
+        "reason": "Di luar slot diagnostik."
       },
       "SRC-013": {
         "status": "not_due",
-        "reason": "Di luar slot."
+        "reason": "Di luar slot diagnostik."
       },
       "local_discovery": {
         "status": "partial",
         "discovered": null,
-        "original_opened": 0,
-        "eligible": null,
+        "original_opened": 2,
+        "eligible": 1,
         "added": 0,
         "duplicate": 1,
         "rejected": null,
         "deferred_unverified": null,
-        "reason": "Temuan penghentian KAI sudah terwakili. Tidak cukup bukti pembaruan layanan, utilitas, maupun rekayasa lalu lintas yang memenuhi freshness.",
+        "reason": "Penyekatan ditemukan dan dihitung di SRC-002; tidak ada tambahan utilitas, keselamatan atau layanan yang lolos verifikasi dalam cakupan parsial.",
         "examples": [
           {
-            "url": "https://www.detik.com/jatim/berita/d-8821088/gempa-guncang-trenggalek-kai-hentikan-sementara-15-perjalanan-ka/amp"
+            "url": "https://www.suarasurabaya.net/kelanakota/2026/polres-pelabuhan-tanjung-perak-terapkan-penyekatan-2-titik-jelang-tahun-baru-2027-ini-rekayasanya/"
+          },
+          {
+            "url": "https://www.detik.com/jatim/berita/d-8819581/rekayasa-lalu-lintas-dan-jalur-rawan-macet-di-jatim-truk-setop-dulu"
           }
         ]
       }
     },
-    "note": "Cakupan parsial; tidak memajukan checkpoint. Riset berhenti pada batas 120 detik sejak INIT; hanya kandidat yang sudah terverifikasi disertakan."
+    "note": "Riset opsional dihentikan pada batas waktu INIT; cakupan parsial dan tidak ada checkpoint yang dimajukan."
   },
   "recent_delivery_metadata": [
     {
@@ -478,6 +490,26 @@
       "guid": "urn:surabaya-news:ss:2026-12-31:gempa-trenggalek-dampak-bangunan-bnpb",
       "category": "P2",
       "added_at": "2026-12-31T13:15:31+07:00",
+      "status": "in_rss_not_verified_imported"
+    },
+    {
+      "source_id": "SRC-002",
+      "guid": "urn:surabaya-news:ss:2026-12-31:penyekatan-tanjung-perak-tahun-baru",
+      "event_key": "tanjung-perak-penyekatan-suramadu-margomulyo-2026-12-31",
+      "source_time": "2026-12-31T13:26:00+07:00",
+      "canonical_url": "https://www.suarasurabaya.net/kelanakota/2026/polres-pelabuhan-tanjung-perak-terapkan-penyekatan-2-titik-jelang-tahun-baru-2027-ini-rekayasanya/",
+      "category": "P1",
+      "added_at": "2026-12-31T14:15:21+07:00",
+      "status": "in_rss_not_verified_imported"
+    },
+    {
+      "source_id": "SRC-002",
+      "guid": "urn:surabaya-news:ss:2026-12-31:purabaya-puncak-penumpang-nataru",
+      "event_key": "purabaya-puncak-gelombang-kedua-nataru-2026-12-31",
+      "source_time": "2026-12-31T13:40:00+07:00",
+      "canonical_url": "https://www.suarasurabaya.net/kelanakota/2026/puncak-gelombang-ii-nataru-terminal-purabaya-perkirakan-penumpang-tembus-55-ribu-orang/",
+      "category": "P2",
+      "added_at": "2026-12-31T14:15:21+07:00",
       "status": "in_rss_not_verified_imported"
     }
   ],

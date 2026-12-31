@@ -12,8 +12,8 @@
     {
       "id": "SRC-002",
       "status": "limited",
-      "last_checked_wib": "2026-12-31T13:15:31+07:00",
-      "note": "Laporan kerusakan BNPB terkonfirmasi; liputan terkait magnitudo, Kalimas, KAI dan agenda tahun baru sesuai kejadian yang sudah tercatat. Dua liputan sidang tidak dipilih; halaman lama belum dicakup.",
+      "last_checked_wib": "2026-12-31T14:15:21+07:00",
+      "note": "Dua artikel asli mengenai penyekatan dan Terminal Purabaya lolos; indeks tidak mencakup seluruh jendela enam jam.",
       "origin": "Newsroom_current_run"
     },
     {
@@ -26,8 +26,8 @@
     {
       "id": "SRC-004",
       "status": "limited",
-      "last_checked_wib": "2026-12-31T13:15:31+07:00",
-      "note": "Nowcast 12.30 berlaku sampai 15.00; endpoint alternatif tidak dapat diakses.",
+      "last_checked_wib": "2026-12-31T14:15:21+07:00",
+      "note": "Nowcast Jawa Timur 12.30 sudah tercatat; kanal alternatif tidak dapat diakses.",
       "origin": "Newsroom_current_run"
     },
     {
@@ -40,8 +40,8 @@
     {
       "id": "SRC-006",
       "status": "limited",
-      "last_checked_wib": "2026-12-31T13:15:31+07:00",
-      "note": "Indeks Pemkot tidak menampilkan artikel dan halaman BPBD/Pusdalops tidak memberikan daftar kejadian terkini.",
+      "last_checked_wib": "2026-12-31T14:15:21+07:00",
+      "note": "Situs BPBD menampilkan daftar lama; indeks Pemkot tidak menyajikan daftar artikel. Temuan pencarian tidak memberi pembaruan terverifikasi.",
       "origin": "Newsroom_current_run"
     },
     {
@@ -54,15 +54,15 @@
     {
       "id": "SRC-008",
       "status": "limited",
-      "last_checked_wib": "2026-12-31T13:15:31+07:00",
-      "note": "Pemberitahuan Astro diverifikasi melalui artikel asli; dua calon sudah ada dan unggahan reaksi gempa tidak layak. Indeks tanpa waktu absolut.",
+      "last_checked_wib": "2026-12-31T14:15:21+07:00",
+      "note": "Indeks tanpa jam, dua tautan tidak cocok dengan judul indeks; berita dugaan revisi PP 71 tanpa artikel asli yang cocok ditahan.",
       "origin": "Newsroom_current_run"
     },
     {
       "id": "SRC-009",
       "status": "limited",
-      "last_checked_wib": "2026-12-31T13:15:31+07:00",
-      "note": "Dua tautan asli tidak cocok dengan judul indeks dan tidak menjelaskan dampak baru di Surabaya Raya; cakupan tidak lengkap.",
+      "last_checked_wib": "2026-12-31T14:15:21+07:00",
+      "note": "Halaman lanjutan tidak mutakhir; laporan Taman Cahaya bertumpang tindih dengan agenda yang sudah ada, dan pembaruan gempa tidak menetapkan dampak material baru di Surabaya Raya.",
       "origin": "Newsroom_current_run"
     },
     {
@@ -96,8 +96,8 @@
   ],
   "local_discovery": {
     "status": "limited",
-    "last_checked_wib": "2026-12-31T13:15:31+07:00",
+    "last_checked_wib": "2026-12-31T14:15:21+07:00",
     "origin": "Newsroom_current_run",
-    "note": "Temuan penghentian KAI sudah terwakili. Tidak cukup bukti pembaruan layanan, utilitas, maupun rekayasa lalu lintas yang memenuhi freshness."
+    "note": "Penyekatan ditemukan dan dihitung di SRC-002; tidak ada tambahan utilitas, keselamatan atau layanan yang lolos verifikasi dalam cakupan parsial."
   }
 }
