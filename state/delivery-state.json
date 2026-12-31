@@ -4,17 +4,17 @@
   "publisher_import_verified": false,
   "publisher_publication_verified": false,
   "last_run": {
-    "started_at": "2026-12-31T14:12:21+07:00",
-    "at_wib": "2026-12-31T14:15:21+07:00",
+    "started_at": "2026-12-31T15:12:17+07:00",
+    "at_wib": "2026-12-31T15:15:12+07:00",
     "trigger": "schedule",
-    "slot_wib": "14:00",
+    "slot_wib": "15:00",
     "mode": "live_rss",
     "result": "prepared_for_github_verification",
-    "added": 2,
-    "removed_expired": 0,
+    "added": 1,
+    "removed_expired": 1,
     "removed_superseded": 0,
     "removed_non_news": 0,
-    "retained": 28,
+    "retained": 29,
     "total_items": 30,
     "categories": {
       "P1": 3,
@@ -23,7 +23,7 @@
     },
     "added_categories": {
       "P1": 1,
-      "P2": 1,
+      "P2": 0,
       "P4": 0
     },
     "coverage_complete": false,
@@ -36,19 +36,16 @@
       "SRC-002": {
         "status": "partial",
         "discovered": null,
-        "original_opened": 2,
-        "eligible": 2,
-        "added": 2,
-        "duplicate": null,
+        "original_opened": 0,
+        "eligible": null,
+        "added": 0,
+        "duplicate": 3,
         "rejected": null,
         "deferred_unverified": null,
-        "reason": "Dua artikel asli mengenai penyekatan dan Terminal Purabaya lolos; indeks tidak mencakup seluruh jendela enam jam.",
+        "reason": "Indeks belum mencakup enam jam; kandidat termasuk penyekatan Sidoarjo ditahan karena artikel asli belum diverifikasi.",
         "examples": [
           {
-            "url": "https://www.suarasurabaya.net/kelanakota/2026/polres-pelabuhan-tanjung-perak-terapkan-penyekatan-2-titik-jelang-tahun-baru-2027-ini-rekayasanya/"
-          },
-          {
-            "url": "https://www.suarasurabaya.net/kelanakota/2026/puncak-gelombang-ii-nataru-terminal-purabaya-perkirakan-penumpang-tembus-55-ribu-orang/"
+            "url": "https://www.suarasurabaya.net/kelanakota/"
           }
         ]
       },
@@ -58,14 +55,14 @@
       },
       "SRC-004": {
         "status": "partial",
-        "discovered": null,
+        "discovered": 1,
         "original_opened": 1,
-        "eligible": 0,
-        "added": 0,
-        "duplicate": 1,
+        "eligible": 1,
+        "added": 1,
+        "duplicate": null,
         "rejected": null,
         "deferred_unverified": null,
-        "reason": "Nowcast Jawa Timur 12.30 sudah tercatat; kanal alternatif tidak dapat diakses.",
+        "reason": "Halaman resmi memuat peringatan 14.30 hingga 18.00, berbeda dari edisi 12.30 yang sudah berakhir. Kanal alternatif tidak dapat diakses.",
         "examples": [
           {
             "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/35"
@@ -85,7 +82,7 @@
         "duplicate": null,
         "rejected": null,
         "deferred_unverified": null,
-        "reason": "Situs BPBD menampilkan daftar lama; indeks Pemkot tidak menyajikan daftar artikel. Temuan pencarian tidak memberi pembaruan terverifikasi.",
+        "reason": "Daftar BPBD tidak mutakhir dan indeks Pemkot tidak menampilkan daftar artikel; hasil pencarian tidak membuktikan kejadian baru.",
         "examples": [
           {
             "url": "https://bpbd.surabaya.go.id/"
@@ -102,13 +99,13 @@
       "SRC-008": {
         "status": "partial",
         "discovered": null,
-        "original_opened": 2,
+        "original_opened": 0,
         "eligible": null,
         "added": 0,
         "duplicate": null,
-        "rejected": 2,
-        "deferred_unverified": 1,
-        "reason": "Indeks tanpa jam, dua tautan tidak cocok dengan judul indeks; berita dugaan revisi PP 71 tanpa artikel asli yang cocok ditahan.",
+        "rejected": null,
+        "deferred_unverified": null,
+        "reason": "Indeks menampilkan judul tanpa jam; kandidat kebijakan, keamanan dan fitur belum diverifikasi pada artikel asli.",
         "examples": [
           {
             "url": "https://inet.detik.com/indeks"
@@ -118,19 +115,16 @@
       "SRC-009": {
         "status": "partial",
         "discovered": null,
-        "original_opened": 2,
-        "eligible": 0,
+        "original_opened": 0,
+        "eligible": null,
         "added": 0,
-        "duplicate": 1,
-        "rejected": 1,
+        "duplicate": null,
+        "rejected": null,
         "deferred_unverified": null,
-        "reason": "Halaman lanjutan tidak mutakhir; laporan Taman Cahaya bertumpang tindih dengan agenda yang sudah ada, dan pembaruan gempa tidak menetapkan dampak material baru di Surabaya Raya.",
+        "reason": "Indeks memuat waktu relatif; liputan daerah lain dan agenda yang sudah tercakup tidak memberi tambahan Surabaya Raya yang terverifikasi.",
         "examples": [
           {
             "url": "https://www.detik.com/jatim/berita/indeks"
-          },
-          {
-            "url": "https://www.detik.com/jatim/berita/d-8821296/ada-pesta-kembang-api-di-taman-cahaya-surabaya-saat-tahun-baru"
           }
         ]
       },
@@ -153,24 +147,21 @@
       "local_discovery": {
         "status": "partial",
         "discovered": null,
-        "original_opened": 2,
-        "eligible": 1,
+        "original_opened": 1,
+        "eligible": null,
         "added": 0,
         "duplicate": 1,
         "rejected": null,
         "deferred_unverified": null,
-        "reason": "Penyekatan ditemukan dan dihitung di SRC-002; tidak ada tambahan utilitas, keselamatan atau layanan yang lolos verifikasi dalam cakupan parsial.",
+        "reason": "Pencarian mobilitas, utilitas, keselamatan dan layanan belum lengkap; peringatan dihitung di SRC-004. Tidak ada kandidat lain terverifikasi.",
         "examples": [
           {
-            "url": "https://www.suarasurabaya.net/kelanakota/2026/polres-pelabuhan-tanjung-perak-terapkan-penyekatan-2-titik-jelang-tahun-baru-2027-ini-rekayasanya/"
-          },
-          {
-            "url": "https://www.detik.com/jatim/berita/d-8819581/rekayasa-lalu-lintas-dan-jalur-rawan-macet-di-jatim-truk-setop-dulu"
+            "url": "https://stamet-tolitoli.bmkg.go.id/cuaca/peringatan-dini/detail?wilayah=CJT"
           }
         ]
       }
     },
-    "note": "Riset opsional dihentikan pada batas waktu INIT; cakupan parsial dan tidak ada checkpoint yang dimajukan."
+    "note": "Riset opsional dihentikan pada batas 120 detik dari INIT. Cakupan parsial; tidak ada checkpoint yang dimajukan."
   },
   "recent_delivery_metadata": [
     {
@@ -470,7 +461,8 @@
       "guid": "urn:surabaya-news:bmkg:nowcast:35:2026-12-31T12:30+07:00",
       "category": "P1",
       "added_at": "2026-12-31T13:15:31+07:00",
-      "status": "in_rss_not_verified_imported"
+      "status": "expired_removed_not_verified_imported",
+      "removed_at": "2026-12-31T15:15:12+07:00"
     },
     {
       "source_id": "SRC-008",
@@ -510,6 +502,17 @@
       "canonical_url": "https://www.suarasurabaya.net/kelanakota/2026/puncak-gelombang-ii-nataru-terminal-purabaya-perkirakan-penumpang-tembus-55-ribu-orang/",
       "category": "P2",
       "added_at": "2026-12-31T14:15:21+07:00",
+      "status": "in_rss_not_verified_imported"
+    },
+    {
+      "source_id": "SRC-004",
+      "event_key": "jatim-nowcast-2026-12-31-1430",
+      "source_time": "2026-12-31T14:30:00+07:00",
+      "expires_at": "2026-12-31T18:00:00+07:00",
+      "guid": "urn:surabaya-news:bmkg:nowcast:35:2026-12-31T14:30+07:00",
+      "category": "P1",
+      "canonical_url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/35",
+      "added_at": "2026-12-31T15:15:12+07:00",
       "status": "in_rss_not_verified_imported"
     }
   ],
