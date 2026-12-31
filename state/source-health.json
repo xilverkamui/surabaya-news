@@ -12,8 +12,8 @@
     {
       "id": "SRC-002",
       "status": "limited",
-      "last_checked_wib": "2026-12-31T17:15:10+07:00",
-      "note": "Indeks mencakup 13.21–16.20 WIB, belum enam jam. Dua judul sudah tercakup; artikel penyekatan Sidoarjo terbuka tetapi isi penerapan belum terverifikasi.",
+      "last_checked_wib": "2026-12-31T18:15:39+07:00",
+      "note": "Indeks berwaktu memuat 14.36–18.09 WIB pada halaman utama; cakupan enam jam belum dikonfirmasi. Rencana Sidoarjo terverifikasi pada artikel asli; kandidat lain tidak seluruhnya dituntaskan.",
       "origin": "Newsroom_current_run"
     },
     {
@@ -26,8 +26,8 @@
     {
       "id": "SRC-004",
       "status": "limited",
-      "last_checked_wib": "2026-12-31T17:15:10+07:00",
-      "note": "Nowcast resmi 14.30 hingga 18.00 WIB identik dengan edisi di RSS; kanal alternatif tidak dapat diakses.",
+      "last_checked_wib": "2026-12-31T18:15:39+07:00",
+      "note": "Edisi resmi 17.30 WIB berlaku hingga 20.00 WIB dan memperbarui periode dampak; kanal alternatif tidak dapat diakses.",
       "origin": "Newsroom_current_run"
     },
     {
@@ -40,8 +40,8 @@
     {
       "id": "SRC-006",
       "status": "limited",
-      "last_checked_wib": "2026-12-31T17:15:10+07:00",
-      "note": "Indeks BPBD tidak memberikan daftar kejadian terkini, indeks Pemkot tidak memuat artikel, dan hasil pencarian relevan lebih lama dari jendela.",
+      "last_checked_wib": "2026-12-31T18:15:39+07:00",
+      "note": "Beranda BPBD dan indeks Pemkot tidak memberi daftar insiden terkini dengan waktu yang memadai; temuan resmi lama tidak membuktikan keadaan terkini.",
       "origin": "Newsroom_current_run"
     },
     {
@@ -54,15 +54,15 @@
     {
       "id": "SRC-008",
       "status": "limited",
-      "last_checked_wib": "2026-12-31T17:15:10+07:00",
-      "note": "Indeks tanpa jam WIB terverifikasi. Artikel usulan revisi PP 71 muncul di pencarian, tetapi artikel asli belum dibuka.",
+      "last_checked_wib": "2026-12-31T18:15:39+07:00",
+      "note": "Ekstraksi indeks tidak menunjukkan jam WIB; hasil pencarian tidak menutup jendela enam jam. Tidak ada artikel calon yang selesai diverifikasi.",
       "origin": "Newsroom_current_run"
     },
     {
       "id": "SRC-009",
       "status": "limited",
-      "last_checked_wib": "2026-12-31T17:15:10+07:00",
-      "note": "Indeks memberi umur relatif. Halaman gula premium terbuka tanpa verifikasi isi dan jam; rekayasa lalu lintas serta kandidat lain belum diverifikasi pada artikel asli.",
+      "last_checked_wib": "2026-12-31T18:15:39+07:00",
+      "note": "Indeks menunjukkan waktu relatif, belum menutup enam jam; artikel rangkuman lalu lintas telah dibuka tetapi waktu terbit dan kebaruan material bagian lokal belum dikonfirmasi.",
       "origin": "Newsroom_current_run"
     },
     {
