@@ -92,9 +92,9 @@
   },
   "execution": {
     "write_priority": "mandatory_after_validation",
-    "initial_candidate_collection_target_seconds": 60,
+    "initial_candidate_collection_target_seconds": 45,
     "write_verify_reserve_seconds": 45,
-    "budget_kind": "soft_target_adjust_to_actual_runtime",
+    "budget_kind": "bounded_optional_research_mandatory_commit",
     "partial_verified_candidates_commit": true,
     "checkpoint_only_after_complete_coverage": true,
     "heartbeat_every_run": true,
@@ -132,8 +132,8 @@
       "recovery_action"
     ],
     "candidate_collection_target_range_seconds": [
-      60,
-      90
+      45,
+      60
     ],
     "raw_verification": {
       "timing": "after_github_verification",
@@ -143,13 +143,20 @@
         "MISMATCH",
         "UNCONFIRMED"
       ],
-      "delivery_unconfirmed_on_mismatch_or_unavailable": true
+      "delivery_unconfirmed_on_mismatch_or_unavailable": true,
+      "max_attempts": 1
     },
     "editorial_outcomes": [
       "NEWS_ADDED",
       "NO_NEW_COMPLETE",
       "INSUFFICIENT_COVERAGE"
     ],
-    "candidate_audit_required": true
+    "candidate_audit_required": true,
+    "curation_hard_stop_seconds": 75,
+    "optional_research_cutoff_from_run_start_seconds": 120,
+    "target_total_run_seconds": 180,
+    "max_fallback_batches_per_source_or_local_discovery_per_run": 1,
+    "optional_request_timeout_seconds": 20,
+    "external_delivery_checks": false
   }
 }
