@@ -4,10 +4,10 @@
   "publisher_import_verified": false,
   "publisher_publication_verified": false,
   "last_run": {
-    "started_at": "2026-12-31T16:12:17+07:00",
-    "at_wib": "2026-12-31T16:15:00+07:00",
+    "started_at": "2026-12-31T17:12:18+07:00",
+    "at_wib": "2026-12-31T17:15:10+07:00",
     "trigger": "schedule",
-    "slot_wib": "16:00",
+    "slot_wib": "17:00",
     "mode": "live_rss",
     "result": "prepared_for_github_verification",
     "added": 0,
@@ -31,7 +31,7 @@
     "curation_audit": {
       "SRC-001": {
         "status": "not_due",
-        "reason": "Jadwal 31 Desember sudah ada; tidak perlu catch-up."
+        "reason": "Jadwal sholat 31 Desember sudah ada; catch-up tidak diperlukan."
       },
       "SRC-002": {
         "status": "partial",
@@ -42,7 +42,7 @@
         "duplicate": 2,
         "rejected": null,
         "deferred_unverified": 1,
-        "reason": "Indeks belum menutup enam jam. Halaman penyekatan Sidoarjo terbuka, tetapi rincian penerapan belum terverifikasi sebelum cutoff.",
+        "reason": "Indeks mencakup 13.21–16.20 WIB, belum enam jam. Dua judul sudah tercakup; artikel penyekatan Sidoarjo terbuka tetapi isi penerapan belum terverifikasi.",
         "examples": [
           {
             "url": "https://www.suarasurabaya.net/kelanakota/"
@@ -53,23 +53,8 @@
         ]
       },
       "SRC-003": {
-        "status": "partial",
-        "discovered": null,
-        "original_opened": 2,
-        "eligible": null,
-        "added": 0,
-        "duplicate": null,
-        "rejected": null,
-        "deferred_unverified": 1,
-        "reason": "Prakiraan Jambangan memuat tanggal, jam dan waktu pemutakhiran, tetapi suhu per jam belum terverifikasi; observasi tidak digunakan.",
-        "examples": [
-          {
-            "url": "https://www.bmkg.go.id/cuaca/prakiraan-cuaca/35.78"
-          },
-          {
-            "url": "https://www.bmkg.go.id/cuaca/prakiraan-cuaca/35.78.23.1001"
-          }
-        ]
+        "status": "not_due",
+        "reason": "Di luar slot prakiraan."
       },
       "SRC-004": {
         "status": "partial",
@@ -80,7 +65,7 @@
         "duplicate": 1,
         "rejected": null,
         "deferred_unverified": null,
-        "reason": "Nowcast 14.30 WIB berlaku hingga 18.00 WIB dan sudah ada di RSS; kanal alternatif tidak dapat diakses.",
+        "reason": "Nowcast resmi 14.30 hingga 18.00 WIB identik dengan edisi di RSS; kanal alternatif tidak dapat diakses.",
         "examples": [
           {
             "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/35"
@@ -91,20 +76,8 @@
         ]
       },
       "SRC-005": {
-        "status": "partial",
-        "discovered": null,
-        "original_opened": 0,
-        "eligible": null,
-        "added": 0,
-        "duplicate": null,
-        "rejected": null,
-        "deferred_unverified": null,
-        "reason": "Halaman utama tidak dapat diakses; hasil pencarian tidak memberi pengumuman gangguan terkini.",
-        "examples": [
-          {
-            "url": "https://www.pdam-sby.go.id/"
-          }
-        ]
+        "status": "not_due",
+        "reason": "Di luar slot empat jam."
       },
       "SRC-006": {
         "status": "partial",
@@ -115,7 +88,7 @@
         "duplicate": null,
         "rejected": null,
         "deferred_unverified": null,
-        "reason": "BPBD menampilkan daftar lama; indeks berita Pemkot tidak memuat daftar artikel. Hasil pencarian tidak memberi perkembangan baru yang terverifikasi.",
+        "reason": "Indeks BPBD tidak memberikan daftar kejadian terkini, indeks Pemkot tidak memuat artikel, dan hasil pencarian relevan lebih lama dari jendela.",
         "examples": [
           {
             "url": "https://bpbd.surabaya.go.id/"
@@ -132,72 +105,59 @@
       "SRC-008": {
         "status": "partial",
         "discovered": null,
-        "original_opened": 2,
+        "original_opened": 0,
         "eligible": null,
         "added": 0,
         "duplicate": null,
         "rejected": null,
-        "deferred_unverified": null,
-        "reason": "Indeks tanpa waktu absolut yang terverifikasi; hasil fallback yang relevan sudah di luar jendela.",
+        "deferred_unverified": 1,
+        "reason": "Indeks tanpa jam WIB terverifikasi. Artikel usulan revisi PP 71 muncul di pencarian, tetapi artikel asli belum dibuka.",
         "examples": [
           {
             "url": "https://inet.detik.com/indeks"
+          },
+          {
+            "url": "https://inet.detik.com/law-and-policy/d-8821492/komdigi-revisi-pp-71-mau-atur-algoritma-hingga-data-pengguna-platform-digital"
           }
         ]
       },
       "SRC-009": {
         "status": "partial",
         "discovered": null,
-        "original_opened": 4,
+        "original_opened": 1,
         "eligible": null,
         "added": 0,
         "duplicate": null,
-        "rejected": 3,
-        "deferred_unverified": 1,
-        "reason": "Indeks memakai waktu relatif; hasil pembukaan tautan tidak konsisten dengan label indeks. Kandidat gula Surabaya belum terverifikasi waktu dan isinya.",
+        "rejected": null,
+        "deferred_unverified": 2,
+        "reason": "Indeks memberi umur relatif. Halaman gula premium terbuka tanpa verifikasi isi dan jam; rekayasa lalu lintas serta kandidat lain belum diverifikasi pada artikel asli.",
         "examples": [
           {
             "url": "https://www.detik.com/jatim/berita/indeks"
           },
           {
-            "url": "https://www.detik.com/jatim/indeks"
+            "url": "https://www.detik.com/jatim/berita/d-8821569/gula-premium-langka-di-surabaya"
           },
           {
-            "url": "https://www.detik.com/jatim/berita/d-8821569/gula-premium-langka-di-surabaya"
+            "url": "https://www.detik.com/jatim/berita/d-8821694/malam-tahun-baru-2027-cek-rekayasa-lalu-lintas-di-sejumlah-wilayah-jatim"
           }
         ]
       },
       "SRC-010": {
         "status": "merged",
-        "reason": "Tidak dipoll terpisah dari SRC-006."
+        "reason": "Bagian dari SRC-006; tidak dipoll terpisah."
       },
       "SRC-011": {
         "status": "inactive",
         "reason": "Tidak dipoll."
       },
       "SRC-012": {
-        "status": "deferred",
-        "discovered": null,
-        "original_opened": 0,
-        "eligible": null,
-        "added": 0,
-        "duplicate": null,
-        "rejected": null,
-        "deferred_unverified": null,
-        "reason": "Diagnostik jatuh tempo, tetapi tidak dilakukan sebelum batas riset; tidak untuk rilis.",
-        "examples": []
+        "status": "not_due",
+        "reason": "Di luar slot diagnostik."
       },
       "SRC-013": {
-        "status": "deferred",
-        "discovered": null,
-        "original_opened": 0,
-        "eligible": null,
-        "added": 0,
-        "duplicate": null,
-        "rejected": null,
-        "deferred_unverified": null,
-        "reason": "Diagnostik jatuh tempo, tetapi tidak dilakukan sebelum batas riset; tidak untuk rilis.",
-        "examples": []
+        "status": "not_due",
+        "reason": "Di luar slot diagnostik."
       },
       "local_discovery": {
         "status": "partial",
@@ -208,18 +168,18 @@
         "duplicate": null,
         "rejected": null,
         "deferred_unverified": null,
-        "reason": "Pencarian mobilitas, utilitas, keselamatan dan layanan belum lengkap; hasil lama bukan bukti perkembangan terkini.",
+        "reason": "Pencarian mobilitas, utilitas, keselamatan dan layanan dijalankan. Hasil lama bukan perkembangan baru; indikasi mobilitas terkini belum diverifikasi pada artikel asli dan tercatat pada audit sumber terkait.",
         "examples": [
           {
-            "url": "https://surabaya.go.id/id/berita/26115/antisipasi-cuaca-ekstrem-pemkot-surabaya-petakan-titik-rawan-genangan"
+            "url": "https://tribratanews.jatim.polri.go.id/jelang-nataru-2026-2027-satlantas-sidoarjo-perketat-penyekatan-dan-batasi-truk-besar"
           },
           {
-            "url": "https://korlantas.polri.go.id/2026-12-20-jelang-nataru-polresta-sidoarjo-sekat-truk-sumbu-tiga-di-tiga-titik-strategis/"
+            "url": "https://surabaya.go.id/id/berita/26115/antisipasi-cuaca-ekstrem-pemkot-surabaya-petakan-titik-rawan-genangan"
           }
         ]
       }
     },
-    "note": "Riset berhenti pada batas 120 detik sejak INIT. Tidak ada checkpoint dimajukan; feed dipertahankan tanpa perubahan."
+    "note": "Batas riset 120 detik sejak INIT tercapai. Tidak ada checkpoint yang dimajukan; feed dipertahankan tanpa perubahan."
   },
   "recent_delivery_metadata": [
     {

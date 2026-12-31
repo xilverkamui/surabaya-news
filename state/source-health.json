@@ -12,8 +12,8 @@
     {
       "id": "SRC-002",
       "status": "limited",
-      "last_checked_wib": "2026-12-31T16:15:00+07:00",
-      "note": "Indeks belum menutup enam jam. Halaman penyekatan Sidoarjo terbuka, tetapi rincian penerapan belum terverifikasi sebelum cutoff.",
+      "last_checked_wib": "2026-12-31T17:15:10+07:00",
+      "note": "Indeks mencakup 13.21–16.20 WIB, belum enam jam. Dua judul sudah tercakup; artikel penyekatan Sidoarjo terbuka tetapi isi penerapan belum terverifikasi.",
       "origin": "Newsroom_current_run"
     },
     {
@@ -26,8 +26,8 @@
     {
       "id": "SRC-004",
       "status": "limited",
-      "last_checked_wib": "2026-12-31T16:15:00+07:00",
-      "note": "Nowcast 14.30 WIB berlaku hingga 18.00 WIB dan sudah ada di RSS; kanal alternatif tidak dapat diakses.",
+      "last_checked_wib": "2026-12-31T17:15:10+07:00",
+      "note": "Nowcast resmi 14.30 hingga 18.00 WIB identik dengan edisi di RSS; kanal alternatif tidak dapat diakses.",
       "origin": "Newsroom_current_run"
     },
     {
@@ -40,8 +40,8 @@
     {
       "id": "SRC-006",
       "status": "limited",
-      "last_checked_wib": "2026-12-31T16:15:00+07:00",
-      "note": "BPBD menampilkan daftar lama; indeks berita Pemkot tidak memuat daftar artikel. Hasil pencarian tidak memberi perkembangan baru yang terverifikasi.",
+      "last_checked_wib": "2026-12-31T17:15:10+07:00",
+      "note": "Indeks BPBD tidak memberikan daftar kejadian terkini, indeks Pemkot tidak memuat artikel, dan hasil pencarian relevan lebih lama dari jendela.",
       "origin": "Newsroom_current_run"
     },
     {
@@ -54,15 +54,15 @@
     {
       "id": "SRC-008",
       "status": "limited",
-      "last_checked_wib": "2026-12-31T16:15:00+07:00",
-      "note": "Indeks tanpa waktu absolut yang terverifikasi; hasil fallback yang relevan sudah di luar jendela.",
+      "last_checked_wib": "2026-12-31T17:15:10+07:00",
+      "note": "Indeks tanpa jam WIB terverifikasi. Artikel usulan revisi PP 71 muncul di pencarian, tetapi artikel asli belum dibuka.",
       "origin": "Newsroom_current_run"
     },
     {
       "id": "SRC-009",
       "status": "limited",
-      "last_checked_wib": "2026-12-31T16:15:00+07:00",
-      "note": "Indeks memakai waktu relatif; hasil pembukaan tautan tidak konsisten dengan label indeks. Kandidat gula Surabaya belum terverifikasi waktu dan isinya.",
+      "last_checked_wib": "2026-12-31T17:15:10+07:00",
+      "note": "Indeks memberi umur relatif. Halaman gula premium terbuka tanpa verifikasi isi dan jam; rekayasa lalu lintas serta kandidat lain belum diverifikasi pada artikel asli.",
       "origin": "Newsroom_current_run"
     },
     {
@@ -96,8 +96,8 @@
   ],
   "local_discovery": {
     "status": "limited",
-    "last_checked_wib": "2026-12-31T16:15:00+07:00",
+    "last_checked_wib": "2026-12-31T17:15:10+07:00",
     "origin": "Newsroom_current_run",
-    "note": "Pencarian mobilitas, utilitas, keselamatan dan layanan belum lengkap; hasil lama bukan bukti perkembangan terkini."
+    "note": "Pencarian mobilitas, utilitas, keselamatan dan layanan dijalankan. Hasil lama bukan perkembangan baru; indikasi mobilitas terkini belum diverifikasi pada artikel asli dan tercatat pada audit sumber terkait."
   }
 }
