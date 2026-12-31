@@ -4,10 +4,10 @@
   "publisher_import_verified": false,
   "publisher_publication_verified": false,
   "last_run": {
-    "started_at": "2027-01-01T02:12:17+07:00",
-    "at_wib": "2027-01-01T02:26:48+07:00",
+    "started_at": "2027-01-01T03:12:17+07:00",
+    "at_wib": "2027-01-01T03:21:07+07:00",
     "trigger": "schedule",
-    "slot_wib": "02:00",
+    "slot_wib": "03:00",
     "mode": "live_rss",
     "result": "prepared_for_github_verification",
     "added": 0,
@@ -142,7 +142,7 @@
         "examples": []
       }
     },
-    "note": "Batas riset 120 detik sejak pemanggilan terjadwal telah terlewati sebelum kurasi. Sumber belum diperiksa, termasuk jadwal sholat pada slot rilis; tidak ada kandidat dinilai. Checkpoint, status sumber dan riwayat distribusi dipertahankan."
+    "note": "Batas riset 120 detik sejak pemanggilan terjadwal telah terlewati sebelum kurasi. Tidak ada kandidat dinilai, termasuk jadwal sholat pada slot susulan tanggal yang sama. Feed, checkpoint, status sumber dan riwayat distribusi dipertahankan."
   },
   "recent_delivery_metadata": [
     {
