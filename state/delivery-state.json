@@ -4,17 +4,17 @@
   "publisher_import_verified": false,
   "publisher_publication_verified": false,
   "last_run": {
-    "started_at": "2026-12-31T18:12:17+07:00",
-    "at_wib": "2026-12-31T18:15:39+07:00",
+    "started_at": "2026-12-31T19:12:17+07:00",
+    "at_wib": "2026-12-31T19:15:42+07:00",
     "trigger": "schedule",
-    "slot_wib": "18:00",
+    "slot_wib": "19:00",
     "mode": "live_rss",
     "result": "prepared_for_github_verification",
-    "added": 2,
-    "removed_expired": 1,
+    "added": 0,
+    "removed_expired": 0,
     "removed_superseded": 0,
     "removed_non_news": 0,
-    "retained": 29,
+    "retained": 31,
     "total_items": 31,
     "categories": {
       "P1": 3,
@@ -22,12 +22,12 @@
       "P4": 1
     },
     "added_categories": {
-      "P1": 1,
-      "P2": 1,
+      "P1": 0,
+      "P2": 0,
       "P4": 0
     },
     "coverage_complete": false,
-    "editorial_outcome": "NEWS_ADDED",
+    "editorial_outcome": "INSUFFICIENT_COVERAGE",
     "curation_audit": {
       "SRC-001": {
         "status": "not_due",
@@ -35,20 +35,17 @@
       },
       "SRC-002": {
         "status": "partial",
-        "discovered": 9,
-        "original_opened": 1,
-        "eligible": 1,
-        "added": 1,
+        "discovered": null,
+        "original_opened": 0,
+        "eligible": null,
+        "added": 0,
         "duplicate": null,
         "rejected": null,
         "deferred_unverified": null,
-        "reason": "Indeks berwaktu memuat 14.36–18.09 WIB pada halaman utama; cakupan enam jam belum dikonfirmasi. Rencana Sidoarjo terverifikasi pada artikel asli; kandidat lain tidak seluruhnya dituntaskan.",
+        "reason": "Indeks menampilkan berita hingga 18.55 WIB; liputan terbaru belum dibuka dan cakupan enam jam tidak lengkap.",
         "examples": [
           {
             "url": "https://www.suarasurabaya.net/kelanakota/"
-          },
-          {
-            "url": "https://www.suarasurabaya.net/kelanakota/2026/polresta-sidoarjo-siapkan-penyekatan-dan-tilang-manual-konvoi-sound-horeg-hingga-knalpot-brong-di-malam-tahun-baru/"
           }
         ]
       },
@@ -60,12 +57,12 @@
         "status": "partial",
         "discovered": 1,
         "original_opened": 1,
-        "eligible": 1,
-        "added": 1,
-        "duplicate": 0,
+        "eligible": 0,
+        "added": 0,
+        "duplicate": 1,
         "rejected": 0,
         "deferred_unverified": 0,
-        "reason": "Edisi resmi 17.30 WIB berlaku hingga 20.00 WIB dan memperbarui periode dampak; kanal alternatif tidak dapat diakses.",
+        "reason": "Edisi 17.30 WIB sudah ada di RSS; kanal alternatif tidak dapat diakses.",
         "examples": [
           {
             "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/35"
@@ -88,7 +85,7 @@
         "duplicate": null,
         "rejected": null,
         "deferred_unverified": null,
-        "reason": "Beranda BPBD dan indeks Pemkot tidak memberi daftar insiden terkini dengan waktu yang memadai; temuan resmi lama tidak membuktikan keadaan terkini.",
+        "reason": "Beranda BPBD menampilkan materi lama; indeks Pemkot tidak menampilkan daftar insiden terkini.",
         "examples": [
           {
             "url": "https://bpbd.surabaya.go.id/"
@@ -111,7 +108,7 @@
         "duplicate": null,
         "rejected": null,
         "deferred_unverified": null,
-        "reason": "Ekstraksi indeks tidak menunjukkan jam WIB; hasil pencarian tidak menutup jendela enam jam. Tidak ada artikel calon yang selesai diverifikasi.",
+        "reason": "Indeks tidak memberi waktu WIB yang memadai; belum ada artikel yang dibuka.",
         "examples": [
           {
             "url": "https://inet.detik.com/indeks"
@@ -121,19 +118,22 @@
       "SRC-009": {
         "status": "partial",
         "discovered": null,
-        "original_opened": 1,
+        "original_opened": 2,
         "eligible": null,
         "added": 0,
         "duplicate": null,
         "rejected": null,
-        "deferred_unverified": 1,
-        "reason": "Indeks menunjukkan waktu relatif, belum menutup enam jam; artikel rangkuman lalu lintas telah dibuka tetapi waktu terbit dan kebaruan material bagian lokal belum dikonfirmasi.",
+        "deferred_unverified": 2,
+        "reason": "Dua artikel dibuka; jam terbit operasi modifikasi cuaca dan kebaruan rincian rekayasa lalu lintas belum terkonfirmasi.",
         "examples": [
           {
             "url": "https://www.detik.com/jatim/berita/indeks"
           },
           {
             "url": "https://www.detik.com/jatim/berita/d-8821694/malam-tahun-baru-2027-cek-rekayasa-lalu-lintas-di-sejumlah-wilayah-jatim"
+          },
+          {
+            "url": "https://www.detik.com/jatim/berita/d-8821722/bpbd-jatim-gelar-omc-saat-malam-tahun-baru-di-surabaya"
           }
         ]
       },
@@ -162,7 +162,7 @@
         "duplicate": null,
         "rejected": null,
         "deferred_unverified": null,
-        "reason": "Pencarian lalu lintas, utilitas, keselamatan dan layanan menemukan petunjuk yang sebagian lama atau tumpang tindih; verifikasi kejadian unik dan cakupan wilayah belum lengkap.",
+        "reason": "Pencarian mobilitas, utilitas, keselamatan dan layanan menghasilkan petunjuk lama, tumpang tindih, atau belum terverifikasi.",
         "examples": [
           {
             "url": "https://surabaya.go.id/id/berita/26111/bpbd-surabaya-minta-warga-waspada-cuaca-ekstrem-hingga-4-januari-2027"
@@ -173,7 +173,7 @@
         ]
       }
     },
-    "note": "Cakupan parsial; riset dihentikan pada batas waktu operasional. Checkpoint tidak dimajukan; status distribusi eksternal tidak diperiksa."
+    "note": "Riset berhenti pada cutoff 120 detik dari INIT. Tidak ada kandidat baru yang selesai diverifikasi; checkpoint dan byte feed dipertahankan. Distribusi eksternal tidak diperiksa."
   },
   "recent_delivery_metadata": [
     {

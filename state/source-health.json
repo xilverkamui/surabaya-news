@@ -12,8 +12,8 @@
     {
       "id": "SRC-002",
       "status": "limited",
-      "last_checked_wib": "2026-12-31T18:15:39+07:00",
-      "note": "Indeks berwaktu memuat 14.36–18.09 WIB pada halaman utama; cakupan enam jam belum dikonfirmasi. Rencana Sidoarjo terverifikasi pada artikel asli; kandidat lain tidak seluruhnya dituntaskan.",
+      "last_checked_wib": "2026-12-31T19:15:42+07:00",
+      "note": "Indeks menampilkan berita hingga 18.55 WIB; liputan terbaru belum dibuka dan cakupan enam jam tidak lengkap.",
       "origin": "Newsroom_current_run"
     },
     {
@@ -26,8 +26,8 @@
     {
       "id": "SRC-004",
       "status": "limited",
-      "last_checked_wib": "2026-12-31T18:15:39+07:00",
-      "note": "Edisi resmi 17.30 WIB berlaku hingga 20.00 WIB dan memperbarui periode dampak; kanal alternatif tidak dapat diakses.",
+      "last_checked_wib": "2026-12-31T19:15:42+07:00",
+      "note": "Edisi 17.30 WIB sudah ada di RSS; kanal alternatif tidak dapat diakses.",
       "origin": "Newsroom_current_run"
     },
     {
@@ -40,8 +40,8 @@
     {
       "id": "SRC-006",
       "status": "limited",
-      "last_checked_wib": "2026-12-31T18:15:39+07:00",
-      "note": "Beranda BPBD dan indeks Pemkot tidak memberi daftar insiden terkini dengan waktu yang memadai; temuan resmi lama tidak membuktikan keadaan terkini.",
+      "last_checked_wib": "2026-12-31T19:15:42+07:00",
+      "note": "Beranda BPBD menampilkan materi lama; indeks Pemkot tidak menampilkan daftar insiden terkini.",
       "origin": "Newsroom_current_run"
     },
     {
@@ -54,15 +54,15 @@
     {
       "id": "SRC-008",
       "status": "limited",
-      "last_checked_wib": "2026-12-31T18:15:39+07:00",
-      "note": "Ekstraksi indeks tidak menunjukkan jam WIB; hasil pencarian tidak menutup jendela enam jam. Tidak ada artikel calon yang selesai diverifikasi.",
+      "last_checked_wib": "2026-12-31T19:15:42+07:00",
+      "note": "Indeks tidak memberi waktu WIB yang memadai; belum ada artikel yang dibuka.",
       "origin": "Newsroom_current_run"
     },
     {
       "id": "SRC-009",
       "status": "limited",
-      "last_checked_wib": "2026-12-31T18:15:39+07:00",
-      "note": "Indeks menunjukkan waktu relatif, belum menutup enam jam; artikel rangkuman lalu lintas telah dibuka tetapi waktu terbit dan kebaruan material bagian lokal belum dikonfirmasi.",
+      "last_checked_wib": "2026-12-31T19:15:42+07:00",
+      "note": "Dua artikel dibuka; jam terbit operasi modifikasi cuaca dan kebaruan rincian rekayasa lalu lintas belum terkonfirmasi.",
       "origin": "Newsroom_current_run"
     },
     {
@@ -96,8 +96,8 @@
   ],
   "local_discovery": {
     "status": "limited",
-    "last_checked_wib": "2026-12-31T17:15:10+07:00",
+    "last_checked_wib": "2026-12-31T19:15:42+07:00",
     "origin": "Newsroom_current_run",
-    "note": "Pencarian mobilitas, utilitas, keselamatan dan layanan dijalankan. Hasil lama bukan perkembangan baru; indikasi mobilitas terkini belum diverifikasi pada artikel asli dan tercatat pada audit sumber terkait."
+    "note": "Pencarian mobilitas, utilitas, keselamatan dan layanan menghasilkan petunjuk lama, tumpang tindih, atau belum terverifikasi."
   }
 }
