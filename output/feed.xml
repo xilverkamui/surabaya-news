@@ -5,8 +5,37 @@
     <link>https://github.com/xilverkamui/surabaya-news</link>
     <description>Berita riil terkurasi Surabaya Raya, layanan publik, dan teknologi nasional.</description>
     <language>id-ID</language>
-    <lastBuildDate>Thu, 31 Dec 2026 17:59:57 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 21:15:35 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/xilverkamui/surabaya-news/main/output/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Jadwal Sholat Surabaya, Jumat 1 Januari 2027</title>
+      <link>https://github.com/xilverkamui/rss-prayer-times#2027-01-01</link>
+      <guid isPermaLink="false">jadwal-sholat-surabaya-2027-01-01</guid>
+      <pubDate>Thu, 31 Dec 2026 21:15:35 +0000</pubDate>
+      <category>P4</category>
+      <description>Jadwal Sholat Surabaya, Jumat 1 Januari 2027
+23 Rajab 1448 H
+Imsak: 03:43 WIB
+Subuh: 03:53 WIB
+Zuhur: 11:36 WIB
+Asar: 15:02 WIB
+Magrib: 17:52 WIB
+Isya: 19:08 WIB
+Sumber: Kemenag melalui RSS Prayer Times Surabaya (CC BY-NC-SA 3.0).
+Waktu sumber: 31 Desember 2026, 05:49 WIB
+https://github.com/xilverkamui/rss-prayer-times#2027-01-01</description>
+      <content:encoded><![CDATA[Jadwal Sholat Surabaya, Jumat 1 Januari 2027<br/>
+23 Rajab 1448 H<br/>
+Imsak: 03:43 WIB<br/>
+Subuh: 03:53 WIB<br/>
+Zuhur: 11:36 WIB<br/>
+Asar: 15:02 WIB<br/>
+Magrib: 17:52 WIB<br/>
+Isya: 19:08 WIB<br/>
+Sumber: Kemenag melalui RSS Prayer Times Surabaya (CC BY-NC-SA 3.0).<br/>
+Waktu sumber: 31 Desember 2026, 05:49 WIB<br/>
+https://github.com/xilverkamui/rss-prayer-times#2027-01-01]]></content:encoded>
+    </item>
     <item>
       <title>Polresta Sidoarjo siapkan penyekatan di Waru, Sepanjang, dan Tanggulangin</title>
       <link>https://www.suarasurabaya.net/kelanakota/2026/polresta-sidoarjo-siapkan-penyekatan-dan-tilang-manual-konvoi-sound-horeg-hingga-knalpot-brong-di-malam-tahun-baru/</link>

@@ -5,43 +5,43 @@
     {
       "id": "SRC-001",
       "status": "ok",
-      "last_checked_wib": "2026-12-31T07:49:36+07:00",
-      "note": "Official RSS read directly; 31 Dec Gregorian/Hijri dates and six times matched; 1 Jan item excluded as future.",
+      "last_checked_wib": "2027-01-01T04:15:35+07:00",
+      "note": "Feed Kemenag: tanggal Masehi dan Hijriah serta enam waktu WIB cocok untuk catch-up Surabaya.",
       "origin": "Newsroom_current_run"
     },
     {
       "id": "SRC-002",
       "status": "limited",
-      "last_checked_wib": "2026-12-31T23:15:34+07:00",
-      "note": "Indeks Kelana Kota dapat dibuka, tetapi rentang waktu dan kandidat belum diperiksa tuntas.",
+      "last_checked_wib": "2027-01-01T04:15:35+07:00",
+      "note": "Indeks Kelana Kota bertanggal dibaca sebagian; tiga petunjuk lokal belum diperiksa di halaman asli.",
       "origin": "Newsroom_current_run"
     },
     {
       "id": "SRC-003",
       "status": "limited",
-      "last_checked_wib": "2026-12-31T16:15:00+07:00",
-      "note": "Prakiraan Jambangan memuat tanggal, jam dan waktu pemutakhiran, tetapi suhu per jam belum terverifikasi; observasi tidak digunakan.",
+      "last_checked_wib": "2027-01-01T04:15:35+07:00",
+      "note": "Halaman resmi Kota Surabaya dan Jambangan dibuka; jam, suhu dan waktu pemutakhiran untuk sisa slot belum dicocokkan.",
       "origin": "Newsroom_current_run"
     },
     {
       "id": "SRC-004",
-      "status": "limited",
-      "last_checked_wib": "2026-12-31T23:15:34+07:00",
-      "note": "Halaman utama terbuka, tetapi edisi aktif tidak terverifikasi sebelum cutoff; kanal alternatif tidak dapat diakses.",
+      "status": "ok",
+      "last_checked_wib": "2027-01-01T04:15:35+07:00",
+      "note": "Halaman resmi BMKG menampilkan tidak ada nowcasting aktif di Jawa Timur pada pemeriksaan.",
       "origin": "Newsroom_current_run"
     },
     {
       "id": "SRC-005",
       "status": "limited",
-      "last_checked_wib": "2026-12-31T16:15:00+07:00",
-      "note": "Halaman utama tidak dapat diakses; hasil pencarian tidak memberi pengumuman gangguan terkini.",
+      "last_checked_wib": "2027-01-01T04:15:35+07:00",
+      "note": "Beranda PDAM dibuka; indeks bertanggal dan pengumuman asli belum diperiksa.",
       "origin": "Newsroom_current_run"
     },
     {
       "id": "SRC-006",
       "status": "limited",
-      "last_checked_wib": "2026-12-31T23:15:34+07:00",
-      "note": "Beranda BPBD dapat dibuka; indeks Pemkot tidak menampilkan daftar bertanggal dalam hasil ekstraksi.",
+      "last_checked_wib": "2027-01-01T04:15:35+07:00",
+      "note": "Beranda BPBD dibuka; kejadian aktif dan cakupan Pemkot belum diperiksa tuntas.",
       "origin": "Newsroom_current_run"
     },
     {
@@ -54,15 +54,15 @@
     {
       "id": "SRC-008",
       "status": "limited",
-      "last_checked_wib": "2026-12-31T23:15:34+07:00",
-      "note": "Indeks terbuka; waktu artikel dan isi asli belum diperiksa.",
+      "last_checked_wib": "2027-01-01T04:15:35+07:00",
+      "note": "Indeks dibuka; waktu dan artikel asli belum diperiksa.",
       "origin": "Newsroom_current_run"
     },
     {
       "id": "SRC-009",
       "status": "limited",
-      "last_checked_wib": "2026-12-31T23:15:34+07:00",
-      "note": "Kedua indeks terbuka; cakupan waktu dan artikel asli belum diperiksa.",
+      "last_checked_wib": "2027-01-01T04:15:35+07:00",
+      "note": "Indeks dibuka; petunjuk prakiraan dan jadwal sholat tidak dipakai melalui indeks berita. Cakupan dan artikel asli belum lengkap.",
       "origin": "Newsroom_current_run"
     },
     {
@@ -82,22 +82,22 @@
     {
       "id": "SRC-012",
       "status": "limited",
-      "last_checked_wib": "2026-12-30T04:51:33+07:00",
-      "note": "Diagnostic index opened; no conclusive original article/freshness verification.",
-      "origin": "V2_current_run"
+      "last_checked_wib": "2027-01-01T04:15:35+07:00",
+      "note": "Beranda diagnostik dibuka; jam absolut, URL asli dan freshness belum diverifikasi. Tidak untuk rilis.",
+      "origin": "Newsroom_current_run"
     },
     {
       "id": "SRC-013",
       "status": "limited",
-      "last_checked_wib": "2026-12-30T04:51:33+07:00",
-      "note": "Diagnostic tech page opened; no conclusive original article/freshness verification.",
-      "origin": "V2_current_run"
+      "last_checked_wib": "2027-01-01T04:15:35+07:00",
+      "note": "Halaman Tech diagnostik dibuka; jam absolut, URL asli dan freshness belum diverifikasi. Tidak untuk rilis.",
+      "origin": "Newsroom_current_run"
     }
   ],
   "local_discovery": {
     "status": "limited",
-    "last_checked_wib": "2026-12-31T23:15:34+07:00",
+    "last_checked_wib": "2027-01-01T04:15:35+07:00",
     "origin": "Newsroom_current_run",
-    "note": "Hasil pencarian mencakup laporan lama dan satu petunjuk rekayasa lalu lintas; artikel asli tidak dibuka sebelum cutoff."
+    "note": "Pencarian lokal mengembalikan petunjuk cuaca dan kesiapsiagaan, termasuk laporan lama; tidak ada artikel asli dibuka."
   }
 }

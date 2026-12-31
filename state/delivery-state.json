@@ -4,45 +4,47 @@
   "publisher_import_verified": false,
   "publisher_publication_verified": false,
   "last_run": {
-    "started_at": "2027-01-01T03:12:17+07:00",
-    "at_wib": "2027-01-01T03:21:07+07:00",
+    "started_at": "2027-01-01T04:12:17+07:00",
+    "at_wib": "2027-01-01T04:15:35+07:00",
     "trigger": "schedule",
-    "slot_wib": "03:00",
+    "slot_wib": "04:00",
     "mode": "live_rss",
     "result": "prepared_for_github_verification",
-    "added": 0,
+    "added": 1,
     "removed_expired": 0,
     "removed_superseded": 0,
     "removed_non_news": 0,
     "retained": 28,
-    "total_items": 28,
+    "total_items": 29,
     "categories": {
       "P1": 2,
       "P2": 26,
-      "P4": 0
+      "P4": 1
     },
     "added_categories": {
       "P1": 0,
       "P2": 0,
-      "P4": 0
+      "P4": 1
     },
     "coverage_complete": false,
-    "editorial_outcome": "INSUFFICIENT_COVERAGE",
+    "editorial_outcome": "NEWS_ADDED",
     "curation_audit": {
       "SRC-001": {
-        "status": "not_attempted",
-        "discovered": null,
-        "original_opened": 0,
-        "eligible": null,
-        "added": 0,
-        "duplicate": null,
-        "rejected": null,
-        "deferred_unverified": null,
-        "reason": "Batas riset 120 detik sejak pemanggilan terjadwal telah terlewati sebelum kurasi.",
-        "examples": []
+        "status": "complete",
+        "discovered": 1,
+        "original_opened": 1,
+        "eligible": 1,
+        "added": 1,
+        "duplicate": 0,
+        "rejected": 0,
+        "deferred_unverified": 0,
+        "reason": "Feed Kemenag: tanggal Masehi dan Hijriah serta enam waktu WIB cocok untuk catch-up Surabaya.",
+        "examples": [
+          "https://raw.githubusercontent.com/xilverkamui/rss-prayer-times/main/output/prayer_times_surabaya.xml"
+        ]
       },
       "SRC-002": {
-        "status": "not_attempted",
+        "status": "partial",
         "discovered": null,
         "original_opened": 0,
         "eligible": null,
@@ -50,31 +52,42 @@
         "duplicate": null,
         "rejected": null,
         "deferred_unverified": null,
-        "reason": "Batas riset 120 detik sejak pemanggilan terjadwal telah terlewati sebelum kurasi.",
-        "examples": []
+        "reason": "Indeks Kelana Kota bertanggal dibaca sebagian; tiga petunjuk lokal belum diperiksa di halaman asli.",
+        "examples": [
+          "https://www.suarasurabaya.net/kelanakota/"
+        ]
       },
       "SRC-003": {
-        "status": "not_due",
-        "reason": "Di luar slot sumber."
+        "status": "partial",
+        "discovered": null,
+        "original_opened": 2,
+        "eligible": null,
+        "added": 0,
+        "duplicate": null,
+        "rejected": null,
+        "deferred_unverified": null,
+        "reason": "Halaman resmi Kota Surabaya dan Jambangan dibuka; jam, suhu dan waktu pemutakhiran untuk sisa slot belum dicocokkan.",
+        "examples": [
+          "https://www.bmkg.go.id/cuaca/prakiraan-cuaca/35.78",
+          "https://www.bmkg.go.id/cuaca/prakiraan-cuaca/35.78.23.1001"
+        ]
       },
       "SRC-004": {
-        "status": "not_attempted",
-        "discovered": null,
-        "original_opened": 0,
-        "eligible": null,
+        "status": "complete",
+        "discovered": 0,
+        "original_opened": 1,
+        "eligible": 0,
         "added": 0,
-        "duplicate": null,
-        "rejected": null,
-        "deferred_unverified": null,
-        "reason": "Batas riset 120 detik sejak pemanggilan terjadwal telah terlewati sebelum kurasi.",
-        "examples": []
+        "duplicate": 0,
+        "rejected": 0,
+        "deferred_unverified": 0,
+        "reason": "Halaman resmi BMKG menampilkan tidak ada nowcasting aktif di Jawa Timur pada pemeriksaan.",
+        "examples": [
+          "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/35"
+        ]
       },
       "SRC-005": {
-        "status": "not_due",
-        "reason": "Di luar slot sumber."
-      },
-      "SRC-006": {
-        "status": "not_attempted",
+        "status": "partial",
         "discovered": null,
         "original_opened": 0,
         "eligible": null,
@@ -82,15 +95,31 @@
         "duplicate": null,
         "rejected": null,
         "deferred_unverified": null,
-        "reason": "Batas riset 120 detik sejak pemanggilan terjadwal telah terlewati sebelum kurasi.",
-        "examples": []
+        "reason": "Beranda PDAM dibuka; indeks bertanggal dan pengumuman asli belum diperiksa.",
+        "examples": [
+          "https://www.pdam-sby.go.id/"
+        ]
+      },
+      "SRC-006": {
+        "status": "partial",
+        "discovered": null,
+        "original_opened": 0,
+        "eligible": null,
+        "added": 0,
+        "duplicate": null,
+        "rejected": null,
+        "deferred_unverified": null,
+        "reason": "Beranda BPBD dibuka; kejadian aktif dan cakupan Pemkot belum diperiksa tuntas.",
+        "examples": [
+          "https://bpbd.surabaya.go.id/"
+        ]
       },
       "SRC-007": {
         "status": "inactive",
         "reason": "Tidak dipantau terpisah pada produksi."
       },
       "SRC-008": {
-        "status": "not_attempted",
+        "status": "partial",
         "discovered": null,
         "original_opened": 0,
         "eligible": null,
@@ -98,11 +127,13 @@
         "duplicate": null,
         "rejected": null,
         "deferred_unverified": null,
-        "reason": "Batas riset 120 detik sejak pemanggilan terjadwal telah terlewati sebelum kurasi.",
-        "examples": []
+        "reason": "Indeks dibuka; waktu dan artikel asli belum diperiksa.",
+        "examples": [
+          "https://inet.detik.com/indeks"
+        ]
       },
       "SRC-009": {
-        "status": "not_attempted",
+        "status": "partial",
         "discovered": null,
         "original_opened": 0,
         "eligible": null,
@@ -110,8 +141,10 @@
         "duplicate": null,
         "rejected": null,
         "deferred_unverified": null,
-        "reason": "Batas riset 120 detik sejak pemanggilan terjadwal telah terlewati sebelum kurasi.",
-        "examples": []
+        "reason": "Indeks dibuka; petunjuk prakiraan dan jadwal sholat tidak dipakai melalui indeks berita. Cakupan dan artikel asli belum lengkap.",
+        "examples": [
+          "https://www.detik.com/jatim/berita/indeks"
+        ]
       },
       "SRC-010": {
         "status": "merged",
@@ -122,15 +155,7 @@
         "reason": "Tidak dipantau terpisah pada produksi."
       },
       "SRC-012": {
-        "status": "diagnostic_only",
-        "reason": "Di luar slot sumber."
-      },
-      "SRC-013": {
-        "status": "diagnostic_only",
-        "reason": "Di luar slot sumber."
-      },
-      "local_discovery": {
-        "status": "not_attempted",
+        "status": "partial",
         "discovered": null,
         "original_opened": 0,
         "eligible": null,
@@ -138,11 +163,42 @@
         "duplicate": null,
         "rejected": null,
         "deferred_unverified": null,
-        "reason": "Batas riset 120 detik sejak pemanggilan terjadwal telah terlewati sebelum kurasi.",
-        "examples": []
+        "reason": "Beranda diagnostik dibuka; jam absolut, URL asli dan freshness belum diverifikasi. Tidak untuk rilis.",
+        "examples": [
+          "https://www.cnbcindonesia.com/"
+        ]
+      },
+      "SRC-013": {
+        "status": "partial",
+        "discovered": null,
+        "original_opened": 0,
+        "eligible": null,
+        "added": 0,
+        "duplicate": null,
+        "rejected": null,
+        "deferred_unverified": null,
+        "reason": "Halaman Tech diagnostik dibuka; jam absolut, URL asli dan freshness belum diverifikasi. Tidak untuk rilis.",
+        "examples": [
+          "https://www.cnbcindonesia.com/tech"
+        ]
+      },
+      "local_discovery": {
+        "status": "partial",
+        "discovered": null,
+        "original_opened": 0,
+        "eligible": null,
+        "added": 0,
+        "duplicate": null,
+        "rejected": null,
+        "deferred_unverified": null,
+        "reason": "Pencarian lokal mengembalikan petunjuk cuaca dan kesiapsiagaan, termasuk laporan lama; tidak ada artikel asli dibuka.",
+        "examples": [
+          "https://www.surabaya.go.id/id/berita/26111/bpbd-surabaya-minta-warga-waspada-cuaca-ekstrem-hingga-4-januari-2027",
+          "https://www.surabaya.go.id/id/berita/26115/antisipasi-cuaca-ekstrem-pemkot-surabaya-petakan-titik-rawan-genangan"
+        ]
       }
     },
-    "note": "Batas riset 120 detik sejak pemanggilan terjadwal telah terlewati sebelum kurasi. Tidak ada kandidat dinilai, termasuk jadwal sholat pada slot susulan tanggal yang sama. Feed, checkpoint, status sumber dan riwayat distribusi dipertahankan."
+    "note": "Kurasi dihentikan pada cutoff 120 detik sejak awal run. Jadwal sholat dirilis pada slot susulan; cakupan lain belum lengkap. Checkpoint yang belum lengkap dan riwayat distribusi dipertahankan."
   },
   "recent_delivery_metadata": [
     {
@@ -518,6 +574,17 @@
       "canonical_url": "https://www.suarasurabaya.net/kelanakota/2026/polresta-sidoarjo-siapkan-penyekatan-dan-tilang-manual-konvoi-sound-horeg-hingga-knalpot-brong-di-malam-tahun-baru/",
       "category": "P2",
       "added_at": "2026-12-31T18:15:39+07:00",
+      "status": "in_rss_not_verified_imported"
+    },
+    {
+      "guid": "jadwal-sholat-surabaya-2027-01-01",
+      "category": "P4",
+      "source_id": "SRC-001",
+      "event_key": "prayer-surabaya-2027-01-01",
+      "source_time": "2026-12-31T05:49:57+07:00",
+      "expires_at": "2027-01-02T00:00:00+07:00",
+      "canonical_url": "https://github.com/xilverkamui/rss-prayer-times#2027-01-01",
+      "added_at": "2027-01-01T04:15:35+07:00",
       "status": "in_rss_not_verified_imported"
     }
   ],
