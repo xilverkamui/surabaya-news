@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "source_of_truth": "V2",
+  "source_of_truth": "main",
   "sources": [
     {
       "id": "SRC-001",
@@ -188,7 +188,7 @@
   "local_discovery": {
     "enabled": true,
     "monitor": "hourly",
-    "purpose": "Pencarian web proaktif untuk informasi praktis yang tidak muncul pada indeks/RSS; tetap gunakan klasifikasi dan aturan rilis V2.",
+    "purpose": "Pencarian web proaktif untuk informasi praktis yang tidak muncul pada indeks/RSS; tetap gunakan klasifikasi dan aturan rilis repository.",
     "areas_priority": [
       "Surabaya Selatan: Jambangan, Gunungsari, HR Muhammad, Wonokromo",
       "Surabaya lainnya",

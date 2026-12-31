@@ -92,8 +92,8 @@
   },
   "execution": {
     "write_priority": "mandatory_after_validation",
-    "initial_candidate_collection_target_seconds": 20,
-    "write_verify_reserve_seconds": 35,
+    "initial_candidate_collection_target_seconds": 60,
+    "write_verify_reserve_seconds": 45,
     "budget_kind": "soft_target_adjust_to_actual_runtime",
     "partial_verified_candidates_commit": true,
     "checkpoint_only_after_complete_coverage": true,
@@ -115,7 +115,7 @@
     "success_requires": [
       "main_updated",
       "changed_files_exact",
-      "raw_exact"
+      "state_and_feed_bytes_exact"
     ],
     "error_report_fields": [
       "stage",
@@ -130,6 +130,26 @@
       "observed_main_sha_if_any",
       "raw_verification",
       "recovery_action"
-    ]
+    ],
+    "candidate_collection_target_range_seconds": [
+      60,
+      90
+    ],
+    "raw_verification": {
+      "timing": "after_github_verification",
+      "blocking_for_git_commit": false,
+      "outcomes": [
+        "MATCH",
+        "MISMATCH",
+        "UNCONFIRMED"
+      ],
+      "delivery_unconfirmed_on_mismatch_or_unavailable": true
+    },
+    "editorial_outcomes": [
+      "NEWS_ADDED",
+      "NO_NEW_COMPLETE",
+      "INSUFFICIENT_COVERAGE"
+    ],
+    "candidate_audit_required": true
   }
 }
