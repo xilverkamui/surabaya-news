@@ -4,17 +4,17 @@
   "publisher_import_verified": false,
   "publisher_publication_verified": false,
   "last_run": {
-    "started_at": "2026-12-31T15:12:17+07:00",
-    "at_wib": "2026-12-31T15:15:12+07:00",
+    "started_at": "2026-12-31T16:12:17+07:00",
+    "at_wib": "2026-12-31T16:15:00+07:00",
     "trigger": "schedule",
-    "slot_wib": "15:00",
+    "slot_wib": "16:00",
     "mode": "live_rss",
     "result": "prepared_for_github_verification",
-    "added": 1,
-    "removed_expired": 1,
+    "added": 0,
+    "removed_expired": 0,
     "removed_superseded": 0,
     "removed_non_news": 0,
-    "retained": 29,
+    "retained": 30,
     "total_items": 30,
     "categories": {
       "P1": 3,
@@ -22,56 +22,89 @@
       "P4": 1
     },
     "added_categories": {
-      "P1": 1,
+      "P1": 0,
       "P2": 0,
       "P4": 0
     },
     "coverage_complete": false,
-    "editorial_outcome": "NEWS_ADDED",
+    "editorial_outcome": "INSUFFICIENT_COVERAGE",
     "curation_audit": {
       "SRC-001": {
         "status": "not_due",
-        "reason": "Jadwal 31 Desember sudah ada; catch-up tidak diperlukan."
+        "reason": "Jadwal 31 Desember sudah ada; tidak perlu catch-up."
       },
       "SRC-002": {
         "status": "partial",
         "discovered": null,
-        "original_opened": 0,
+        "original_opened": 1,
         "eligible": null,
         "added": 0,
-        "duplicate": 3,
+        "duplicate": 2,
         "rejected": null,
-        "deferred_unverified": null,
-        "reason": "Indeks belum mencakup enam jam; kandidat termasuk penyekatan Sidoarjo ditahan karena artikel asli belum diverifikasi.",
+        "deferred_unverified": 1,
+        "reason": "Indeks belum menutup enam jam. Halaman penyekatan Sidoarjo terbuka, tetapi rincian penerapan belum terverifikasi sebelum cutoff.",
         "examples": [
           {
             "url": "https://www.suarasurabaya.net/kelanakota/"
+          },
+          {
+            "url": "https://www.suarasurabaya.net/kelanakota/2026/polresta-sidoarjo-siapkan-penyekatan-dan-tilang-manual-konvoi-sound-horeg-hingga-knalpot-brong-di-malam-tahun-baru/"
           }
         ]
       },
       "SRC-003": {
-        "status": "not_due",
-        "reason": "Di luar slot prakiraan."
+        "status": "partial",
+        "discovered": null,
+        "original_opened": 2,
+        "eligible": null,
+        "added": 0,
+        "duplicate": null,
+        "rejected": null,
+        "deferred_unverified": 1,
+        "reason": "Prakiraan Jambangan memuat tanggal, jam dan waktu pemutakhiran, tetapi suhu per jam belum terverifikasi; observasi tidak digunakan.",
+        "examples": [
+          {
+            "url": "https://www.bmkg.go.id/cuaca/prakiraan-cuaca/35.78"
+          },
+          {
+            "url": "https://www.bmkg.go.id/cuaca/prakiraan-cuaca/35.78.23.1001"
+          }
+        ]
       },
       "SRC-004": {
         "status": "partial",
         "discovered": 1,
         "original_opened": 1,
-        "eligible": 1,
-        "added": 1,
-        "duplicate": null,
+        "eligible": 0,
+        "added": 0,
+        "duplicate": 1,
         "rejected": null,
         "deferred_unverified": null,
-        "reason": "Halaman resmi memuat peringatan 14.30 hingga 18.00, berbeda dari edisi 12.30 yang sudah berakhir. Kanal alternatif tidak dapat diakses.",
+        "reason": "Nowcast 14.30 WIB berlaku hingga 18.00 WIB dan sudah ada di RSS; kanal alternatif tidak dapat diakses.",
         "examples": [
           {
             "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/35"
+          },
+          {
+            "url": "https://www.bmkg.go.id/alerts/nowcast/id"
           }
         ]
       },
       "SRC-005": {
-        "status": "not_due",
-        "reason": "Di luar slot empat jam."
+        "status": "partial",
+        "discovered": null,
+        "original_opened": 0,
+        "eligible": null,
+        "added": 0,
+        "duplicate": null,
+        "rejected": null,
+        "deferred_unverified": null,
+        "reason": "Halaman utama tidak dapat diakses; hasil pencarian tidak memberi pengumuman gangguan terkini.",
+        "examples": [
+          {
+            "url": "https://www.pdam-sby.go.id/"
+          }
+        ]
       },
       "SRC-006": {
         "status": "partial",
@@ -82,7 +115,7 @@
         "duplicate": null,
         "rejected": null,
         "deferred_unverified": null,
-        "reason": "Daftar BPBD tidak mutakhir dan indeks Pemkot tidak menampilkan daftar artikel; hasil pencarian tidak membuktikan kejadian baru.",
+        "reason": "BPBD menampilkan daftar lama; indeks berita Pemkot tidak memuat daftar artikel. Hasil pencarian tidak memberi perkembangan baru yang terverifikasi.",
         "examples": [
           {
             "url": "https://bpbd.surabaya.go.id/"
@@ -99,13 +132,13 @@
       "SRC-008": {
         "status": "partial",
         "discovered": null,
-        "original_opened": 0,
+        "original_opened": 2,
         "eligible": null,
         "added": 0,
         "duplicate": null,
         "rejected": null,
         "deferred_unverified": null,
-        "reason": "Indeks menampilkan judul tanpa jam; kandidat kebijakan, keamanan dan fitur belum diverifikasi pada artikel asli.",
+        "reason": "Indeks tanpa waktu absolut yang terverifikasi; hasil fallback yang relevan sudah di luar jendela.",
         "examples": [
           {
             "url": "https://inet.detik.com/indeks"
@@ -115,53 +148,78 @@
       "SRC-009": {
         "status": "partial",
         "discovered": null,
-        "original_opened": 0,
+        "original_opened": 4,
         "eligible": null,
         "added": 0,
         "duplicate": null,
-        "rejected": null,
-        "deferred_unverified": null,
-        "reason": "Indeks memuat waktu relatif; liputan daerah lain dan agenda yang sudah tercakup tidak memberi tambahan Surabaya Raya yang terverifikasi.",
+        "rejected": 3,
+        "deferred_unverified": 1,
+        "reason": "Indeks memakai waktu relatif; hasil pembukaan tautan tidak konsisten dengan label indeks. Kandidat gula Surabaya belum terverifikasi waktu dan isinya.",
         "examples": [
           {
             "url": "https://www.detik.com/jatim/berita/indeks"
+          },
+          {
+            "url": "https://www.detik.com/jatim/indeks"
+          },
+          {
+            "url": "https://www.detik.com/jatim/berita/d-8821569/gula-premium-langka-di-surabaya"
           }
         ]
       },
       "SRC-010": {
         "status": "merged",
-        "reason": "Bagian dari SRC-006; tidak dipoll terpisah."
+        "reason": "Tidak dipoll terpisah dari SRC-006."
       },
       "SRC-011": {
         "status": "inactive",
         "reason": "Tidak dipoll."
       },
       "SRC-012": {
-        "status": "not_due",
-        "reason": "Di luar slot diagnostik."
+        "status": "deferred",
+        "discovered": null,
+        "original_opened": 0,
+        "eligible": null,
+        "added": 0,
+        "duplicate": null,
+        "rejected": null,
+        "deferred_unverified": null,
+        "reason": "Diagnostik jatuh tempo, tetapi tidak dilakukan sebelum batas riset; tidak untuk rilis.",
+        "examples": []
       },
       "SRC-013": {
-        "status": "not_due",
-        "reason": "Di luar slot diagnostik."
+        "status": "deferred",
+        "discovered": null,
+        "original_opened": 0,
+        "eligible": null,
+        "added": 0,
+        "duplicate": null,
+        "rejected": null,
+        "deferred_unverified": null,
+        "reason": "Diagnostik jatuh tempo, tetapi tidak dilakukan sebelum batas riset; tidak untuk rilis.",
+        "examples": []
       },
       "local_discovery": {
         "status": "partial",
         "discovered": null,
-        "original_opened": 1,
+        "original_opened": 0,
         "eligible": null,
         "added": 0,
-        "duplicate": 1,
+        "duplicate": null,
         "rejected": null,
         "deferred_unverified": null,
-        "reason": "Pencarian mobilitas, utilitas, keselamatan dan layanan belum lengkap; peringatan dihitung di SRC-004. Tidak ada kandidat lain terverifikasi.",
+        "reason": "Pencarian mobilitas, utilitas, keselamatan dan layanan belum lengkap; hasil lama bukan bukti perkembangan terkini.",
         "examples": [
           {
-            "url": "https://stamet-tolitoli.bmkg.go.id/cuaca/peringatan-dini/detail?wilayah=CJT"
+            "url": "https://surabaya.go.id/id/berita/26115/antisipasi-cuaca-ekstrem-pemkot-surabaya-petakan-titik-rawan-genangan"
+          },
+          {
+            "url": "https://korlantas.polri.go.id/2026-12-20-jelang-nataru-polresta-sidoarjo-sekat-truk-sumbu-tiga-di-tiga-titik-strategis/"
           }
         ]
       }
     },
-    "note": "Riset opsional dihentikan pada batas 120 detik dari INIT. Cakupan parsial; tidak ada checkpoint yang dimajukan."
+    "note": "Riset berhenti pada batas 120 detik sejak INIT. Tidak ada checkpoint dimajukan; feed dipertahankan tanpa perubahan."
   },
   "recent_delivery_metadata": [
     {

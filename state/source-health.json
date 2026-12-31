@@ -12,36 +12,36 @@
     {
       "id": "SRC-002",
       "status": "limited",
-      "last_checked_wib": "2026-12-31T15:15:12+07:00",
-      "note": "Indeks belum mencakup enam jam; kandidat termasuk penyekatan Sidoarjo ditahan karena artikel asli belum diverifikasi.",
+      "last_checked_wib": "2026-12-31T16:15:00+07:00",
+      "note": "Indeks belum menutup enam jam. Halaman penyekatan Sidoarjo terbuka, tetapi rincian penerapan belum terverifikasi sebelum cutoff.",
       "origin": "Newsroom_current_run"
     },
     {
       "id": "SRC-003",
       "status": "limited",
-      "last_checked_wib": "2026-12-30T04:51:33+07:00",
-      "note": "Jambangan hourly forecast date and update time found, weather/temperature columns not extracted completely; withheld.",
-      "origin": "V2_current_run"
+      "last_checked_wib": "2026-12-31T16:15:00+07:00",
+      "note": "Prakiraan Jambangan memuat tanggal, jam dan waktu pemutakhiran, tetapi suhu per jam belum terverifikasi; observasi tidak digunakan.",
+      "origin": "Newsroom_current_run"
     },
     {
       "id": "SRC-004",
       "status": "limited",
-      "last_checked_wib": "2026-12-31T15:15:12+07:00",
-      "note": "Halaman resmi memuat peringatan 14.30 hingga 18.00, berbeda dari edisi 12.30 yang sudah berakhir. Kanal alternatif tidak dapat diakses.",
+      "last_checked_wib": "2026-12-31T16:15:00+07:00",
+      "note": "Nowcast 14.30 WIB berlaku hingga 18.00 WIB dan sudah ada di RSS; kanal alternatif tidak dapat diakses.",
       "origin": "Newsroom_current_run"
     },
     {
       "id": "SRC-005",
       "status": "limited",
-      "last_checked_wib": "2026-12-30T04:51:33+07:00",
-      "note": "Homepage accessible; disruption listings link to external social channel; no verified current notice.",
-      "origin": "V2_current_run"
+      "last_checked_wib": "2026-12-31T16:15:00+07:00",
+      "note": "Halaman utama tidak dapat diakses; hasil pencarian tidak memberi pengumuman gangguan terkini.",
+      "origin": "Newsroom_current_run"
     },
     {
       "id": "SRC-006",
       "status": "limited",
-      "last_checked_wib": "2026-12-31T15:15:12+07:00",
-      "note": "Daftar BPBD tidak mutakhir dan indeks Pemkot tidak menampilkan daftar artikel; hasil pencarian tidak membuktikan kejadian baru.",
+      "last_checked_wib": "2026-12-31T16:15:00+07:00",
+      "note": "BPBD menampilkan daftar lama; indeks berita Pemkot tidak memuat daftar artikel. Hasil pencarian tidak memberi perkembangan baru yang terverifikasi.",
       "origin": "Newsroom_current_run"
     },
     {
@@ -54,15 +54,15 @@
     {
       "id": "SRC-008",
       "status": "limited",
-      "last_checked_wib": "2026-12-31T15:15:12+07:00",
-      "note": "Indeks menampilkan judul tanpa jam; kandidat kebijakan, keamanan dan fitur belum diverifikasi pada artikel asli.",
+      "last_checked_wib": "2026-12-31T16:15:00+07:00",
+      "note": "Indeks tanpa waktu absolut yang terverifikasi; hasil fallback yang relevan sudah di luar jendela.",
       "origin": "Newsroom_current_run"
     },
     {
       "id": "SRC-009",
       "status": "limited",
-      "last_checked_wib": "2026-12-31T15:15:12+07:00",
-      "note": "Indeks memuat waktu relatif; liputan daerah lain dan agenda yang sudah tercakup tidak memberi tambahan Surabaya Raya yang terverifikasi.",
+      "last_checked_wib": "2026-12-31T16:15:00+07:00",
+      "note": "Indeks memakai waktu relatif; hasil pembukaan tautan tidak konsisten dengan label indeks. Kandidat gula Surabaya belum terverifikasi waktu dan isinya.",
       "origin": "Newsroom_current_run"
     },
     {
@@ -96,8 +96,8 @@
   ],
   "local_discovery": {
     "status": "limited",
-    "last_checked_wib": "2026-12-31T15:15:12+07:00",
+    "last_checked_wib": "2026-12-31T16:15:00+07:00",
     "origin": "Newsroom_current_run",
-    "note": "Pencarian mobilitas, utilitas, keselamatan dan layanan belum lengkap; peringatan dihitung di SRC-004. Tidak ada kandidat lain terverifikasi."
+    "note": "Pencarian mobilitas, utilitas, keselamatan dan layanan belum lengkap; hasil lama bukan bukti perkembangan terkini."
   }
 }
