@@ -5,23 +5,8 @@
     <link>https://github.com/xilverkamui/surabaya-news</link>
     <description>Berita riil terkurasi Surabaya Raya, layanan publik, dan teknologi nasional.</description>
     <language>id-ID</language>
-    <lastBuildDate>Thu, 31 Dec 2026 11:15:39 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 16:15:34 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/xilverkamui/surabaya-news/main/output/feed.xml" rel="self" type="application/rss+xml"/>
-    <item>
-      <title>BMKG perbarui peringatan hujan lebat di Surabaya Raya hingga 20.00 WIB</title>
-      <link>https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/35</link>
-      <guid isPermaLink="false">urn:surabaya-news:bmkg:nowcast:35:2026-12-31T17:30+07:00</guid>
-      <pubDate>Thu, 31 Dec 2026 11:15:39 +0000</pubDate>
-      <category>P1</category>
-      <description>BMKG memperkirakan hujan sedang hingga lebat yang dapat disertai petir dan angin kencang di sejumlah kecamatan Kabupaten Mojokerto, termasuk Pacet, Puri dan Trowulan, mulai pukul 18.00 WIB. Potensi hujan dapat meluas ke Surabaya, termasuk Jambangan dan Wonokromo, serta beberapa kecamatan di Gresik. Peringatan berlaku hingga pukul 20.00 WIB.
-Sumber: BMKG
-Waktu sumber: 31 Desember 2026, 17.30 WIB
-https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/35</description>
-      <content:encoded><![CDATA[BMKG memperkirakan hujan sedang hingga lebat yang dapat disertai petir dan angin kencang di sejumlah kecamatan Kabupaten Mojokerto, termasuk Pacet, Puri dan Trowulan, mulai pukul 18.00 WIB. Potensi hujan dapat meluas ke Surabaya, termasuk Jambangan dan Wonokromo, serta beberapa kecamatan di Gresik. Peringatan berlaku hingga pukul 20.00 WIB.<br/>
-Sumber: BMKG<br/>
-Waktu sumber: 31 Desember 2026, 17.30 WIB<br/>
-https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/35]]></content:encoded>
-    </item>
     <item>
       <title>Polresta Sidoarjo siapkan penyekatan di Waru, Sepanjang, dan Tanggulangin</title>
       <link>https://www.suarasurabaya.net/kelanakota/2026/polresta-sidoarjo-siapkan-penyekatan-dan-tilang-manual-konvoi-sound-horeg-hingga-knalpot-brong-di-malam-tahun-baru/</link>

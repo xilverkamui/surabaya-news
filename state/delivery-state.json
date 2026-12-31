@@ -4,20 +4,20 @@
   "publisher_import_verified": false,
   "publisher_publication_verified": false,
   "last_run": {
-    "started_at": "2026-12-31T19:12:17+07:00",
-    "at_wib": "2026-12-31T19:15:42+07:00",
+    "started_at": "2026-12-31T23:12:17+07:00",
+    "at_wib": "2026-12-31T23:15:34+07:00",
     "trigger": "schedule",
-    "slot_wib": "19:00",
+    "slot_wib": "23:00",
     "mode": "live_rss",
     "result": "prepared_for_github_verification",
     "added": 0,
-    "removed_expired": 0,
+    "removed_expired": 1,
     "removed_superseded": 0,
     "removed_non_news": 0,
-    "retained": 31,
-    "total_items": 31,
+    "retained": 30,
+    "total_items": 30,
     "categories": {
-      "P1": 3,
+      "P1": 2,
       "P2": 27,
       "P4": 1
     },
@@ -42,7 +42,7 @@
         "duplicate": null,
         "rejected": null,
         "deferred_unverified": null,
-        "reason": "Indeks menampilkan berita hingga 18.55 WIB; liputan terbaru belum dibuka dan cakupan enam jam tidak lengkap.",
+        "reason": "Indeks Kelana Kota dapat dibuka, tetapi rentang waktu dan kandidat belum diperiksa tuntas.",
         "examples": [
           {
             "url": "https://www.suarasurabaya.net/kelanakota/"
@@ -55,14 +55,14 @@
       },
       "SRC-004": {
         "status": "partial",
-        "discovered": 1,
-        "original_opened": 1,
-        "eligible": 0,
+        "discovered": null,
+        "original_opened": 0,
+        "eligible": null,
         "added": 0,
-        "duplicate": 1,
-        "rejected": 0,
-        "deferred_unverified": 0,
-        "reason": "Edisi 17.30 WIB sudah ada di RSS; kanal alternatif tidak dapat diakses.",
+        "duplicate": null,
+        "rejected": null,
+        "deferred_unverified": null,
+        "reason": "Halaman utama terbuka, tetapi edisi aktif tidak terverifikasi sebelum cutoff; kanal alternatif tidak dapat diakses.",
         "examples": [
           {
             "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/35"
@@ -79,13 +79,13 @@
       "SRC-006": {
         "status": "partial",
         "discovered": null,
-        "original_opened": null,
+        "original_opened": 0,
         "eligible": null,
         "added": 0,
         "duplicate": null,
         "rejected": null,
         "deferred_unverified": null,
-        "reason": "Beranda BPBD menampilkan materi lama; indeks Pemkot tidak menampilkan daftar insiden terkini.",
+        "reason": "Beranda BPBD dapat dibuka; indeks Pemkot tidak menampilkan daftar bertanggal dalam hasil ekstraksi.",
         "examples": [
           {
             "url": "https://bpbd.surabaya.go.id/"
@@ -108,7 +108,7 @@
         "duplicate": null,
         "rejected": null,
         "deferred_unverified": null,
-        "reason": "Indeks tidak memberi waktu WIB yang memadai; belum ada artikel yang dibuka.",
+        "reason": "Indeks terbuka; waktu artikel dan isi asli belum diperiksa.",
         "examples": [
           {
             "url": "https://inet.detik.com/indeks"
@@ -118,22 +118,19 @@
       "SRC-009": {
         "status": "partial",
         "discovered": null,
-        "original_opened": 2,
+        "original_opened": 0,
         "eligible": null,
         "added": 0,
         "duplicate": null,
         "rejected": null,
-        "deferred_unverified": 2,
-        "reason": "Dua artikel dibuka; jam terbit operasi modifikasi cuaca dan kebaruan rincian rekayasa lalu lintas belum terkonfirmasi.",
+        "deferred_unverified": null,
+        "reason": "Kedua indeks terbuka; cakupan waktu dan artikel asli belum diperiksa.",
         "examples": [
           {
             "url": "https://www.detik.com/jatim/berita/indeks"
           },
           {
-            "url": "https://www.detik.com/jatim/berita/d-8821694/malam-tahun-baru-2027-cek-rekayasa-lalu-lintas-di-sejumlah-wilayah-jatim"
-          },
-          {
-            "url": "https://www.detik.com/jatim/berita/d-8821722/bpbd-jatim-gelar-omc-saat-malam-tahun-baru-di-surabaya"
+            "url": "https://www.detik.com/jatim/indeks"
           }
         ]
       },
@@ -155,25 +152,25 @@
       },
       "local_discovery": {
         "status": "partial",
-        "discovered": null,
-        "original_opened": null,
+        "discovered": 1,
+        "original_opened": 0,
         "eligible": null,
         "added": 0,
         "duplicate": null,
         "rejected": null,
-        "deferred_unverified": null,
-        "reason": "Pencarian mobilitas, utilitas, keselamatan dan layanan menghasilkan petunjuk lama, tumpang tindih, atau belum terverifikasi.",
+        "deferred_unverified": 1,
+        "reason": "Hasil pencarian mencakup laporan lama dan satu petunjuk rekayasa lalu lintas; artikel asli tidak dibuka sebelum cutoff.",
         "examples": [
           {
-            "url": "https://surabaya.go.id/id/berita/26111/bpbd-surabaya-minta-warga-waspada-cuaca-ekstrem-hingga-4-januari-2027"
+            "url": "https://www.detik.com/jatim/berita/d-8821694/malam-tahun-baru-2027-cek-rekayasa-lalu-lintas-di-sejumlah-wilayah-jatim"
           },
           {
-            "url": "https://www.detik.com/jatim/berita/d-8821694/malam-tahun-baru-2027-cek-rekayasa-lalu-lintas-di-sejumlah-wilayah-jatim"
+            "url": "https://surabaya.go.id/id/berita/26116/kali-surabaya-backwater-wali-kota-eri-sampaikan-permohonan-maaf-jika-masih-ada-genangan"
           }
         ]
       }
     },
-    "note": "Riset berhenti pada cutoff 120 detik dari INIT. Tidak ada kandidat baru yang selesai diverifikasi; checkpoint dan byte feed dipertahankan. Distribusi eksternal tidak diperiksa."
+    "note": "Riset dihentikan pada cutoff 120 detik dari INIT setelah hasil batch tiba. Tidak ada kandidat baru terverifikasi; checkpoint dipertahankan. Distribusi eksternal tidak diperiksa."
   },
   "recent_delivery_metadata": [
     {
@@ -536,7 +533,8 @@
       "canonical_url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/35",
       "category": "P1",
       "added_at": "2026-12-31T18:15:39+07:00",
-      "status": "in_rss_not_verified_imported"
+      "status": "expired_removed_not_verified_imported",
+      "removed_at": "2026-12-31T23:15:34+07:00"
     },
     {
       "source_id": "SRC-002",
