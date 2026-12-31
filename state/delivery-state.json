@@ -4,14 +4,14 @@
   "publisher_import_verified": false,
   "publisher_publication_verified": false,
   "last_run": {
-    "started_at": "2027-01-01T00:12:17+07:00",
-    "at_wib": "2027-01-01T00:59:57+07:00",
+    "started_at": "2027-01-01T01:12:18+07:00",
+    "at_wib": "2027-01-01T01:26:26+07:00",
     "trigger": "schedule",
-    "slot_wib": "23:00",
+    "slot_wib": "01:00",
     "mode": "live_rss",
     "result": "prepared_for_github_verification",
     "added": 0,
-    "removed_expired": 2,
+    "removed_expired": 0,
     "removed_superseded": 0,
     "removed_non_news": 0,
     "retained": 28,
@@ -30,8 +30,16 @@
     "editorial_outcome": "INSUFFICIENT_COVERAGE",
     "curation_audit": {
       "SRC-001": {
-        "status": "not_due",
-        "reason": "Di luar slot persiapan/rilis; catch-up belum berlaku."
+        "status": "not_attempted",
+        "discovered": null,
+        "original_opened": 0,
+        "eligible": null,
+        "added": 0,
+        "duplicate": null,
+        "rejected": null,
+        "deferred_unverified": null,
+        "reason": "Batas riset 120 detik sejak pemanggilan terjadwal sudah terlewati ketika pembacaan input wajib selesai. Slot 01:00 hanya untuk persiapan; belum masuk slot rilis.",
+        "examples": []
       },
       "SRC-002": {
         "status": "not_attempted",
@@ -42,12 +50,8 @@
         "duplicate": null,
         "rejected": null,
         "deferred_unverified": null,
-        "reason": "Batas riset 120 detik sejak pemanggilan terjadwal telah terlewati saat pembacaan konfigurasi selesai.",
-        "examples": [
-          {
-            "url": "https://www.suarasurabaya.net/kelanakota/"
-          }
-        ]
+        "reason": "Batas riset 120 detik sejak pemanggilan terjadwal sudah terlewati ketika pembacaan input wajib selesai.",
+        "examples": []
       },
       "SRC-003": {
         "status": "not_due",
@@ -62,28 +66,12 @@
         "duplicate": null,
         "rejected": null,
         "deferred_unverified": null,
-        "reason": "Batas riset 120 detik sejak pemanggilan terjadwal telah terlewati saat pembacaan konfigurasi selesai.",
-        "examples": [
-          {
-            "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/35"
-          }
-        ]
+        "reason": "Batas riset 120 detik sejak pemanggilan terjadwal sudah terlewati ketika pembacaan input wajib selesai.",
+        "examples": []
       },
       "SRC-005": {
-        "status": "not_attempted",
-        "discovered": null,
-        "original_opened": 0,
-        "eligible": null,
-        "added": 0,
-        "duplicate": null,
-        "rejected": null,
-        "deferred_unverified": null,
-        "reason": "Batas riset 120 detik sejak pemanggilan terjadwal telah terlewati saat pembacaan konfigurasi selesai.",
-        "examples": [
-          {
-            "url": "https://www.pdam-sby.go.id/"
-          }
-        ]
+        "status": "not_due",
+        "reason": "Di luar slot sumber."
       },
       "SRC-006": {
         "status": "not_attempted",
@@ -94,16 +82,12 @@
         "duplicate": null,
         "rejected": null,
         "deferred_unverified": null,
-        "reason": "Batas riset 120 detik sejak pemanggilan terjadwal telah terlewati saat pembacaan konfigurasi selesai.",
-        "examples": [
-          {
-            "url": "https://bpbd.surabaya.go.id/"
-          }
-        ]
+        "reason": "Batas riset 120 detik sejak pemanggilan terjadwal sudah terlewati ketika pembacaan input wajib selesai.",
+        "examples": []
       },
       "SRC-007": {
         "status": "inactive",
-        "reason": "Tidak dipoll terpisah pada produksi."
+        "reason": "Tidak dipantau terpisah pada produksi."
       },
       "SRC-008": {
         "status": "not_attempted",
@@ -114,12 +98,8 @@
         "duplicate": null,
         "rejected": null,
         "deferred_unverified": null,
-        "reason": "Batas riset 120 detik sejak pemanggilan terjadwal telah terlewati saat pembacaan konfigurasi selesai.",
-        "examples": [
-          {
-            "url": "https://inet.detik.com/indeks"
-          }
-        ]
+        "reason": "Batas riset 120 detik sejak pemanggilan terjadwal sudah terlewati ketika pembacaan input wajib selesai.",
+        "examples": []
       },
       "SRC-009": {
         "status": "not_attempted",
@@ -130,20 +110,16 @@
         "duplicate": null,
         "rejected": null,
         "deferred_unverified": null,
-        "reason": "Batas riset 120 detik sejak pemanggilan terjadwal telah terlewati saat pembacaan konfigurasi selesai.",
-        "examples": [
-          {
-            "url": "https://www.detik.com/jatim/berita/indeks"
-          }
-        ]
+        "reason": "Batas riset 120 detik sejak pemanggilan terjadwal sudah terlewati ketika pembacaan input wajib selesai.",
+        "examples": []
       },
       "SRC-010": {
         "status": "merged",
-        "reason": "Tidak dipoll terpisah pada produksi."
+        "reason": "Tidak dipantau terpisah pada produksi."
       },
       "SRC-011": {
         "status": "inactive",
-        "reason": "Tidak dipoll terpisah pada produksi."
+        "reason": "Tidak dipantau terpisah pada produksi."
       },
       "SRC-012": {
         "status": "diagnostic_only",
@@ -162,11 +138,11 @@
         "duplicate": null,
         "rejected": null,
         "deferred_unverified": null,
-        "reason": "Batas riset 120 detik sejak pemanggilan terjadwal telah terlewati saat pembacaan konfigurasi selesai.",
+        "reason": "Batas riset 120 detik sejak pemanggilan terjadwal sudah terlewati ketika pembacaan input wajib selesai.",
         "examples": []
       }
     },
-    "note": "Batas riset 120 detik sejak pemanggilan terjadwal telah terlewati saat pembacaan konfigurasi selesai. Tidak ada kandidat yang dapat dinilai. Checkpoint dan status distribusi historis dipertahankan."
+    "note": "Batas riset 120 detik sejak pemanggilan terjadwal sudah terlewati ketika pembacaan input wajib selesai. Tidak ada kandidat dinilai; checkpoint, status sumber dan distribusi historis dipertahankan."
   },
   "recent_delivery_metadata": [
     {
