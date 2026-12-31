@@ -5,16 +5,16 @@
     {
       "id": "SRC-001",
       "status": "ok",
-      "last_checked_wib": "2026-12-30T04:51:33+07:00",
-      "note": "Official source RSS verified for 30 Dec: Gregorian/Hijri dates and all six times.",
-      "origin": "V2_current_run"
+      "last_checked_wib": "2026-12-31T07:49:36+07:00",
+      "note": "Official RSS read directly; 31 Dec Gregorian/Hijri dates and six times matched; 1 Jan item excluded as future.",
+      "origin": "Newsroom_current_run"
     },
     {
       "id": "SRC-002",
       "status": "limited",
-      "last_checked_wib": "2026-12-30T04:51:33+07:00",
-      "note": "Kelana Kota and selected originals opened; latest eligible window/coverage not fully established.",
-      "origin": "V2_current_run"
+      "last_checked_wib": "2026-12-31T07:49:36+07:00",
+      "note": "Kelana Kota extracted index dated 30 Dec, stale for current window; targeted 31 Dec domain search did not return current originals. No complete checkpoint.",
+      "origin": "Newsroom_current_run"
     },
     {
       "id": "SRC-003",
@@ -25,10 +25,10 @@
     },
     {
       "id": "SRC-004",
-      "status": "ok",
-      "last_checked_wib": "2026-12-30T04:51:33+07:00",
-      "note": "Official 03:30 update verified; valid until 05:30 WIB.",
-      "origin": "V2_current_run"
+      "status": "limited",
+      "last_checked_wib": "2026-12-31T07:49:36+07:00",
+      "note": "Official nowcast page shows no active alert but snapshot freshness not independently established; alternate URL not accessible via search. No assertion of normal conditions.",
+      "origin": "Newsroom_current_run"
     },
     {
       "id": "SRC-005",
@@ -40,9 +40,9 @@
     {
       "id": "SRC-006",
       "status": "limited",
-      "last_checked_wib": "2026-12-30T04:51:33+07:00",
-      "note": "BPBD and Pemkot listings opened; original municipal articles returned not accessible; withheld.",
-      "origin": "V2_current_run"
+      "last_checked_wib": "2026-12-31T07:49:36+07:00",
+      "note": "BPBD homepage accessible; Pemkot index has no extracted list. Official Kalimas article located, dated 29 Dec, corroborates new detikJatim item; broad coverage incomplete.",
+      "origin": "Newsroom_current_run"
     },
     {
       "id": "SRC-007",
@@ -54,16 +54,16 @@
     {
       "id": "SRC-008",
       "status": "limited",
-      "last_checked_wib": "2026-12-30T04:51:33+07:00",
-      "note": "Index and selected originals checked; verified articles outside six-hour initial freshness window; full coverage incomplete.",
-      "origin": "V2_current_run"
+      "last_checked_wib": "2026-12-31T07:49:36+07:00",
+      "note": "Index extraction lacks dates; original timestamps verified. Galaxy launch is rumor, retrospective lacks new material, malware and Android stories outside 6h; remaining candidates deferred.",
+      "origin": "Newsroom_current_run"
     },
     {
       "id": "SRC-009",
       "status": "limited",
-      "last_checked_wib": "2026-12-30T04:51:33+07:00",
-      "note": "Index and selected originals checked; Mochokerto annual traffic/crime update verified; full coverage incomplete.",
-      "origin": "V2_current_run"
+      "last_checked_wib": "2026-12-31T07:49:36+07:00",
+      "note": "Index and Surabaya tag used; three fresh original articles verified; additional index candidates not covered exhaustively. Fresh SIM date differs from 29 Dec Publer post; Gresik article contains new household-cost/tank-delivery reporting, not a copy of test branch.",
+      "origin": "Newsroom_current_run"
     },
     {
       "id": "SRC-010",
@@ -96,8 +96,8 @@
   ],
   "local_discovery": {
     "status": "limited",
-    "last_checked_wib": "2026-12-30T04:51:33+07:00",
-    "origin": "V2_current_run",
-    "note": "Batched traffic, utilities, safety and services web searches; no additional eligible verified original; incomplete coverage."
+    "last_checked_wib": "2026-12-31T07:49:36+07:00",
+    "origin": "Newsroom_current_run",
+    "note": "Targeted Surabaya/Sidoarjo traffic, safety, utility and local service queries; confirmed SIM, Kalimas and Gresik through active detikJatim, counted once under SRC-009. Older traffic lead excluded; complete geography/topic coverage not established."
   }
 }

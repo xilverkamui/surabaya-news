@@ -4,29 +4,146 @@
   "publisher_import_verified": false,
   "publisher_publication_verified": false,
   "last_run": {
-    "started_at": "2026-12-30T04:50:18+07:00",
-    "at_wib": "2026-12-30T04:51:33+07:00",
+    "started_at": "2026-12-31T07:48:49+07:00",
+    "at_wib": "2026-12-31T07:49:36+07:00",
     "mode": "live_rss",
-    "trigger": "manual_run_now",
-    "slot_wib": "04:00",
-    "result": "prepared_feed_and_state",
-    "added": 3,
-    "removed_expired": 0,
+    "trigger": "manual_production_repair",
+    "slot_wib": "07:00",
+    "result": "prepared_for_github_verification",
+    "added": 5,
+    "removed_expired": 3,
     "removed_superseded": 0,
     "removed_non_news": 0,
-    "total_items": 19,
+    "retained": 16,
+    "total_items": 21,
     "categories": {
-      "P1": 1,
-      "P2": 16,
-      "P4": 2
+      "P1": 0,
+      "P2": 20,
+      "P4": 1
     },
     "added_categories": {
-      "P1": 1,
-      "P2": 1,
+      "P1": 0,
+      "P2": 4,
       "P4": 1
     },
     "coverage_complete": false,
-    "note": "Bounded verified subset; incomplete checkpoints retained; no external publication verification."
+    "editorial_outcome": "NEWS_ADDED",
+    "curation_audit": {
+      "SRC-001": {
+        "status": "complete",
+        "discovered": 2,
+        "original_opened": 1,
+        "eligible": 1,
+        "added": 1,
+        "duplicate": 0,
+        "rejected": 1,
+        "deferred_unverified": 0,
+        "reason": "Official RSS read directly; 31 Dec Gregorian/Hijri dates and six times matched; 1 Jan item excluded as future."
+      },
+      "SRC-002": {
+        "status": "partial",
+        "discovered": null,
+        "original_opened": 0,
+        "eligible": null,
+        "added": 0,
+        "duplicate": null,
+        "rejected": null,
+        "deferred_unverified": null,
+        "reason": "Kelana Kota extracted index dated 30 Dec, stale for current window; targeted 31 Dec domain search did not return current originals. No complete checkpoint."
+      },
+      "SRC-003": {
+        "status": "not_due",
+        "reason": "07:00 is not a forecast slot; no past forecast."
+      },
+      "SRC-004": {
+        "status": "partial",
+        "discovered": null,
+        "original_opened": 1,
+        "eligible": null,
+        "added": 0,
+        "duplicate": 0,
+        "rejected": null,
+        "deferred_unverified": null,
+        "reason": "Official nowcast page shows no active alert but snapshot freshness not independently established; alternate URL not accessible via search. No assertion of normal conditions."
+      },
+      "SRC-005": {
+        "status": "not_due",
+        "reason": "07:00 is not a four-hour slot."
+      },
+      "SRC-006": {
+        "status": "partial",
+        "discovered": null,
+        "original_opened": 1,
+        "eligible": null,
+        "added": 0,
+        "duplicate": null,
+        "rejected": null,
+        "deferred_unverified": null,
+        "reason": "BPBD homepage accessible; Pemkot index has no extracted list. Official Kalimas article located, dated 29 Dec, corroborates new detikJatim item; broad coverage incomplete."
+      },
+      "SRC-008": {
+        "status": "partial",
+        "discovered": 20,
+        "original_opened": 5,
+        "eligible": 1,
+        "added": 1,
+        "duplicate": 0,
+        "rejected": 4,
+        "deferred_unverified": null,
+        "reason": "Index extraction lacks dates; original timestamps verified. Galaxy launch is rumor, retrospective lacks new material, malware and Android stories outside 6h; remaining candidates deferred.",
+        "examples": [
+          {
+            "url": "https://inet.detik.com/business/d-8820886/indonesia-bantah-ekspor-ulang-chip-nvidia-ke-china-ini-penjelasannya",
+            "reason": "ADDED"
+          },
+          {
+            "url": "https://inet.detik.com/consumer/d-8820893/galaxy-s27-rilis-17-februari-2027-samsung",
+            "reason": "RUMOR"
+          },
+          {
+            "url": "https://inet.detik.com/security/d-8820480/awas-malware-ini-bisa-bobol-chrome-untuk-curi-password-dan-kripto",
+            "reason": "OUTSIDE_WINDOW"
+          }
+        ]
+      },
+      "SRC-009": {
+        "status": "partial",
+        "discovered": null,
+        "original_opened": 3,
+        "eligible": 3,
+        "added": 3,
+        "duplicate": 0,
+        "rejected": null,
+        "deferred_unverified": null,
+        "reason": "Index and Surabaya tag used; three fresh original articles verified; additional index candidates not covered exhaustively. Fresh SIM date differs from 29 Dec Publer post; Gresik article contains new household-cost/tank-delivery reporting, not a copy of test branch.",
+        "examples": [
+          {
+            "url": "https://www.detik.com/jatim/berita/d-8819715/waktunya-perpanjangan-sim-31-desember-2026-di-surabaya-simak-jadwalnya",
+            "reason": "ADDED"
+          },
+          {
+            "url": "https://www.detik.com/jatim/wisata/d-8820852/wisata-kalimas-surabaya-disulap-jadi-city-of-light-di-malam-tahun-baru",
+            "reason": "ADDED"
+          },
+          {
+            "url": "https://www.detik.com/jatim/berita/d-8820854/warga-patra-raya-gresik-terbebani-biaya-beli-air-gegara-pdam-mampet",
+            "reason": "ADDED"
+          }
+        ]
+      },
+      "local_discovery": {
+        "status": "partial",
+        "discovered": null,
+        "original_opened": 3,
+        "eligible": null,
+        "added": 0,
+        "duplicate": 3,
+        "rejected": null,
+        "deferred_unverified": null,
+        "reason": "Targeted Surabaya/Sidoarjo traffic, safety, utility and local service queries; confirmed SIM, Kalimas and Gresik through active detikJatim, counted once under SRC-009. Older traffic lead excluded; complete geography/topic coverage not established."
+      }
+    },
+    "note": "Verified subset from current production sources; no copied test-branch items. All incomplete checkpoints unchanged; prior-day prayer and expired alert removed. Read-only Publer history consulted; no new import or publication evidence at preparation."
   },
   "recent_delivery_metadata": [
     {
@@ -69,7 +186,8 @@
       "category": "P4",
       "canonical_url": "https://github.com/xilverkamui/rss-prayer-times#2026-12-29",
       "added_at": "2026-12-29T14:42:23+07:00",
-      "status": "in_rss_not_verified_imported"
+      "status": "expired_removed_not_verified_imported",
+      "expires_at": "2026-12-30T00:00:00+07:00"
     },
     {
       "guid": "urn:surabaya-news:bmkg:nowcast:35:2026-12-29T15:50+07:00",
@@ -171,7 +289,7 @@
       "category": "P1",
       "canonical_url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/35",
       "added_at": "2026-12-30T04:51:33+07:00",
-      "status": "in_rss_not_verified_imported",
+      "status": "expired_removed_not_verified_imported",
       "expires_at": "2026-12-30T05:30:00+07:00"
     },
     {
@@ -186,6 +304,59 @@
       "category": "P4",
       "canonical_url": "https://github.com/xilverkamui/rss-prayer-times#2026-12-30",
       "added_at": "2026-12-30T04:51:33+07:00",
+      "status": "expired_removed_not_verified_imported",
+      "expires_at": "2026-12-31T00:00:00+07:00"
+    },
+    {
+      "guid": "jadwal-sholat-surabaya-2026-12-31",
+      "category": "P4",
+      "source_id": "SRC-001",
+      "event_key": "prayer-surabaya-2026-12-31",
+      "source_time": "2026-12-30T05:45:25+07:00",
+      "expires_at": "2027-01-01T00:00:00+07:00",
+      "canonical_url": "https://github.com/xilverkamui/rss-prayer-times#2026-12-31",
+      "added_at": "2026-12-31T07:49:36+07:00",
+      "status": "in_rss_not_verified_imported"
+    },
+    {
+      "guid": "urn:surabaya-news:detikjatim:8819715",
+      "category": "P2",
+      "source_id": "SRC-009",
+      "event_key": "surabaya-sim-cak-bhabin-2026-12-31",
+      "source_time": "2026-12-31T05:30:00+07:00",
+      "expires_at": "2026-12-31T12:00:00+07:00",
+      "canonical_url": "https://www.detik.com/jatim/berita/d-8819715/waktunya-perpanjangan-sim-31-desember-2026-di-surabaya-simak-jadwalnya",
+      "added_at": "2026-12-31T07:49:36+07:00",
+      "status": "in_rss_not_verified_imported"
+    },
+    {
+      "guid": "urn:surabaya-news:detikjatim:8820852",
+      "category": "P2",
+      "source_id": "SRC-009",
+      "event_key": "surabaya-kalimas-city-of-light-launch-2026-12-31",
+      "source_time": "2026-12-31T06:28:00+07:00",
+      "canonical_url": "https://www.detik.com/jatim/wisata/d-8820852/wisata-kalimas-surabaya-disulap-jadi-city-of-light-di-malam-tahun-baru",
+      "added_at": "2026-12-31T07:49:36+07:00",
+      "status": "in_rss_not_verified_imported"
+    },
+    {
+      "guid": "urn:surabaya-news:detikjatim:8820854",
+      "category": "P2",
+      "source_id": "SRC-009",
+      "event_key": "gresik-patra-raya-distribusi-air-dampak-2026-12-31",
+      "source_time": "2026-12-31T06:45:00+07:00",
+      "canonical_url": "https://www.detik.com/jatim/berita/d-8820854/warga-patra-raya-gresik-terbebani-biaya-beli-air-gegara-pdam-mampet",
+      "added_at": "2026-12-31T07:49:36+07:00",
+      "status": "in_rss_not_verified_imported"
+    },
+    {
+      "guid": "urn:surabaya-news:detikinet:8820886",
+      "category": "P2",
+      "source_id": "SRC-008",
+      "event_key": "ri-bantahan-ekspor-ulang-chip-nvidia-2026-12-31",
+      "source_time": "2026-12-31T07:15:00+07:00",
+      "canonical_url": "https://inet.detik.com/business/d-8820886/indonesia-bantah-ekspor-ulang-chip-nvidia-ke-china-ini-penjelasannya",
+      "added_at": "2026-12-31T07:49:36+07:00",
       "status": "in_rss_not_verified_imported"
     }
   ],
