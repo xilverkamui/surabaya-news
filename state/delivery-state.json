@@ -4,56 +4,54 @@
   "publisher_import_verified": false,
   "publisher_publication_verified": false,
   "last_run": {
-    "started_at": "2026-12-31T07:48:49+07:00",
-    "at_wib": "2026-12-31T07:49:36+07:00",
+    "started_at": "2026-12-31T09:12:17+07:00",
+    "at_wib": "2026-12-31T09:16:40+07:00",
+    "trigger": "schedule",
+    "slot_wib": "09:00",
     "mode": "live_rss",
-    "trigger": "manual_production_repair",
-    "slot_wib": "07:00",
     "result": "prepared_for_github_verification",
-    "added": 5,
-    "removed_expired": 3,
+    "added": 2,
+    "removed_expired": 0,
     "removed_superseded": 0,
     "removed_non_news": 0,
-    "retained": 16,
-    "total_items": 21,
+    "retained": 21,
+    "total_items": 23,
     "categories": {
       "P1": 0,
-      "P2": 20,
+      "P2": 22,
       "P4": 1
     },
     "added_categories": {
       "P1": 0,
-      "P2": 4,
-      "P4": 1
+      "P2": 2,
+      "P4": 0
     },
     "coverage_complete": false,
     "editorial_outcome": "NEWS_ADDED",
     "curation_audit": {
       "SRC-001": {
-        "status": "complete",
-        "discovered": 2,
-        "original_opened": 1,
-        "eligible": 1,
-        "added": 1,
-        "duplicate": 0,
-        "rejected": 1,
-        "deferred_unverified": 0,
-        "reason": "Official RSS read directly; 31 Dec Gregorian/Hijri dates and six times matched; 1 Jan item excluded as future."
+        "status": "not_due",
+        "reason": "Jadwal 31 Desember sudah di RSS; catch-up tidak diperlukan."
       },
       "SRC-002": {
         "status": "partial",
         "discovered": null,
-        "original_opened": 0,
+        "original_opened": 6,
         "eligible": null,
         "added": 0,
-        "duplicate": null,
-        "rejected": null,
+        "duplicate": 0,
+        "rejected": 6,
         "deferred_unverified": null,
-        "reason": "Kelana Kota extracted index dated 30 Dec, stale for current window; targeted 31 Dec domain search did not return current originals. No complete checkpoint."
+        "reason": "Indeks bertanggal 31 Desember melewati batas awal P2 menurut waktu WIB, tetapi ekstraksi tautannya tidak konsisten; dua prakiraan tidak masuk P1/P2, Jakarta di luar area, dan tiga artikel tanggal 30 Desember di luar jendela P2.",
+        "examples": [
+          {
+            "url": "https://www.suarasurabaya.net/kelanakota/"
+          }
+        ]
       },
       "SRC-003": {
         "status": "not_due",
-        "reason": "07:00 is not a forecast slot; no past forecast."
+        "reason": "09:00 bukan slot prakiraan; tidak backfill."
       },
       "SRC-004": {
         "status": "partial",
@@ -64,86 +62,103 @@
         "duplicate": 0,
         "rejected": null,
         "deferred_unverified": null,
-        "reason": "Official nowcast page shows no active alert but snapshot freshness not independently established; alternate URL not accessible via search. No assertion of normal conditions."
+        "reason": "Halaman Jawa Timur tidak menampilkan alert aktif dan tidak mencantumkan waktu pemutakhiran; URL alternatif tidak dapat diakses. Tidak menyimpulkan kondisi normal.",
+        "examples": [
+          {
+            "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/35"
+          }
+        ]
       },
       "SRC-005": {
         "status": "not_due",
-        "reason": "07:00 is not a four-hour slot."
+        "reason": "09:00 bukan slot empat jam."
       },
       "SRC-006": {
         "status": "partial",
         "discovered": null,
-        "original_opened": 1,
+        "original_opened": 0,
         "eligible": null,
         "added": 0,
-        "duplicate": null,
+        "duplicate": 0,
         "rejected": null,
         "deferred_unverified": null,
-        "reason": "BPBD homepage accessible; Pemkot index has no extracted list. Official Kalimas article located, dated 29 Dec, corroborates new detikJatim item; broad coverage incomplete."
+        "reason": "Indeks Pemkot tidak mengekstrak daftar; situs BPBD dan fallback Pusdalops tidak menunjukkan daftar kejadian aktual yang dapat divalidasi.",
+        "examples": [
+          {
+            "url": "https://bpbd.surabaya.go.id/view/pusdalops"
+          }
+        ]
+      },
+      "SRC-007": {
+        "status": "inactive",
+        "reason": "Tidak dipoll."
       },
       "SRC-008": {
         "status": "partial",
         "discovered": 20,
-        "original_opened": 5,
+        "original_opened": 4,
         "eligible": 1,
         "added": 1,
         "duplicate": 0,
-        "rejected": 4,
+        "rejected": 3,
         "deferred_unverified": null,
-        "reason": "Index extraction lacks dates; original timestamps verified. Galaxy launch is rumor, retrospective lacks new material, malware and Android stories outside 6h; remaining candidates deferred.",
+        "reason": "Indeks tanpa waktu WIB; empat artikel asli terbaca, tiga di luar jendela P2, satu Doodle baru layak. Video AI tidak dapat dibuka dan kandidat lain belum tuntas.",
         "examples": [
           {
-            "url": "https://inet.detik.com/business/d-8820886/indonesia-bantah-ekspor-ulang-chip-nvidia-ke-china-ini-penjelasannya",
-            "reason": "ADDED"
-          },
-          {
-            "url": "https://inet.detik.com/consumer/d-8820893/galaxy-s27-rilis-17-februari-2027-samsung",
-            "reason": "RUMOR"
-          },
-          {
-            "url": "https://inet.detik.com/security/d-8820480/awas-malware-ini-bisa-bobol-chrome-untuk-curi-password-dan-kripto",
-            "reason": "OUTSIDE_WINDOW"
+            "url": "https://inet.detik.com/cyberlife/d-8820901/google-doodle-hari-ini-sambut-malam-tahun-baru-2027-ada-kembang-api"
           }
         ]
       },
       "SRC-009": {
         "status": "partial",
         "discovered": null,
-        "original_opened": 3,
-        "eligible": 3,
-        "added": 3,
-        "duplicate": 0,
-        "rejected": null,
+        "original_opened": 5,
+        "eligible": 1,
+        "added": 1,
+        "duplicate": 1,
+        "rejected": 3,
         "deferred_unverified": null,
-        "reason": "Index and Surabaya tag used; three fresh original articles verified; additional index candidates not covered exhaustively. Fresh SIM date differs from 29 Dec Publer post; Gresik article contains new household-cost/tank-delivery reporting, not a copy of test branch.",
+        "reason": "Dua indeks memakai waktu relatif. Artikel aduan baru memuat pernyataan polisi; artikel Gresik sudah di feed, tiga kandidat malam sebelumnya di luar jendela P2 atau bukan alert aktif terverifikasi. Kandidat lain belum diperiksa tuntas.",
         "examples": [
           {
-            "url": "https://www.detik.com/jatim/berita/d-8819715/waktunya-perpanjangan-sim-31-desember-2026-di-surabaya-simak-jadwalnya",
-            "reason": "ADDED"
-          },
-          {
-            "url": "https://www.detik.com/jatim/wisata/d-8820852/wisata-kalimas-surabaya-disulap-jadi-city-of-light-di-malam-tahun-baru",
-            "reason": "ADDED"
-          },
-          {
-            "url": "https://www.detik.com/jatim/berita/d-8820854/warga-patra-raya-gresik-terbebani-biaya-beli-air-gegara-pdam-mampet",
-            "reason": "ADDED"
+            "url": "https://www.detik.com/jatim/hukum-dan-kriminal/d-8820923/siasat-guru-sd-surabaya-pakai-data-wali-murid-untuk-pinjol-hingga-rp-2-m"
           }
         ]
+      },
+      "SRC-010": {
+        "status": "merged",
+        "reason": "Fallback diperiksa melalui SRC-006; tidak dipoll terpisah."
+      },
+      "SRC-011": {
+        "status": "inactive",
+        "reason": "Tidak dipoll."
+      },
+      "SRC-012": {
+        "status": "not_due",
+        "reason": "09:00 bukan slot diagnostik."
+      },
+      "SRC-013": {
+        "status": "not_due",
+        "reason": "09:00 bukan slot diagnostik."
       },
       "local_discovery": {
         "status": "partial",
         "discovered": null,
-        "original_opened": 3,
+        "original_opened": 1,
         "eligible": null,
         "added": 0,
-        "duplicate": 3,
-        "rejected": null,
+        "duplicate": 0,
+        "rejected": 1,
         "deferred_unverified": null,
-        "reason": "Targeted Surabaya/Sidoarjo traffic, safety, utility and local service queries; confirmed SIM, Kalimas and Gresik through active detikJatim, counted once under SRC-009. Older traffic lead excluded; complete geography/topic coverage not established."
+        "reason": "Pencarian transportasi, utilitas, keselamatan, dan layanan: artikel konvoi asli di luar jendela, temuan lama dan laporan warga bukan bukti gangguan aktif, jadwal pajak hanya petunjuk di luar registry. Cakupan wilayah tidak tuntas.",
+        "examples": [
+          {
+            "url": "https://www.suarasurabaya.net/kelanakota/2026/malam-tahun-baru-di-surabaya-polisi-antisipasi-konvoi-dan-pesta-miras/"
+          }
+        ]
       }
     },
-    "note": "Verified subset from current production sources; no copied test-branch items. All incomplete checkpoints unchanged; prior-day prayer and expired alert removed. Read-only Publer history consulted; no new import or publication evidence at preparation."
+    "note": "Cakupan parsial; checkpoint tidak dimajukan. Tidak ada bukti impor atau publikasi eksternal pada run ini."
   },
   "recent_delivery_metadata": [
     {
@@ -357,6 +372,27 @@
       "source_time": "2026-12-31T07:15:00+07:00",
       "canonical_url": "https://inet.detik.com/business/d-8820886/indonesia-bantah-ekspor-ulang-chip-nvidia-ke-china-ini-penjelasannya",
       "added_at": "2026-12-31T07:49:36+07:00",
+      "status": "in_rss_not_verified_imported"
+    },
+    {
+      "source_id": "SRC-008",
+      "guid": "urn:surabaya-news:detikinet:8820901",
+      "event_key": "google-doodle-malam-tahun-baru-2026-12-31",
+      "source_time": "2026-12-31T08:45:00+07:00",
+      "expires_at": "2027-01-01T00:00:00+07:00",
+      "canonical_url": "https://inet.detik.com/cyberlife/d-8820901/google-doodle-hari-ini-sambut-malam-tahun-baru-2027-ada-kembang-api",
+      "category": "P2",
+      "added_at": "2026-12-31T09:16:40+07:00",
+      "status": "in_rss_not_verified_imported"
+    },
+    {
+      "source_id": "SRC-009",
+      "guid": "urn:surabaya-news:detikjatim:8820923",
+      "event_key": "surabaya-posko-aduan-penyalahgunaan-data-pinjaman-daring-2026-12-31",
+      "source_time": "2026-12-31T08:15:00+07:00",
+      "canonical_url": "https://www.detik.com/jatim/hukum-dan-kriminal/d-8820923/siasat-guru-sd-surabaya-pakai-data-wali-murid-untuk-pinjol-hingga-rp-2-m",
+      "category": "P2",
+      "added_at": "2026-12-31T09:16:40+07:00",
       "status": "in_rss_not_verified_imported"
     }
   ],
