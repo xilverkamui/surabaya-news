@@ -12,8 +12,8 @@
     {
       "id": "SRC-002",
       "status": "limited",
-      "last_checked_wib": "2026-12-31T11:15:14+07:00",
-      "note": "Koreksi resmi magnitudo lolos. Dua artikel 30 Desember di luar jendela; liputan KAI/Kalimas sudah terwakili. Indeks bukan bukti semua kandidat tuntas.",
+      "last_checked_wib": "2026-12-31T13:15:31+07:00",
+      "note": "Laporan kerusakan BNPB terkonfirmasi; liputan terkait magnitudo, Kalimas, KAI dan agenda tahun baru sesuai kejadian yang sudah tercatat. Dua liputan sidang tidak dipilih; halaman lama belum dicakup.",
       "origin": "Newsroom_current_run"
     },
     {
@@ -26,8 +26,8 @@
     {
       "id": "SRC-004",
       "status": "limited",
-      "last_checked_wib": "2026-12-31T11:15:14+07:00",
-      "note": "Nowcast 10.20 berlaku sampai 13.00 dan menggantikan alert yang berakhir 11.00; endpoint alternatif tidak dapat dibuka.",
+      "last_checked_wib": "2026-12-31T13:15:31+07:00",
+      "note": "Nowcast 12.30 berlaku sampai 15.00; endpoint alternatif tidak dapat diakses.",
       "origin": "Newsroom_current_run"
     },
     {
@@ -40,8 +40,8 @@
     {
       "id": "SRC-006",
       "status": "limited",
-      "last_checked_wib": "2026-12-31T11:15:14+07:00",
-      "note": "Indeks Pemkot tidak memuat daftar artikel; situs BPBD dan Pusdalops tidak menetapkan cakupan kejadian terkini.",
+      "last_checked_wib": "2026-12-31T13:15:31+07:00",
+      "note": "Indeks Pemkot tidak menampilkan artikel dan halaman BPBD/Pusdalops tidak memberikan daftar kejadian terkini.",
       "origin": "Newsroom_current_run"
     },
     {
@@ -54,15 +54,15 @@
     {
       "id": "SRC-008",
       "status": "limited",
-      "last_checked_wib": "2026-12-31T11:15:14+07:00",
-      "note": "Tautan indeks tidak selalu cocok dengan judul; galeri meme ditolak, berita lain belum diverifikasi tuntas.",
+      "last_checked_wib": "2026-12-31T13:15:31+07:00",
+      "note": "Pemberitahuan Astro diverifikasi melalui artikel asli; dua calon sudah ada dan unggahan reaksi gempa tidak layak. Indeks tanpa waktu absolut.",
       "origin": "Newsroom_current_run"
     },
     {
       "id": "SRC-009",
       "status": "limited",
-      "last_checked_wib": "2026-12-31T11:15:14+07:00",
-      "note": "Waktu indeks relatif; tautan yang dibuka tidak sesuai judul indeks. Liputan gempa belum memberi pembaruan lokal terverifikasi di luar koreksi BMKG.",
+      "last_checked_wib": "2026-12-31T13:15:31+07:00",
+      "note": "Dua tautan asli tidak cocok dengan judul indeks dan tidak menjelaskan dampak baru di Surabaya Raya; cakupan tidak lengkap.",
       "origin": "Newsroom_current_run"
     },
     {
@@ -96,8 +96,8 @@
   ],
   "local_discovery": {
     "status": "limited",
-    "last_checked_wib": "2026-12-31T11:15:14+07:00",
+    "last_checked_wib": "2026-12-31T13:15:31+07:00",
     "origin": "Newsroom_current_run",
-    "note": "Siaran BMKG menguatkan koreksi gempa; tidak ada konfirmasi yang cukup untuk status terbaru KAI, utilitas atau layanan lain. Cakupan parsial."
+    "note": "Temuan penghentian KAI sudah terwakili. Tidak cukup bukti pembaruan layanan, utilitas, maupun rekayasa lalu lintas yang memenuhi freshness."
   }
 }

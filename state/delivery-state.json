@@ -4,26 +4,26 @@
   "publisher_import_verified": false,
   "publisher_publication_verified": false,
   "last_run": {
-    "started_at": "2026-12-31T11:12:17+07:00",
-    "at_wib": "2026-12-31T11:15:14+07:00",
+    "started_at": "2026-12-31T13:12:17+07:00",
+    "at_wib": "2026-12-31T13:15:31+07:00",
     "trigger": "schedule",
-    "slot_wib": "11:00",
+    "slot_wib": "13:00",
     "mode": "live_rss",
     "result": "prepared_for_github_verification",
-    "added": 2,
-    "removed_expired": 1,
+    "added": 3,
+    "removed_expired": 2,
     "removed_superseded": 0,
     "removed_non_news": 0,
     "retained": 25,
-    "total_items": 27,
+    "total_items": 28,
     "categories": {
       "P1": 2,
-      "P2": 24,
+      "P2": 25,
       "P4": 1
     },
     "added_categories": {
       "P1": 1,
-      "P2": 1,
+      "P2": 2,
       "P4": 0
     },
     "coverage_complete": false,
@@ -31,7 +31,7 @@
     "curation_audit": {
       "SRC-001": {
         "status": "not_due",
-        "reason": "Jadwal hari ini sudah ada, tanpa catch-up."
+        "reason": "Jadwal hari ini sudah ada; catch-up tidak diperlukan."
       },
       "SRC-002": {
         "status": "partial",
@@ -39,13 +39,13 @@
         "original_opened": 3,
         "eligible": 1,
         "added": 1,
-        "duplicate": 1,
+        "duplicate": 4,
         "rejected": 2,
         "deferred_unverified": null,
-        "reason": "Koreksi resmi magnitudo lolos. Dua artikel 30 Desember di luar jendela; liputan KAI/Kalimas sudah terwakili. Indeks bukan bukti semua kandidat tuntas.",
+        "reason": "Laporan kerusakan BNPB terkonfirmasi; liputan terkait magnitudo, Kalimas, KAI dan agenda tahun baru sesuai kejadian yang sudah tercatat. Dua liputan sidang tidak dipilih; halaman lama belum dicakup.",
         "examples": [
           {
-            "url": "https://www.suarasurabaya.net/kelanakota/"
+            "url": "https://www.suarasurabaya.net/kelanakota/2026/bnpb-belum-ada-laporan-korban-jiwa-akibat-gempa-m-64-trenggalek-tapi-sejumlah-bangunan-rusak/"
           }
         ]
       },
@@ -62,7 +62,7 @@
         "duplicate": 0,
         "rejected": 0,
         "deferred_unverified": null,
-        "reason": "Nowcast 10.20 berlaku sampai 13.00 dan menggantikan alert yang berakhir 11.00; endpoint alternatif tidak dapat dibuka.",
+        "reason": "Nowcast 12.30 berlaku sampai 15.00; endpoint alternatif tidak dapat diakses.",
         "examples": [
           {
             "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/35"
@@ -79,10 +79,10 @@
         "original_opened": 0,
         "eligible": null,
         "added": 0,
-        "duplicate": 0,
+        "duplicate": null,
         "rejected": null,
         "deferred_unverified": null,
-        "reason": "Indeks Pemkot tidak memuat daftar artikel; situs BPBD dan Pusdalops tidak menetapkan cakupan kejadian terkini.",
+        "reason": "Indeks Pemkot tidak menampilkan artikel dan halaman BPBD/Pusdalops tidak memberikan daftar kejadian terkini.",
         "examples": [
           {
             "url": "https://bpbd.surabaya.go.id/view/pusdalops"
@@ -96,16 +96,16 @@
       "SRC-008": {
         "status": "partial",
         "discovered": null,
-        "original_opened": 3,
-        "eligible": null,
-        "added": 0,
-        "duplicate": 0,
+        "original_opened": 1,
+        "eligible": 1,
+        "added": 1,
+        "duplicate": 2,
         "rejected": 1,
         "deferred_unverified": null,
-        "reason": "Tautan indeks tidak selalu cocok dengan judul; galeri meme ditolak, berita lain belum diverifikasi tuntas.",
+        "reason": "Pemberitahuan Astro diverifikasi melalui artikel asli; dua calon sudah ada dan unggahan reaksi gempa tidak layak. Indeks tanpa waktu absolut.",
         "examples": [
           {
-            "url": "https://inet.detik.com/indeks"
+            "url": "https://inet.detik.com/security/d-8821243/astro-alami-insiden-siber-data-pribadi-pengguna-bocor"
           }
         ]
       },
@@ -115,10 +115,10 @@
         "original_opened": 2,
         "eligible": null,
         "added": 0,
-        "duplicate": 0,
-        "rejected": null,
+        "duplicate": null,
+        "rejected": 2,
         "deferred_unverified": null,
-        "reason": "Waktu indeks relatif; tautan yang dibuka tidak sesuai judul indeks. Liputan gempa belum memberi pembaruan lokal terverifikasi di luar koreksi BMKG.",
+        "reason": "Dua tautan asli tidak cocok dengan judul indeks dan tidak menjelaskan dampak baru di Surabaya Raya; cakupan tidak lengkap.",
         "examples": [
           {
             "url": "https://www.detik.com/jatim/berita/indeks"
@@ -144,21 +144,21 @@
       "local_discovery": {
         "status": "partial",
         "discovered": null,
-        "original_opened": 1,
+        "original_opened": 0,
         "eligible": null,
         "added": 0,
         "duplicate": 1,
         "rejected": null,
         "deferred_unverified": null,
-        "reason": "Siaran BMKG menguatkan koreksi gempa; tidak ada konfirmasi yang cukup untuk status terbaru KAI, utilitas atau layanan lain. Cakupan parsial.",
+        "reason": "Temuan penghentian KAI sudah terwakili. Tidak cukup bukti pembaruan layanan, utilitas, maupun rekayasa lalu lintas yang memenuhi freshness.",
         "examples": [
           {
-            "url": "https://www.bmkg.go.id/en/gempabumi/20261231091931"
+            "url": "https://www.detik.com/jatim/berita/d-8821088/gempa-guncang-trenggalek-kai-hentikan-sementara-15-perjalanan-ka/amp"
           }
         ]
       }
     },
-    "note": "Cakupan parsial; checkpoint tidak dimajukan. Riset dihentikan untuk batas INIT 120 detik dan prioritas validasi/penulisan."
+    "note": "Cakupan parsial; tidak memajukan checkpoint. Riset berhenti pada batas 120 detik sejak INIT; hanya kandidat yang sudah terverifikasi disertakan."
   },
   "recent_delivery_metadata": [
     {
@@ -342,7 +342,8 @@
       "expires_at": "2026-12-31T12:00:00+07:00",
       "canonical_url": "https://www.detik.com/jatim/berita/d-8819715/waktunya-perpanjangan-sim-31-desember-2026-di-surabaya-simak-jadwalnya",
       "added_at": "2026-12-31T07:49:36+07:00",
-      "status": "in_rss_not_verified_imported"
+      "status": "expired_removed_not_verified_imported",
+      "removed_at": "2026-12-31T13:15:31+07:00"
     },
     {
       "guid": "urn:surabaya-news:detikjatim:8820852",
@@ -435,7 +436,8 @@
       "canonical_url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/35",
       "category": "P1",
       "added_at": "2026-12-31T11:15:14+07:00",
-      "status": "in_rss_not_verified_imported"
+      "status": "expired_removed_not_verified_imported",
+      "removed_at": "2026-12-31T13:15:31+07:00"
     },
     {
       "source_id": "SRC-002",
@@ -445,6 +447,37 @@
       "canonical_url": "https://www.suarasurabaya.net/kelanakota/2026/bmkg-update-gempa-trenggalek-magnitudo-64-masyarakat-diminta-tetap-tenang/",
       "category": "P2",
       "added_at": "2026-12-31T11:15:14+07:00",
+      "status": "in_rss_not_verified_imported"
+    },
+    {
+      "source_id": "SRC-004",
+      "event_key": "jatim-nowcast-2026-12-31-1230",
+      "source_time": "2026-12-31T12:30:00+07:00",
+      "expires_at": "2026-12-31T15:00:00+07:00",
+      "canonical_url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/35",
+      "guid": "urn:surabaya-news:bmkg:nowcast:35:2026-12-31T12:30+07:00",
+      "category": "P1",
+      "added_at": "2026-12-31T13:15:31+07:00",
+      "status": "in_rss_not_verified_imported"
+    },
+    {
+      "source_id": "SRC-008",
+      "event_key": "astro-insiden-data-pengguna-2026-12-28",
+      "source_time": "2026-12-31T11:37:00+07:00",
+      "canonical_url": "https://inet.detik.com/security/d-8821243/astro-alami-insiden-siber-data-pribadi-pengguna-bocor",
+      "guid": "urn:surabaya-news:detikinet:8821243",
+      "category": "P2",
+      "added_at": "2026-12-31T13:15:31+07:00",
+      "status": "in_rss_not_verified_imported"
+    },
+    {
+      "source_id": "SRC-002",
+      "event_key": "gempa-trenggalek-2026-12-31-091657-dampak-bangunan-bnpb",
+      "source_time": "2026-12-31T11:06:00+07:00",
+      "canonical_url": "https://www.suarasurabaya.net/kelanakota/2026/bnpb-belum-ada-laporan-korban-jiwa-akibat-gempa-m-64-trenggalek-tapi-sejumlah-bangunan-rusak/",
+      "guid": "urn:surabaya-news:ss:2026-12-31:gempa-trenggalek-dampak-bangunan-bnpb",
+      "category": "P2",
+      "added_at": "2026-12-31T13:15:31+07:00",
       "status": "in_rss_not_verified_imported"
     }
   ],

@@ -5,22 +5,52 @@
     <link>https://github.com/xilverkamui/surabaya-news</link>
     <description>Berita riil terkurasi Surabaya Raya, layanan publik, dan teknologi nasional.</description>
     <language>id-ID</language>
-    <lastBuildDate>Thu, 31 Dec 2026 11:15:14 +0700</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 13:15:31 +0700</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/xilverkamui/surabaya-news/main/output/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
-      <title>BMKG: Peringatan hujan lebat di Surabaya berlaku hingga pukul 13.00 WIB</title>
+      <title>BMKG: Hujan lebat berpotensi meluas ke Surabaya barat hingga 15.00 WIB</title>
       <link>https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/35</link>
-      <guid isPermaLink="false">urn:surabaya-news:bmkg:nowcast:35:2026-12-31T10:20+07:00</guid>
-      <pubDate>Thu, 31 Dec 2026 11:15:14 +0700</pubDate>
+      <guid isPermaLink="false">urn:surabaya-news:bmkg:nowcast:35:2026-12-31T12:30+07:00</guid>
+      <pubDate>Thu, 31 Dec 2026 13:15:31 +0700</pubDate>
       <category>P1</category>
-      <description>BMKG Jawa Timur memperbarui peringatan pada pukul 10.20 WIB. Hujan sedang hingga lebat, disertai kemungkinan petir dan angin kencang, berpotensi meluas ke Surabaya, termasuk Jambangan dan Wonokromo, serta sejumlah kecamatan di Gresik. Peringatan berlaku hingga pukul 13.00 WIB.
+      <description>BMKG Jawa Timur memperbarui peringatan pada 12.30 WIB. Mulai 13.00 WIB, hujan sedang hingga lebat yang dapat disertai petir dan angin kencang berpotensi meluas ke Tandes, Benowo, Pakal, serta sejumlah kecamatan di Sidoarjo, Gresik, dan Mojokerto. Kondisi diperkirakan dapat berlangsung hingga 15.00 WIB.
 Sumber: BMKG Jawa Timur
-Waktu sumber: 31 Desember 2026, 10.20 WIB
+Waktu sumber: 31 Desember 2026, 12.30 WIB
 https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/35</description>
-      <content:encoded><![CDATA[BMKG Jawa Timur memperbarui peringatan pada pukul 10.20 WIB. Hujan sedang hingga lebat, disertai kemungkinan petir dan angin kencang, berpotensi meluas ke Surabaya, termasuk Jambangan dan Wonokromo, serta sejumlah kecamatan di Gresik. Peringatan berlaku hingga pukul 13.00 WIB.<br/>
+      <content:encoded><![CDATA[BMKG Jawa Timur memperbarui peringatan pada 12.30 WIB. Mulai 13.00 WIB, hujan sedang hingga lebat yang dapat disertai petir dan angin kencang berpotensi meluas ke Tandes, Benowo, Pakal, serta sejumlah kecamatan di Sidoarjo, Gresik, dan Mojokerto. Kondisi diperkirakan dapat berlangsung hingga 15.00 WIB.<br/>
 Sumber: BMKG Jawa Timur<br/>
-Waktu sumber: 31 Desember 2026, 10.20 WIB<br/>
+Waktu sumber: 31 Desember 2026, 12.30 WIB<br/>
 https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/35]]></content:encoded>
+    </item>
+    <item>
+      <title>Astro laporkan insiden data pengguna dan minta pelanggan mengganti kata sandi</title>
+      <link>https://inet.detik.com/security/d-8821243/astro-alami-insiden-siber-data-pribadi-pengguna-bocor</link>
+      <guid isPermaLink="false">urn:surabaya-news:detikinet:8821243</guid>
+      <pubDate>Thu, 31 Dec 2026 13:15:31 +0700</pubDate>
+      <category>P2</category>
+      <description>Astro menyatakan mendeteksi akses tanpa izin ke sistem internalnya pada 28 Desember yang mengekspos data sejumlah pengguna. Dalam pemberitahuan di aplikasinya, perusahaan meminta pelanggan mengganti kata sandi dengan yang unik dan mewaspadai pesan atau telepon yang mengatasnamakan Astro. Jangan bagikan PIN atau kode OTP.
+Sumber: detikINET, mengutip pemberitahuan Astro
+Waktu sumber: 31 Desember 2026, 11.37 WIB
+https://inet.detik.com/security/d-8821243/astro-alami-insiden-siber-data-pribadi-pengguna-bocor</description>
+      <content:encoded><![CDATA[Astro menyatakan mendeteksi akses tanpa izin ke sistem internalnya pada 28 Desember yang mengekspos data sejumlah pengguna. Dalam pemberitahuan di aplikasinya, perusahaan meminta pelanggan mengganti kata sandi dengan yang unik dan mewaspadai pesan atau telepon yang mengatasnamakan Astro. Jangan bagikan PIN atau kode OTP.<br/>
+Sumber: detikINET, mengutip pemberitahuan Astro<br/>
+Waktu sumber: 31 Desember 2026, 11.37 WIB<br/>
+https://inet.detik.com/security/d-8821243/astro-alami-insiden-siber-data-pribadi-pengguna-bocor]]></content:encoded>
+    </item>
+    <item>
+      <title>BNPB laporkan kerusakan bangunan di Trenggalek setelah gempa</title>
+      <link>https://www.suarasurabaya.net/kelanakota/2026/bnpb-belum-ada-laporan-korban-jiwa-akibat-gempa-m-64-trenggalek-tapi-sejumlah-bangunan-rusak/</link>
+      <guid isPermaLink="false">urn:surabaya-news:ss:2026-12-31:gempa-trenggalek-dampak-bangunan-bnpb</guid>
+      <pubDate>Thu, 31 Dec 2026 13:15:31 +0700</pubDate>
+      <category>P2</category>
+      <description>BNPB melaporkan kerusakan pada bagian atap dua bangunan pemerintahan desa di Kabupaten Trenggalek setelah gempa pagi ini. Kerusakan tercatat di Kantor Desa Cakul, Kecamatan Dongko, dan Balai Desa Gading, Kecamatan Tugu. Dalam pembaruan awal itu BNPB belum menerima laporan korban jiwa.
+Sumber: Suara Surabaya dan BNPB
+Waktu sumber: 31 Desember 2026, 11.06 WIB
+https://www.suarasurabaya.net/kelanakota/2026/bnpb-belum-ada-laporan-korban-jiwa-akibat-gempa-m-64-trenggalek-tapi-sejumlah-bangunan-rusak/</description>
+      <content:encoded><![CDATA[BNPB melaporkan kerusakan pada bagian atap dua bangunan pemerintahan desa di Kabupaten Trenggalek setelah gempa pagi ini. Kerusakan tercatat di Kantor Desa Cakul, Kecamatan Dongko, dan Balai Desa Gading, Kecamatan Tugu. Dalam pembaruan awal itu BNPB belum menerima laporan korban jiwa.<br/>
+Sumber: Suara Surabaya dan BNPB<br/>
+Waktu sumber: 31 Desember 2026, 11.06 WIB<br/>
+https://www.suarasurabaya.net/kelanakota/2026/bnpb-belum-ada-laporan-korban-jiwa-akibat-gempa-m-64-trenggalek-tapi-sejumlah-bangunan-rusak/]]></content:encoded>
     </item>
     <item>
       <title>BMKG revisi magnitudo gempa Trenggalek dari 6,8 menjadi 6,4</title>
@@ -129,21 +159,6 @@ Sumber: Kemenag melalui RSS Jadwal Sholat Surabaya (CC BY-NC-SA 3.0)<br/>
 Waktu sumber: 30 Desember 2026, 05.45 WIB<br/>
 https://github.com/xilverkamui/rss-prayer-times#2026-12-31<br/>
 Lisensi: https://creativecommons.org/licenses/by-nc-sa/3.0/]]></content:encoded>
-    </item>
-    <item>
-      <title>Jadwal perpanjangan SIM Surabaya 31 Desember: Jambangan/Bratang dan Plaza Marina</title>
-      <link>https://www.detik.com/jatim/berita/d-8819715/waktunya-perpanjangan-sim-31-desember-2026-di-surabaya-simak-jadwalnya</link>
-      <guid isPermaLink="false">urn:surabaya-news:detikjatim:8819715</guid>
-      <pubDate>Thu, 31 Dec 2026 07:49:36 +0700</pubDate>
-      <category>P2</category>
-      <description>Menurut detikJatim yang merujuk jadwal Satpas Colombo, layanan SIM Keliling hari ini dijadwalkan di Jambangan/Bratang dan Bus Sobo Kelurahan di Plaza Marina, masing-masing pukul 08.00–12.00 WIB. Warga yang akan memperpanjang SIM sebaiknya memeriksa kembali jadwal sebelum berangkat.
-Sumber: detikJatim
-Waktu sumber: 31 Desember 2026, 05.30 WIB
-https://www.detik.com/jatim/berita/d-8819715/waktunya-perpanjangan-sim-31-desember-2026-di-surabaya-simak-jadwalnya</description>
-      <content:encoded><![CDATA[Menurut detikJatim yang merujuk jadwal Satpas Colombo, layanan SIM Keliling hari ini dijadwalkan di Jambangan/Bratang dan Bus Sobo Kelurahan di Plaza Marina, masing-masing pukul 08.00–12.00 WIB. Warga yang akan memperpanjang SIM sebaiknya memeriksa kembali jadwal sebelum berangkat.<br/>
-Sumber: detikJatim<br/>
-Waktu sumber: 31 Desember 2026, 05.30 WIB<br/>
-https://www.detik.com/jatim/berita/d-8819715/waktunya-perpanjangan-sim-31-desember-2026-di-surabaya-simak-jadwalnya]]></content:encoded>
     </item>
     <item>
       <title>Wisata Perahu Kalimas siapkan enam atraksi cahaya untuk malam tahun baru</title>
