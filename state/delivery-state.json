@@ -4,26 +4,26 @@
   "publisher_import_verified": false,
   "publisher_publication_verified": false,
   "last_run": {
-    "started_at": "2027-01-01T14:12:22+07:00",
-    "at_wib": "2027-01-01T14:15:24+07:00",
+    "started_at": "2027-01-01T15:12:18+07:00",
+    "at_wib": "2027-01-01T15:15:11+07:00",
     "trigger": "schedule",
-    "slot_wib": "14:00",
+    "slot_wib": "15:00",
     "mode": "live_rss",
     "result": "prepared_for_github_verification",
-    "added": 3,
-    "removed_expired": 0,
+    "added": 2,
+    "removed_expired": 5,
     "removed_superseded": 0,
     "removed_non_news": 0,
-    "retained": 37,
-    "total_items": 40,
+    "retained": 35,
+    "total_items": 37,
     "categories": {
-      "P1": 1,
-      "P2": 38,
+      "P1": 0,
+      "P2": 36,
       "P4": 1
     },
     "added_categories": {
       "P1": 0,
-      "P2": 3,
+      "P2": 2,
       "P4": 0
     },
     "coverage_complete": false,
@@ -31,12 +31,12 @@
     "curation_audit": {
       "SRC-002": {
         "status": "partial",
-        "reason": "Dua halaman diperiksa; cakupan P1 belum lengkap. Dua artikel asli tidak memuat dampak langsung Surabaya Raya.",
+        "reason": "Dua halaman mencakup enam jam untuk P2; cakupan P1 belum lengkap. Dampak lokal arus balik nasional tidak terkonfirmasi; pencurian di satu rumah tidak berdampak publik.",
         "discovered": null,
-        "original_opened": 2,
+        "original_opened": 5,
         "eligible": 0,
         "added": 0,
-        "duplicate": null,
+        "duplicate": 3,
         "rejected": 2,
         "deferred_unverified": null,
         "examples": [
@@ -46,21 +46,22 @@
       },
       "SRC-004": {
         "status": "partial",
-        "reason": "Nowcast 11.45 WIB hingga 14.30 WIB cocok dengan item yang sudah ada; jalur alternatif konfigurasi tidak dapat dibuka.",
-        "discovered": 1,
+        "reason": "Nowcast yang diketahui berakhir 14.30 WIB; jalur alternatif tidak dapat diakses dan pembaruan aktif tidak terverifikasi.",
+        "discovered": null,
         "original_opened": 1,
         "eligible": 0,
         "added": 0,
         "duplicate": 1,
         "rejected": 0,
-        "deferred_unverified": 0,
+        "deferred_unverified": null,
         "examples": [
-          "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/35"
+          "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/35",
+          "https://www.bmkg.go.id/alerts/nowcast/id"
         ]
       },
       "SRC-006": {
         "status": "partial",
-        "reason": "Situs BPBD, indeks Pemkot dan Pusdalops tidak memberikan daftar kejadian bertanggal yang mencakup jendela.",
+        "reason": "Laman BPBD dan Pusdalops tidak memberi daftar kejadian bertanggal yang mencakup jendela; indeks Pemkot tidak menampilkan artikel.",
         "discovered": null,
         "original_opened": 0,
         "eligible": 0,
@@ -69,19 +70,20 @@
         "rejected": null,
         "deferred_unverified": null,
         "examples": [
+          "https://bpbd.surabaya.go.id/",
           "https://www.surabaya.go.id/id/berita",
           "https://bpbd.surabaya.go.id/view/pusdalops"
         ]
       },
       "SRC-008": {
         "status": "partial",
-        "reason": "Indeks tanpa waktu; lima artikel asli diperiksa. Tiga di luar jendela, satu promosi dan satu kalender astronomi di luar fokus; kandidat lain belum terverifikasi.",
+        "reason": "Indeks tanpa jam; dua artikel asli duplikat, satu di luar jendela; hasil promosi dan kalender astronomi disaring. Cakupan belum lengkap.",
         "discovered": null,
-        "original_opened": 5,
+        "original_opened": 3,
         "eligible": 0,
         "added": 0,
         "duplicate": 2,
-        "rejected": 5,
+        "rejected": null,
         "deferred_unverified": null,
         "examples": [
           "https://inet.detik.com/indeks"
@@ -89,31 +91,31 @@
       },
       "SRC-009": {
         "status": "partial",
-        "reason": "Dua indeks dengan waktu relatif dan lima artikel asli diperiksa. Dua kecelakaan telah dicakup; tidak ada pembaruan terkonfirmasi untuk Gempas. Cakupan belum lengkap.",
+        "reason": "Indeks berwaktu relatif. Artikel asli mengonfirmasi laporan pola pencurian di tempat ibadah dan keterangan baru polisi tentang penyebab kecelakaan Gempas; cakupan belum lengkap.",
         "discovered": null,
-        "original_opened": 5,
-        "eligible": 3,
-        "added": 3,
-        "duplicate": 2,
-        "rejected": null,
+        "original_opened": 8,
+        "eligible": 2,
+        "added": 2,
+        "duplicate": 5,
+        "rejected": 1,
         "deferred_unverified": null,
         "examples": [
-          "https://www.detik.com/jatim/berita/d-8822994/harga-tiket-kapal-pelni-surabaya-makassar-januari-2027-catat-jadwalnya",
-          "https://www.detik.com/jatim/berita/d-8822975/1-33-juta-kendaraan-melintas-di-jatim-selama-libur-nataru"
+          "https://www.detik.com/jatim/berita/d-8823104/teror-curanmor-di-masjid-musala-gresik-bikin-warga-waswas-beribadah",
+          "https://www.detik.com/jatim/berita/d-8822958/ini-pemicu-xpander-kecelakaan-di-tol-gempas-hingga-tewaskan-3-orang"
         ]
       },
       "local_discovery": {
         "status": "partial",
-        "reason": "Pencarian lalu lintas, utilitas, keselamatan dan layanan tidak memastikan cakupan. Imbauan lama tidak dirilis ulang; cuaca dan petunjuk perjalanan dihitung pada sumber terkait.",
+        "reason": "Pencarian lalu lintas, utilitas, keselamatan dan layanan belum mencakup semua area. BNPB mengonfirmasi kejadian banjir Jambuwok, tetapi dampak aktif dan liputan dari sumber aktif belum terverifikasi.",
         "discovered": null,
-        "original_opened": 0,
+        "original_opened": 1,
         "eligible": 0,
         "added": 0,
         "duplicate": null,
         "rejected": null,
-        "deferred_unverified": null,
+        "deferred_unverified": 1,
         "examples": [
-          "https://surabaya.go.id/id/berita/26111/bpbd-surabaya-minta-warga-waspada-cuaca-ekstrem-hingga-4-januari-2027"
+          "https://bnpb.go.id/berita/perkembangan-situasi-dan-penanganan-bencana-di-tanah-air-1-januari-2027"
         ]
       },
       "SRC-001": {
@@ -149,7 +151,7 @@
         "reason": "Bukan slot diagnostik."
       }
     },
-    "note": "Pencarian dihentikan pada batas waktu operasional. Checkpoint yang belum lengkap dan status distribusi tidak diubah."
+    "note": "Riset opsional diakhiri untuk menyisakan waktu penulisan dan verifikasi. Checkpoint yang belum lengkap dan status distribusi tidak diubah."
   },
   "recent_delivery_metadata": [
     {
@@ -164,28 +166,32 @@
       "category": "P2",
       "canonical_url": "https://www.suarasurabaya.net/kelanakota/2026/jelang-2027-bgn-tutup-permanen-dapur-mbg-yang-tak-punya-sertifikat-higiene/",
       "added_at": "2026-12-29T14:42:23+07:00",
-      "status": "in_rss_not_verified_imported"
+      "status": "expired_removed_not_verified_imported",
+      "removed_at": "2027-01-01T15:15:11+07:00"
     },
     {
       "guid": "urn:surabaya-news:ss:2026-12-29:aduan-perundungan",
       "category": "P2",
       "canonical_url": "https://www.suarasurabaya.net/kelanakota/2026/polda-jatim-terima-75-laporan-perundungan-sekolah-lewat-aplikasi-aduan/",
       "added_at": "2026-12-29T14:42:23+07:00",
-      "status": "in_rss_not_verified_imported"
+      "status": "expired_removed_not_verified_imported",
+      "removed_at": "2027-01-01T15:15:11+07:00"
     },
     {
       "guid": "urn:surabaya-news:ss:2026-12-29:penanganan-banjir-sungai-buntung",
       "category": "P2",
       "canonical_url": "https://www.suarasurabaya.net/kelanakota/2026/kementerian-pu-turun-tangan-atasi-banjir-sidoarjo-sungai-buntung-jadi-prioritas/",
       "added_at": "2026-12-29T14:42:23+07:00",
-      "status": "in_rss_not_verified_imported"
+      "status": "expired_removed_not_verified_imported",
+      "removed_at": "2027-01-01T15:15:11+07:00"
     },
     {
       "guid": "urn:surabaya-news:detikinet:8817243",
       "category": "P2",
       "canonical_url": "https://inet.detik.com/security/d-8817243/liburan-nataru-hati-hati-pakai-wifi-gratis-di-tempat-umum",
       "added_at": "2026-12-29T14:42:23+07:00",
-      "status": "in_rss_not_verified_imported"
+      "status": "expired_removed_not_verified_imported",
+      "removed_at": "2027-01-01T15:15:11+07:00"
     },
     {
       "guid": "jadwal-sholat-surabaya-2026-12-29",
@@ -643,8 +649,9 @@
       "source_time": "2027-01-01T11:45:00+07:00",
       "canonical_url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/35",
       "added_at": "2027-01-01T13:15:32+07:00",
-      "status": "in_rss_not_verified_imported",
-      "expires_at": "2027-01-01T14:30:00+07:00"
+      "status": "expired_removed_not_verified_imported",
+      "expires_at": "2027-01-01T14:30:00+07:00",
+      "removed_at": "2027-01-01T15:15:11+07:00"
     },
     {
       "guid": "urn:surabaya-news:detikjatim:8822966",
@@ -704,6 +711,26 @@
       "source_time": "2027-01-01T09:30:00+07:00",
       "canonical_url": "https://www.detik.com/jatim/berita/d-8822773/mau-liburan-tahun-baru-2027-cek-cuaca-rute-lewat-info-bmkg",
       "added_at": "2027-01-01T14:15:24+07:00",
+      "status": "in_rss_not_verified_imported"
+    },
+    {
+      "guid": "urn:surabaya-news:detikjatim:8823104",
+      "category": "P2",
+      "source_id": "SRC-009",
+      "event_key": "gresik-pola-curanmor-tempat-ibadah-2027-01-01",
+      "source_time": "2027-01-01T15:00:00+07:00",
+      "canonical_url": "https://www.detik.com/jatim/berita/d-8823104/teror-curanmor-di-masjid-musala-gresik-bikin-warga-waswas-beribadah",
+      "added_at": "2027-01-01T15:15:11+07:00",
+      "status": "in_rss_not_verified_imported"
+    },
+    {
+      "guid": "urn:surabaya-news:detikjatim:8822958",
+      "category": "P2",
+      "source_id": "SRC-009",
+      "event_key": "gempas-km801-kecelakaan-2027-01-01-keterangan-sopir",
+      "source_time": "2027-01-01T12:32:00+07:00",
+      "canonical_url": "https://www.detik.com/jatim/berita/d-8822958/ini-pemicu-xpander-kecelakaan-di-tol-gempas-hingga-tewaskan-3-orang",
+      "added_at": "2027-01-01T15:15:11+07:00",
       "status": "in_rss_not_verified_imported"
     }
   ],

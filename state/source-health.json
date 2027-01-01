@@ -12,8 +12,8 @@
     {
       "id": "SRC-002",
       "status": "limited",
-      "last_checked_wib": "2027-01-01T14:15:24+07:00",
-      "note": "Dua halaman diperiksa; cakupan P1 belum lengkap. Dua artikel asli tidak memuat dampak langsung Surabaya Raya.",
+      "last_checked_wib": "2027-01-01T15:15:11+07:00",
+      "note": "Dua halaman mencakup enam jam untuk P2; cakupan P1 belum lengkap. Dampak lokal arus balik nasional tidak terkonfirmasi; pencurian di satu rumah tidak berdampak publik.",
       "origin": "Newsroom_current_run"
     },
     {
@@ -26,8 +26,8 @@
     {
       "id": "SRC-004",
       "status": "limited",
-      "last_checked_wib": "2027-01-01T14:15:24+07:00",
-      "note": "Nowcast 11.45 WIB hingga 14.30 WIB cocok dengan item yang sudah ada; jalur alternatif konfigurasi tidak dapat dibuka.",
+      "last_checked_wib": "2027-01-01T15:15:11+07:00",
+      "note": "Nowcast yang diketahui berakhir 14.30 WIB; jalur alternatif tidak dapat diakses dan pembaruan aktif tidak terverifikasi.",
       "origin": "Newsroom_current_run"
     },
     {
@@ -40,8 +40,8 @@
     {
       "id": "SRC-006",
       "status": "limited",
-      "last_checked_wib": "2027-01-01T14:15:24+07:00",
-      "note": "Situs BPBD, indeks Pemkot dan Pusdalops tidak memberikan daftar kejadian bertanggal yang mencakup jendela.",
+      "last_checked_wib": "2027-01-01T15:15:11+07:00",
+      "note": "Laman BPBD dan Pusdalops tidak memberi daftar kejadian bertanggal yang mencakup jendela; indeks Pemkot tidak menampilkan artikel.",
       "origin": "Newsroom_current_run"
     },
     {
@@ -54,15 +54,15 @@
     {
       "id": "SRC-008",
       "status": "limited",
-      "last_checked_wib": "2027-01-01T14:15:24+07:00",
-      "note": "Indeks tanpa waktu; lima artikel asli diperiksa. Tiga di luar jendela, satu promosi dan satu kalender astronomi di luar fokus; kandidat lain belum terverifikasi.",
+      "last_checked_wib": "2027-01-01T15:15:11+07:00",
+      "note": "Indeks tanpa jam; dua artikel asli duplikat, satu di luar jendela; hasil promosi dan kalender astronomi disaring. Cakupan belum lengkap.",
       "origin": "Newsroom_current_run"
     },
     {
       "id": "SRC-009",
       "status": "limited",
-      "last_checked_wib": "2027-01-01T14:15:24+07:00",
-      "note": "Dua indeks dengan waktu relatif dan lima artikel asli diperiksa. Dua kecelakaan telah dicakup; tidak ada pembaruan terkonfirmasi untuk Gempas. Cakupan belum lengkap.",
+      "last_checked_wib": "2027-01-01T15:15:11+07:00",
+      "note": "Indeks berwaktu relatif. Artikel asli mengonfirmasi laporan pola pencurian di tempat ibadah dan keterangan baru polisi tentang penyebab kecelakaan Gempas; cakupan belum lengkap.",
       "origin": "Newsroom_current_run"
     },
     {
@@ -96,8 +96,8 @@
   ],
   "local_discovery": {
     "status": "limited",
-    "last_checked_wib": "2027-01-01T14:15:24+07:00",
+    "last_checked_wib": "2027-01-01T15:15:11+07:00",
     "origin": "Newsroom_current_run",
-    "note": "Pencarian lalu lintas, utilitas, keselamatan dan layanan tidak memastikan cakupan. Imbauan lama tidak dirilis ulang; cuaca dan petunjuk perjalanan dihitung pada sumber terkait."
+    "note": "Pencarian lalu lintas, utilitas, keselamatan dan layanan belum mencakup semua area. BNPB mengonfirmasi kejadian banjir Jambuwok, tetapi dampak aktif dan liputan dari sumber aktif belum terverifikasi."
   }
 }
