@@ -4,26 +4,26 @@
   "publisher_import_verified": false,
   "publisher_publication_verified": false,
   "last_run": {
-    "started_at": "2027-01-01T16:12:17+07:00",
-    "at_wib": "2027-01-01T16:15:39+07:00",
+    "started_at": "2027-01-01T17:12:17+07:00",
+    "at_wib": "2027-01-01T17:15:18+07:00",
     "trigger": "schedule",
-    "slot_wib": "16:00",
+    "slot_wib": "17:00",
     "mode": "live_rss",
     "result": "prepared_for_github_verification",
-    "added": 1,
+    "added": 3,
     "removed_expired": 0,
     "removed_superseded": 0,
     "removed_non_news": 0,
-    "retained": 37,
-    "total_items": 38,
+    "retained": 38,
+    "total_items": 41,
     "categories": {
-      "P1": 0,
-      "P2": 37,
+      "P1": 1,
+      "P2": 39,
       "P4": 1
     },
     "added_categories": {
-      "P1": 0,
-      "P2": 1,
+      "P1": 1,
+      "P2": 2,
       "P4": 0
     },
     "coverage_complete": false,
@@ -31,7 +31,7 @@
     "curation_audit": {
       "SRC-001": {
         "status": "not_due",
-        "reason": "Jadwal hari ini sudah ada.",
+        "reason": "Jadwal 1 Januari sudah ada.",
         "discovered": null,
         "original_opened": null,
         "eligible": 0,
@@ -43,66 +43,60 @@
       },
       "SRC-002": {
         "status": "partial",
-        "reason": "Dua halaman menutup jendela P2, bukan seluruh jendela P1. KBS lolos; DLH dan Tol Gempas sudah tercakup.",
-        "discovered": 11,
-        "original_opened": 2,
+        "reason": "Indeks bertanggal; tautan awal tidak selalu sesuai label. Jendela belum lengkap. Perkara ESDM ditahan tanpa konfirmasi independen; laporan Korlantas tidak merinci dampak lokal.",
+        "discovered": 10,
+        "original_opened": 7,
         "eligible": 1,
         "added": 1,
-        "duplicate": 2,
-        "rejected": null,
-        "deferred_unverified": null,
+        "duplicate": 1,
+        "rejected": 4,
+        "deferred_unverified": 1,
         "examples": [
           "https://www.suarasurabaya.net/kelanakota/",
-          "https://www.suarasurabaya.net/kelanakota/2027/16-ribu-orang-kunjungi-kbs-di-tahun-baru-2027-turun-separuh-dari-tahun-lalu/"
+          "https://www.suarasurabaya.net/kelanakota/2027/dindik-jatim-gandeng-kejaksaan-awasi-pengelolaan-dana-bos-dan-bop/"
         ]
       },
       "SRC-003": {
-        "status": "partial",
-        "reason": "Kondisi dan suhu per jam Jambangan tidak dapat dicocokkan; observasi 15.50 WIB tidak dipakai.",
-        "discovered": 1,
-        "original_opened": 2,
+        "status": "not_due",
+        "reason": "Bukan slot prakiraan.",
+        "discovered": null,
+        "original_opened": null,
         "eligible": 0,
         "added": 0,
         "duplicate": null,
         "rejected": null,
-        "deferred_unverified": 1,
-        "examples": [
-          "https://www.bmkg.go.id/cuaca/prakiraan-cuaca/35.78",
-          "https://www.bmkg.go.id/cuaca/prakiraan-cuaca/35.78.23.1001"
-        ]
+        "deferred_unverified": null,
+        "examples": []
       },
       "SRC-004": {
         "status": "complete",
-        "reason": "Laman utama resmi menyatakan tidak ada nowcast aktif; tautan alternatif tidak dapat diakses.",
-        "discovered": 0,
+        "reason": "Pembaruan resmi 16.35 WIB berlaku hingga 18.30 WIB; area inti dan potensi perluasan terverifikasi.",
+        "discovered": 1,
         "original_opened": 1,
-        "eligible": 0,
-        "added": 0,
+        "eligible": 1,
+        "added": 1,
         "duplicate": 0,
         "rejected": 0,
         "deferred_unverified": 0,
         "examples": [
-          "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/35",
-          "https://www.bmkg.go.id/alerts/nowcast/id"
+          "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/35"
         ]
       },
       "SRC-005": {
-        "status": "partial",
-        "reason": "Beranda terbuka; daftar bertanggal belum terverifikasi. Info Jambangan yang ditemukan sudah lama.",
+        "status": "not_due",
+        "reason": "Bukan slot empat jam.",
         "discovered": null,
-        "original_opened": 0,
+        "original_opened": null,
         "eligible": 0,
         "added": 0,
         "duplicate": null,
         "rejected": null,
         "deferred_unverified": null,
-        "examples": [
-          "https://www.pdam-sby.go.id/"
-        ]
+        "examples": []
       },
       "SRC-006": {
         "status": "partial",
-        "reason": "Indeks Pemkot tidak menampilkan artikel; cakupan BPBD belum terverifikasi.",
+        "reason": "Laman BPBD terbuka; indeks Pemkot hanya menampilkan judul halaman. Cakupan kejadian aktif belum lengkap.",
         "discovered": null,
         "original_opened": 0,
         "eligible": 0,
@@ -129,36 +123,36 @@
       },
       "SRC-008": {
         "status": "partial",
-        "reason": "Indeks tanpa waktu. Dua tautan sudah ada; empat artikel yang dibuka di luar fokus atau promosi.",
+        "reason": "Indeks tanpa jam; kedua artikel dibuka, satu tautan salah label mengarah ke galeri. Cakupan belum lengkap.",
         "discovered": null,
-        "original_opened": 4,
-        "eligible": 0,
-        "added": 0,
-        "duplicate": 2,
-        "rejected": 4,
+        "original_opened": 2,
+        "eligible": 1,
+        "added": 1,
+        "duplicate": 0,
+        "rejected": 1,
         "deferred_unverified": null,
         "examples": [
-          "https://inet.detik.com/indeks"
+          "https://inet.detik.com/indeks",
+          "https://inet.detik.com/telecommunication/d-8823173/ekspansi-ke-indonesia-timur-triasmitra-gelar-kabel-laut-1-322-km"
         ]
       },
       "SRC-009": {
         "status": "partial",
-        "reason": "Indeks berwaktu relatif dan sebagian tautan tidak cocok dengan label; artikel Pelni sudah ada.",
+        "reason": "Indeks berwaktu relatif; sejumlah laporan sudah tercakup, lead lain belum diverifikasi atau tidak menunjukkan dampak langsung.",
         "discovered": null,
-        "original_opened": 1,
+        "original_opened": 0,
         "eligible": 0,
         "added": 0,
-        "duplicate": 1,
+        "duplicate": null,
         "rejected": null,
         "deferred_unverified": null,
         "examples": [
-          "https://www.detik.com/jatim/berita/indeks",
-          "https://www.detik.com/jatim/berita/d-8822994/harga-tiket-kapal-pelni-surabaya-makassar-januari-2027-catat-jadwalnya"
+          "https://www.detik.com/jatim/berita/indeks"
         ]
       },
       "SRC-010": {
         "status": "merged",
-        "reason": "Melalui SRC-006.",
+        "reason": "Digabung dengan SRC-006.",
         "discovered": null,
         "original_opened": null,
         "eligible": 0,
@@ -181,54 +175,51 @@
         "examples": []
       },
       "SRC-012": {
-        "status": "partial",
-        "reason": "Beranda terbuka; sampel ekonomi praktis segar belum terverifikasi. Diagnostik.",
+        "status": "not_due",
+        "reason": "Bukan slot diagnostik.",
         "discovered": null,
-        "original_opened": 0,
+        "original_opened": null,
         "eligible": 0,
         "added": 0,
         "duplicate": null,
         "rejected": null,
         "deferred_unverified": null,
-        "examples": [
-          "https://www.cnbcindonesia.com/"
-        ]
+        "examples": []
       },
       "SRC-013": {
-        "status": "partial",
-        "reason": "Kanal dan satu artikel dapat dibuka, tetapi tautan berbeda dari label dan artikel di luar jendela prioritas. Diagnostik.",
+        "status": "not_due",
+        "reason": "Bukan slot diagnostik.",
         "discovered": null,
-        "original_opened": 1,
+        "original_opened": null,
         "eligible": 0,
         "added": 0,
         "duplicate": null,
-        "rejected": 1,
+        "rejected": null,
         "deferred_unverified": null,
-        "examples": [
-          "https://www.cnbcindonesia.com/tech"
-        ]
+        "examples": []
       },
       "local_discovery": {
         "status": "partial",
-        "reason": "BNPB mengonfirmasi kejadian Jambuwok, tetapi dampak aktif dan liputan sumber aktif belum terverifikasi; cakupan wilayah belum lengkap.",
+        "reason": "Pencarian keselamatan, lalu lintas, utilitas dan layanan menemukan peringatan BMKG terkait; tidak ada item tambahan terverifikasi dan cakupan wilayah belum lengkap.",
         "discovered": null,
         "original_opened": 1,
         "eligible": 0,
         "added": 0,
-        "duplicate": null,
+        "duplicate": 1,
         "rejected": null,
-        "deferred_unverified": 1,
+        "deferred_unverified": null,
         "examples": [
-          "https://bnpb.go.id/berita/perkembangan-situasi-dan-penanganan-bencana-di-tanah-air-1-januari-2027"
+          "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/35",
+          "https://stamet-tolitoli.bmkg.go.id/cuaca/peringatan-dini/detail?wilayah=CJT"
         ]
       }
     },
     "source_checkpoints": {
       "SRC-004": {
-        "last_complete_successful_poll_at": "2027-01-01T16:15:39+07:00"
+        "last_complete_successful_poll_at": "2027-01-01T17:15:18+07:00"
       }
     },
-    "note": "Riset opsional dihentikan untuk validasi dan penulisan. Checkpoint yang belum lengkap dan status distribusi tidak diubah."
+    "note": "Riset berhenti pada batas waktu. Checkpoint yang belum lengkap dan status distribusi tidak diubah."
   },
   "recent_delivery_metadata": [
     {
@@ -818,6 +809,37 @@
       "source_time": "2027-01-01T15:21:00+07:00",
       "canonical_url": "https://www.suarasurabaya.net/kelanakota/2027/16-ribu-orang-kunjungi-kbs-di-tahun-baru-2027-turun-separuh-dari-tahun-lalu/",
       "added_at": "2027-01-01T16:15:39+07:00",
+      "status": "in_rss_not_verified_imported"
+    },
+    {
+      "guid": "urn:surabaya-news:bmkg:nowcast:35:2027-01-01T16:35+07:00",
+      "category": "P1",
+      "source_id": "SRC-004",
+      "event_key": "jatim-nowcast-2027-01-01-1635",
+      "source_time": "2027-01-01T16:35:00+07:00",
+      "canonical_url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/35",
+      "added_at": "2027-01-01T17:15:18+07:00",
+      "status": "in_rss_not_verified_imported",
+      "expires_at": "2027-01-01T18:30:00+07:00"
+    },
+    {
+      "guid": "urn:surabaya-news:ss:2027-01-01:dindik-kejaksaan-bos-bop",
+      "category": "P2",
+      "source_id": "SRC-002",
+      "event_key": "jatim-dindik-kejaksaan-pendampingan-bos-bop-2026-12-31",
+      "source_time": "2027-01-01T16:36:00+07:00",
+      "canonical_url": "https://www.suarasurabaya.net/kelanakota/2027/dindik-jatim-gandeng-kejaksaan-awasi-pengelolaan-dana-bos-dan-bop/",
+      "added_at": "2027-01-01T17:15:18+07:00",
+      "status": "in_rss_not_verified_imported"
+    },
+    {
+      "guid": "urn:surabaya-news:detikinet:8823173",
+      "category": "P2",
+      "source_id": "SRC-008",
+      "event_key": "merindo-pengadaan-kabel-laut-2027-01-01",
+      "source_time": "2027-01-01T15:48:00+07:00",
+      "canonical_url": "https://inet.detik.com/telecommunication/d-8823173/ekspansi-ke-indonesia-timur-triasmitra-gelar-kabel-laut-1-322-km",
+      "added_at": "2027-01-01T17:15:18+07:00",
       "status": "in_rss_not_verified_imported"
     }
   ],

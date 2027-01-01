@@ -5,8 +5,44 @@
     <link>https://github.com/xilverkamui/surabaya-news</link>
     <description>Berita riil terkurasi Surabaya Raya, layanan publik, dan teknologi nasional.</description>
     <language>id-ID</language>
-    <lastBuildDate>Fri, 01 Jan 2027 09:15:39 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 10:15:18 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/xilverkamui/surabaya-news/main/output/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>BMKG: Waspada hujan lebat dan petir di sebagian Surabaya Raya hingga 18.30 WIB</title>
+      <link>https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/35</link>
+      <guid isPermaLink="false">urn:surabaya-news:bmkg:nowcast:35:2027-01-01T16:35+07:00</guid>
+      <pubDate>Fri, 01 Jan 2027 10:15:18 +0000</pubDate>
+      <category>P1</category>
+      <description>BMKG memperingatkan potensi hujan sedang hingga lebat disertai petir dan angin kencang hingga pukul 18.30 WIB, Jumat (1/1). Peringatan mencakup antara lain Krembung dan Jabon (Sidoarjo), Manyar dan Kebomas (Gresik), serta Pacet dan Trawas (Mojokerto). Hujan berpotensi meluas ke sejumlah kecamatan di Surabaya, termasuk Wonocolo, Gayungan, dan Wiyung.
+
+Sumber: BMKG Jawa Timur
+Waktu sumber: 1 Januari 2027, 16.35 WIB</description>
+      <content:encoded><![CDATA[BMKG memperingatkan potensi hujan sedang hingga lebat disertai petir dan angin kencang hingga pukul 18.30 WIB, Jumat (1/1). Peringatan mencakup antara lain Krembung dan Jabon (Sidoarjo), Manyar dan Kebomas (Gresik), serta Pacet dan Trawas (Mojokerto). Hujan berpotensi meluas ke sejumlah kecamatan di Surabaya, termasuk Wonocolo, Gayungan, dan Wiyung.<br/><br/>Sumber: BMKG Jawa Timur<br/>Waktu sumber: 1 Januari 2027, 16.35 WIB]]></content:encoded>
+    </item>
+    <item>
+      <title>Dindik Jatim libatkan kejaksaan dalam pengawasan dana BOS dan BOP</title>
+      <link>https://www.suarasurabaya.net/kelanakota/2027/dindik-jatim-gandeng-kejaksaan-awasi-pengelolaan-dana-bos-dan-bop/</link>
+      <guid isPermaLink="false">urn:surabaya-news:ss:2027-01-01:dindik-kejaksaan-bos-bop</guid>
+      <pubDate>Fri, 01 Jan 2027 10:15:18 +0000</pubDate>
+      <category>P2</category>
+      <description>Dinas Pendidikan Jawa Timur bekerja sama dengan kejaksaan untuk mendampingi sekolah mengelola dana BOS, BOP, serta anggaran revitalisasi dan rehabilitasi sekolah. Dinas Pendidikan menyebut tindak lanjutnya mencakup rapat koordinasi di tiap wilayah kejaksaan dan pelatihan aturan pengelolaan anggaran bagi satuan pendidikan.
+
+Sumber: Suara Surabaya
+Waktu sumber: 1 Januari 2027, 16.36 WIB</description>
+      <content:encoded><![CDATA[Dinas Pendidikan Jawa Timur bekerja sama dengan kejaksaan untuk mendampingi sekolah mengelola dana BOS, BOP, serta anggaran revitalisasi dan rehabilitasi sekolah. Dinas Pendidikan menyebut tindak lanjutnya mencakup rapat koordinasi di tiap wilayah kejaksaan dan pelatihan aturan pengelolaan anggaran bagi satuan pendidikan.<br/><br/>Sumber: Suara Surabaya<br/>Waktu sumber: 1 Januari 2027, 16.36 WIB]]></content:encoded>
+    </item>
+    <item>
+      <title>Proyek Merindo mulai pengadaan 1.322 km kabel serat optik bawah laut</title>
+      <link>https://inet.detik.com/telecommunication/d-8823173/ekspansi-ke-indonesia-timur-triasmitra-gelar-kabel-laut-1-322-km</link>
+      <guid isPermaLink="false">urn:surabaya-news:detikinet:8823173</guid>
+      <pubDate>Fri, 01 Jan 2027 10:15:18 +0000</pubDate>
+      <category>P2</category>
+      <description>Triasmitra dan Mora memulai pengadaan sekitar 1.322 kilometer kabel serat optik untuk Sistem Komunikasi Kabel Laut Merindo. Salah satu dari tiga jalur yang disiapkan menghubungkan Banyuwangi dan Makassar sepanjang 903 kilometer. Laporan ini membahas tahap pengadaan, belum pengoperasian jaringan.
+
+Sumber: detikINET
+Waktu sumber: 1 Januari 2027, 15.48 WIB</description>
+      <content:encoded><![CDATA[Triasmitra dan Mora memulai pengadaan sekitar 1.322 kilometer kabel serat optik untuk Sistem Komunikasi Kabel Laut Merindo. Salah satu dari tiga jalur yang disiapkan menghubungkan Banyuwangi dan Makassar sepanjang 903 kilometer. Laporan ini membahas tahap pengadaan, belum pengoperasian jaringan.<br/><br/>Sumber: detikINET<br/>Waktu sumber: 1 Januari 2027, 15.48 WIB]]></content:encoded>
+    </item>
     <item>
       <title>Kebun Binatang Surabaya catat 16 ribu pengunjung hingga pukul 14.00 WIB</title>
       <link>https://www.suarasurabaya.net/kelanakota/2027/16-ribu-orang-kunjungi-kbs-di-tahun-baru-2027-turun-separuh-dari-tahun-lalu/</link>
