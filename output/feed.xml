@@ -5,8 +5,23 @@
     <link>https://github.com/xilverkamui/surabaya-news</link>
     <description>Berita riil terkurasi Surabaya Raya, layanan publik, dan teknologi nasional.</description>
     <language>id-ID</language>
-    <lastBuildDate>Fri, 01 Jan 2027 03:15:35 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 04:16:57 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/xilverkamui/surabaya-news/main/output/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Dua titik di jalur Pantura Pasuruan kembali bisa dilalui usai banjir</title>
+      <link>https://www.detik.com/jatim/berita/d-8822841/jalur-pantura-pasuruan-sudah-bisa-dilalui-setelah-banjir-di-dua-titik</link>
+      <guid isPermaLink="false">urn:surabaya-news:detikjatim:8822841</guid>
+      <pubDate>Fri, 01 Jan 2027 04:16:57 +0000</pubDate>
+      <category>P2</category>
+      <description>Pengendara kembali bisa melewati Jalan Raya Ir Juanda di Kota Pasuruan dan Jalan Raya Tambakrejo di Kecamatan Kraton setelah banjir surut. Dishub Jawa Timur dan polisi mengonfirmasi jalur Pantura dapat dilalui lagi setelah sebelumnya arus kendaraan dialihkan.
+Sumber: detikJatim
+Waktu sumber: 1 Januari 2027, 10.50 WIB
+https://www.detik.com/jatim/berita/d-8822841/jalur-pantura-pasuruan-sudah-bisa-dilalui-setelah-banjir-di-dua-titik</description>
+      <content:encoded><![CDATA[Pengendara kembali bisa melewati Jalan Raya Ir Juanda di Kota Pasuruan dan Jalan Raya Tambakrejo di Kecamatan Kraton setelah banjir surut. Dishub Jawa Timur dan polisi mengonfirmasi jalur Pantura dapat dilalui lagi setelah sebelumnya arus kendaraan dialihkan.<br/>
+Sumber: detikJatim<br/>
+Waktu sumber: 1 Januari 2027, 10.50 WIB<br/>
+https://www.detik.com/jatim/berita/d-8822841/jalur-pantura-pasuruan-sudah-bisa-dilalui-setelah-banjir-di-dua-titik]]></content:encoded>
+    </item>
     <item>
       <title>Mobil tercebur ke Sungai Pelayaran di Taman, Sidoarjo</title>
       <link>https://www.detik.com/jatim/berita/d-8822783/sopir-ngantuk-toyota-yaris-tercebur-ke-sungai-pelayaran-sidoarjo</link>
@@ -170,21 +185,6 @@ https://www.suarasurabaya.net/kelanakota/2026/bmkg-update-gempa-trenggalek-magni
 Sumber: Suara Surabaya dan BMKG<br/>
 Waktu sumber: 31 Desember 2026, 10.49 WIB<br/>
 https://www.suarasurabaya.net/kelanakota/2026/bmkg-update-gempa-trenggalek-magnitudo-64-masyarakat-diminta-tetap-tenang/]]></content:encoded>
-    </item>
-    <item>
-      <title>KAI Daop 8 Surabaya hentikan sementara 15 perjalanan usai gempa Trenggalek</title>
-      <link>https://www.suarasurabaya.net/kelanakota/2026/kai-daop-8-surabaya-hentikan-sementara-15-perjalanan-ka-imbas-gempa-trenggalek/</link>
-      <guid isPermaLink="false">urn:surabaya-news:ss:2026-12-31:gempa-trenggalek-gangguan-kai-daop8</guid>
-      <pubDate>Thu, 31 Dec 2026 10:16:19 +0700</pubDate>
-      <category>P1</category>
-      <description>KAI Daop 8 Surabaya menghentikan sementara 15 perjalanan untuk memeriksa rel dan jembatan setelah gempa di tenggara Trenggalek pukul 09.16 WIB. BMKG melaporkan magnitudo awal 6,8 tanpa potensi tsunami. Menurut KAI, perjalanan akan dilanjutkan setelah jalur dinyatakan aman. Penumpang diminta mengikuti arahan petugas dan memantau kanal resmi KAI.
-Sumber: Suara Surabaya, KAI Daop 8, dan BMKG
-Waktu sumber: 31 Desember 2026, 09.57 WIB
-https://www.suarasurabaya.net/kelanakota/2026/kai-daop-8-surabaya-hentikan-sementara-15-perjalanan-ka-imbas-gempa-trenggalek/</description>
-      <content:encoded><![CDATA[KAI Daop 8 Surabaya menghentikan sementara 15 perjalanan untuk memeriksa rel dan jembatan setelah gempa di tenggara Trenggalek pukul 09.16 WIB. BMKG melaporkan magnitudo awal 6,8 tanpa potensi tsunami. Menurut KAI, perjalanan akan dilanjutkan setelah jalur dinyatakan aman. Penumpang diminta mengikuti arahan petugas dan memantau kanal resmi KAI.<br/>
-Sumber: Suara Surabaya, KAI Daop 8, dan BMKG<br/>
-Waktu sumber: 31 Desember 2026, 09.57 WIB<br/>
-https://www.suarasurabaya.net/kelanakota/2026/kai-daop-8-surabaya-hentikan-sementara-15-perjalanan-ka-imbas-gempa-trenggalek/]]></content:encoded>
     </item>
     <item>
       <title>Polrestabes Surabaya masih menerima aduan dugaan penyalahgunaan data untuk pinjaman</title>

@@ -12,8 +12,8 @@
     {
       "id": "SRC-002",
       "status": "limited",
-      "last_checked_wib": "2027-01-01T10:15:35+07:00",
-      "note": "Indeks bertanggal mencapai awal jendela P2. Cakupan P1 24 jam belum dipastikan; Gempas bukan alert aktif dan duplikat lintas media digabung.",
+      "last_checked_wib": "2027-01-01T11:16:57+07:00",
+      "note": "Dua halaman belum menutup P1 24 jam; Tanggulangin dan Gempas duplikat.",
       "origin": "Newsroom_current_run"
     },
     {
@@ -26,8 +26,8 @@
     {
       "id": "SRC-004",
       "status": "limited",
-      "last_checked_wib": "2027-01-01T10:15:35+07:00",
-      "note": "Halaman utama menyatakan tidak ada nowcast aktif. Tautan kedua tidak dapat diakses; laporan alternatif sudah berakhir pukul 08.00 WIB.",
+      "last_checked_wib": "2027-01-01T11:16:57+07:00",
+      "note": "Halaman utama tidak menampilkan nowcast aktif; jalur kedua tidak dapat diakses.",
       "origin": "Newsroom_current_run"
     },
     {
@@ -40,8 +40,8 @@
     {
       "id": "SRC-006",
       "status": "limited",
-      "last_checked_wib": "2027-01-01T10:15:35+07:00",
-      "note": "Indeks BPBD menampilkan arsip 2025; daftar Pemkot dan Pusdalops tidak menyediakan cakupan kejadian bertanggal yang dapat diperiksa.",
+      "last_checked_wib": "2027-01-01T11:16:57+07:00",
+      "note": "BPBD/Pusdalops arsip lama; indeks Pemkot tanpa daftar bertanggal. Imbauan 28 Desember di luar batas usia.",
       "origin": "Newsroom_current_run"
     },
     {
@@ -54,15 +54,15 @@
     {
       "id": "SRC-008",
       "status": "limited",
-      "last_checked_wib": "2027-01-01T10:15:35+07:00",
-      "note": "Artikel panduan masuk tanpa mengklaim adanya insiden baru. Dua artikel di luar jendela; klaim spesifik malware iPhone ditahan karena rincian dan mitigasi belum diverifikasi dari sumber primer.",
+      "last_checked_wib": "2027-01-01T11:16:57+07:00",
+      "note": "Indeks tanpa cap waktu; tiga artikel di luar jendela, satu ulasan personal, satu laporan malware tanpa konfirmasi primer.",
       "origin": "Newsroom_current_run"
     },
     {
       "id": "SRC-009",
       "status": "limited",
-      "last_checked_wib": "2027-01-01T10:15:35+07:00",
-      "note": "Artikel evakuasi di Taman dan penutupan layanan SIM masuk. Dispensasi SIM tidak dimuat karena sumber berbeda mengenai batas akhir; Gempas dideduplikasi; rangkuman gempa tidak menunjukkan perubahan lokal terverifikasi.",
+      "last_checked_wib": "2027-01-01T11:16:57+07:00",
+      "note": "Dua titik Pantura dapat dilalui lagi. Banjir permukiman Pasuruan tanpa dampak langsung terverifikasi ke area prioritas; Sungai Pelayaran dan Gempas duplikat. Cakupan waktu indeks belum lengkap.",
       "origin": "Newsroom_current_run"
     },
     {
@@ -96,8 +96,8 @@
   ],
   "local_discovery": {
     "status": "limited",
-    "last_checked_wib": "2027-01-01T10:15:35+07:00",
+    "last_checked_wib": "2027-01-01T11:16:57+07:00",
     "origin": "Newsroom_current_run",
-    "note": "Pencarian gabungan dilakukan untuk mobilitas, utilitas, keselamatan dan layanan. Temuan Gempas dan SIM ditangani lewat polling sumber; kesehatan layanan tidak dapat disimpulkan."
+    "note": "Cakupan mobilitas, utilitas, keselamatan dan layanan belum lengkap. Keterangan KAI mengakhiri peringatan lama, bukan rilis baru."
   }
 }

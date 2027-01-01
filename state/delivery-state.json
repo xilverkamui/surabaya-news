@@ -4,26 +4,26 @@
   "publisher_import_verified": false,
   "publisher_publication_verified": false,
   "last_run": {
-    "started_at": "2027-01-01T10:12:17+07:00",
-    "at_wib": "2027-01-01T10:15:35+07:00",
+    "started_at": "2027-01-01T11:12:17+07:00",
+    "at_wib": "2027-01-01T11:16:57+07:00",
     "trigger": "schedule",
-    "slot_wib": "10:00",
+    "slot_wib": "11:00",
     "mode": "live_rss",
     "result": "prepared_for_github_verification",
-    "added": 5,
+    "added": 1,
     "removed_expired": 0,
-    "removed_superseded": 0,
+    "removed_superseded": 1,
     "removed_non_news": 0,
-    "retained": 26,
+    "retained": 30,
     "total_items": 31,
     "categories": {
-      "P1": 1,
-      "P2": 29,
+      "P1": 0,
+      "P2": 30,
       "P4": 1
     },
     "added_categories": {
       "P1": 0,
-      "P2": 5,
+      "P2": 1,
       "P4": 0
     },
     "coverage_complete": false,
@@ -35,18 +35,17 @@
       },
       "SRC-002": {
         "status": "partial",
-        "reason": "Indeks bertanggal mencapai awal jendela P2. Cakupan P1 24 jam belum dipastikan; Gempas bukan alert aktif dan duplikat lintas media digabung.",
-        "discovered": 5,
-        "original_opened": 2,
-        "eligible": 2,
-        "added": 2,
-        "duplicate": 0,
-        "rejected": 3,
-        "deferred_unverified": 0,
+        "reason": "Dua halaman belum menutup P1 24 jam; Tanggulangin dan Gempas duplikat.",
         "examples": [
-          "https://www.suarasurabaya.net/kelanakota/",
-          "https://www.suarasurabaya.net/kelanakota/2027/dua-meninggal-dalam-kecelakaan-mobil-di-tol-gempol-pasuruan-km-801/"
-        ]
+          "https://www.suarasurabaya.net/kelanakota/page/2/"
+        ],
+        "discovered": null,
+        "original_opened": 1,
+        "eligible": 0,
+        "added": 0,
+        "duplicate": 2,
+        "rejected": null,
+        "deferred_unverified": null
       },
       "SRC-003": {
         "status": "not_due",
@@ -54,18 +53,17 @@
       },
       "SRC-004": {
         "status": "partial",
-        "reason": "Halaman utama menyatakan tidak ada nowcast aktif. Tautan kedua tidak dapat diakses; laporan alternatif sudah berakhir pukul 08.00 WIB.",
-        "discovered": 1,
+        "reason": "Halaman utama tidak menampilkan nowcast aktif; jalur kedua tidak dapat diakses.",
+        "examples": [
+          "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/35"
+        ],
+        "discovered": null,
         "original_opened": 0,
         "eligible": 0,
         "added": 0,
         "duplicate": 0,
-        "rejected": 1,
-        "deferred_unverified": 0,
-        "examples": [
-          "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/35",
-          "https://www.bmkg.go.id/alerts/nowcast/id"
-        ]
+        "rejected": 0,
+        "deferred_unverified": null
       },
       "SRC-005": {
         "status": "not_due",
@@ -73,19 +71,18 @@
       },
       "SRC-006": {
         "status": "partial",
-        "reason": "Indeks BPBD menampilkan arsip 2025; daftar Pemkot dan Pusdalops tidak menyediakan cakupan kejadian bertanggal yang dapat diperiksa.",
-        "discovered": null,
-        "original_opened": 0,
+        "reason": "BPBD/Pusdalops arsip lama; indeks Pemkot tanpa daftar bertanggal. Imbauan 28 Desember di luar batas usia.",
+        "examples": [
+          "https://bpbd.surabaya.go.id/view/pusdalops",
+          "https://www.surabaya.go.id/id/berita/26111/bpbd-surabaya-minta-warga-waspada-cuaca-ekstrem-hingga-4-januari-2027"
+        ],
+        "discovered": 1,
+        "original_opened": 1,
         "eligible": 0,
         "added": 0,
         "duplicate": 0,
-        "rejected": null,
-        "deferred_unverified": null,
-        "examples": [
-          "https://bpbd.surabaya.go.id/",
-          "https://www.surabaya.go.id/id/berita",
-          "https://bpbd.surabaya.go.id/view/pusdalops"
-        ]
+        "rejected": 1,
+        "deferred_unverified": null
       },
       "SRC-007": {
         "status": "inactive",
@@ -93,33 +90,33 @@
       },
       "SRC-008": {
         "status": "partial",
-        "reason": "Artikel panduan masuk tanpa mengklaim adanya insiden baru. Dua artikel di luar jendela; klaim spesifik malware iPhone ditahan karena rincian dan mitigasi belum diverifikasi dari sumber primer.",
-        "discovered": null,
-        "original_opened": 4,
-        "eligible": 1,
-        "added": 1,
-        "duplicate": 0,
-        "rejected": 2,
-        "deferred_unverified": 1,
+        "reason": "Indeks tanpa cap waktu; tiga artikel di luar jendela, satu ulasan personal, satu laporan malware tanpa konfirmasi primer.",
         "examples": [
           "https://inet.detik.com/indeks",
-          "https://inet.detik.com/cyberlife/d-8822758/libur-tahun-baru-awas-jebakan-nonton-film-gratis-di-indoxxi-dan-lk21"
-        ]
+          "https://inet.detik.com/security/d-8822667/ngeri-ribuan-iphone-kena-malware-cuma-gara-gara-gambar-logo"
+        ],
+        "discovered": null,
+        "original_opened": 5,
+        "eligible": 0,
+        "added": 0,
+        "duplicate": 1,
+        "rejected": 4,
+        "deferred_unverified": 1
       },
       "SRC-009": {
         "status": "partial",
-        "reason": "Artikel evakuasi di Taman dan penutupan layanan SIM masuk. Dispensasi SIM tidak dimuat karena sumber berbeda mengenai batas akhir; Gempas dideduplikasi; rangkuman gempa tidak menunjukkan perubahan lokal terverifikasi.",
-        "discovered": null,
-        "original_opened": 4,
-        "eligible": 2,
-        "added": 2,
-        "duplicate": 1,
-        "rejected": null,
-        "deferred_unverified": 1,
+        "reason": "Dua titik Pantura dapat dilalui lagi. Banjir permukiman Pasuruan tanpa dampak langsung terverifikasi ke area prioritas; Sungai Pelayaran dan Gempas duplikat. Cakupan waktu indeks belum lengkap.",
         "examples": [
           "https://www.detik.com/jatim/berita/indeks",
-          "https://www.detik.com/jatim/berita/d-8822492/sim-mati-saat-tahun-baru-2027-ini-jadwal-layanan-cak-bhabin-surabaya"
-        ]
+          "https://www.detik.com/jatim/berita/d-8822841/jalur-pantura-pasuruan-sudah-bisa-dilalui-setelah-banjir-di-dua-titik"
+        ],
+        "discovered": null,
+        "original_opened": 2,
+        "eligible": 1,
+        "added": 1,
+        "duplicate": 2,
+        "rejected": 1,
+        "deferred_unverified": null
       },
       "SRC-010": {
         "status": "merged",
@@ -139,21 +136,20 @@
       },
       "local_discovery": {
         "status": "partial",
-        "reason": "Pencarian gabungan dilakukan untuk mobilitas, utilitas, keselamatan dan layanan. Temuan Gempas dan SIM ditangani lewat polling sumber; kesehatan layanan tidak dapat disimpulkan.",
+        "reason": "Cakupan mobilitas, utilitas, keselamatan dan layanan belum lengkap. Keterangan KAI mengakhiri peringatan lama, bukan rilis baru.",
+        "examples": [
+          "https://www.liputan6.com/bisnis/read/8362706/sempat-setop-akibat-gempa-trenggalek-perjalanan-kereta-api-kembali-normal"
+        ],
         "discovered": null,
-        "original_opened": 0,
+        "original_opened": 1,
         "eligible": 0,
         "added": 0,
-        "duplicate": 2,
+        "duplicate": 0,
         "rejected": null,
-        "deferred_unverified": null,
-        "examples": [
-          "https://www.suarasurabaya.net/kelanakota/2027/dua-meninggal-dalam-kecelakaan-mobil-di-tol-gempol-pasuruan-km-801/",
-          "https://www.detik.com/jatim/berita/d-8822492/sim-mati-saat-tahun-baru-2027-ini-jadwal-layanan-cak-bhabin-surabaya"
-        ]
+        "deferred_unverified": null
       }
     },
-    "note": "Riset opsional diakhiri menjelang batas 120 detik sejak INIT untuk validasi dan penulisan. Cakupan parsial; checkpoint dan kolom distribusi eksternal tidak diubah."
+    "note": "Cakupan parsial; checkpoint dan kolom distribusi eksternal tidak diubah."
   },
   "recent_delivery_metadata": [
     {
@@ -412,7 +408,9 @@
       "canonical_url": "https://www.suarasurabaya.net/kelanakota/2026/kai-daop-8-surabaya-hentikan-sementara-15-perjalanan-ka-imbas-gempa-trenggalek/",
       "category": "P1",
       "added_at": "2026-12-31T10:16:19+07:00",
-      "status": "in_rss_not_verified_imported"
+      "status": "superseded_removed_not_verified_imported",
+      "superseded_at": "2026-12-31T09:59:00+07:00",
+      "removed_at": "2027-01-01T11:16:57+07:00"
     },
     {
       "source_id": "SRC-002",
@@ -605,6 +603,16 @@
       "expires_at": "2027-01-02T00:00:00+07:00",
       "canonical_url": "https://www.detik.com/jatim/berita/d-8822492/sim-mati-saat-tahun-baru-2027-ini-jadwal-layanan-cak-bhabin-surabaya",
       "added_at": "2027-01-01T10:15:35+07:00",
+      "status": "in_rss_not_verified_imported"
+    },
+    {
+      "guid": "urn:surabaya-news:detikjatim:8822841",
+      "category": "P2",
+      "source_id": "SRC-009",
+      "event_key": "pantura-pasuruan-ir-juanda-tambakrejo-buka-kembali-2027-01-01",
+      "source_time": "2027-01-01T10:50:00+07:00",
+      "canonical_url": "https://www.detik.com/jatim/berita/d-8822841/jalur-pantura-pasuruan-sudah-bisa-dilalui-setelah-banjir-di-dua-titik",
+      "added_at": "2027-01-01T11:16:57+07:00",
       "status": "in_rss_not_verified_imported"
     }
   ],
