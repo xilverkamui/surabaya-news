@@ -12,8 +12,8 @@
     {
       "id": "SRC-002",
       "status": "limited",
-      "last_checked_wib": "2027-01-01T09:15:47+07:00",
-      "note": "Indeks bertanggal, tetapi tautan insiden tol KM 801 membuka artikel lain dan halaman asli tidak dapat diakses. Perayaan telah selesai; prakiraan media bukan P4; liputan nasional tidak relevan. Paginasi belum menutup jendela.",
+      "last_checked_wib": "2027-01-01T10:15:35+07:00",
+      "note": "Indeks bertanggal mencapai awal jendela P2. Cakupan P1 24 jam belum dipastikan; Gempas bukan alert aktif dan duplikat lintas media digabung.",
       "origin": "Newsroom_current_run"
     },
     {
@@ -26,8 +26,8 @@
     {
       "id": "SRC-004",
       "status": "limited",
-      "last_checked_wib": "2027-01-01T09:15:47+07:00",
-      "note": "Halaman utama tidak menampilkan nowcast aktif; jalur kedua tidak bisa dibuka, kebaruan belum terkonfirmasi penuh.",
+      "last_checked_wib": "2027-01-01T10:15:35+07:00",
+      "note": "Halaman utama menyatakan tidak ada nowcast aktif. Tautan kedua tidak dapat diakses; laporan alternatif sudah berakhir pukul 08.00 WIB.",
       "origin": "Newsroom_current_run"
     },
     {
@@ -40,8 +40,8 @@
     {
       "id": "SRC-006",
       "status": "limited",
-      "last_checked_wib": "2027-01-01T09:15:47+07:00",
-      "note": "BPBD menampilkan arsip 2025, daftar Pemkot tidak tampil, dan Pusdalops tidak menampilkan daftar kejadian bertanggal.",
+      "last_checked_wib": "2027-01-01T10:15:35+07:00",
+      "note": "Indeks BPBD menampilkan arsip 2025; daftar Pemkot dan Pusdalops tidak menyediakan cakupan kejadian bertanggal yang dapat diperiksa.",
       "origin": "Newsroom_current_run"
     },
     {
@@ -54,15 +54,15 @@
     {
       "id": "SRC-008",
       "status": "limited",
-      "last_checked_wib": "2027-01-01T09:15:47+07:00",
-      "note": "Klaim baru malware iPhone belum dikonfirmasi sumber primer yang sesuai. Empat artikel dibuka tetapi terbit di luar jendela enam jam; halaman indeks kedua tidak aktual.",
+      "last_checked_wib": "2027-01-01T10:15:35+07:00",
+      "note": "Artikel panduan masuk tanpa mengklaim adanya insiden baru. Dua artikel di luar jendela; klaim spesifik malware iPhone ditahan karena rincian dan mitigasi belum diverifikasi dari sumber primer.",
       "origin": "Newsroom_current_run"
     },
     {
       "id": "SRC-009",
       "status": "limited",
-      "last_checked_wib": "2027-01-01T09:15:47+07:00",
-      "note": "SIM belum terkonfirmasi primer atau independen. Pembersihan limbah Mojokerto terbit di luar jendela enam jam. Rangkuman gempa belum diverifikasi sebagai perubahan material yang unik.",
+      "last_checked_wib": "2027-01-01T10:15:35+07:00",
+      "note": "Artikel evakuasi di Taman dan penutupan layanan SIM masuk. Dispensasi SIM tidak dimuat karena sumber berbeda mengenai batas akhir; Gempas dideduplikasi; rangkuman gempa tidak menunjukkan perubahan lokal terverifikasi.",
       "origin": "Newsroom_current_run"
     },
     {
@@ -96,8 +96,8 @@
   ],
   "local_discovery": {
     "status": "limited",
-    "last_checked_wib": "2027-01-01T09:15:47+07:00",
+    "last_checked_wib": "2027-01-01T10:15:35+07:00",
     "origin": "Newsroom_current_run",
-    "note": "Cakupan mobilitas, utilitas, keselamatan dan layanan belum lengkap. Rujukan SIM sama dengan SRC-009; hasil maritim bukan prakiraan kota."
+    "note": "Pencarian gabungan dilakukan untuk mobilitas, utilitas, keselamatan dan layanan. Temuan Gempas dan SIM ditangani lewat polling sumber; kesehatan layanan tidak dapat disimpulkan."
   }
 }

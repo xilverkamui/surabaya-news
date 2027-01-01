@@ -4,45 +4,45 @@
   "publisher_import_verified": false,
   "publisher_publication_verified": false,
   "last_run": {
-    "started_at": "2027-01-01T09:12:17+07:00",
-    "at_wib": "2027-01-01T09:15:47+07:00",
+    "started_at": "2027-01-01T10:12:17+07:00",
+    "at_wib": "2027-01-01T10:15:35+07:00",
     "trigger": "schedule",
-    "slot_wib": "09:00",
+    "slot_wib": "10:00",
     "mode": "live_rss",
     "result": "prepared_for_github_verification",
-    "added": 0,
+    "added": 5,
     "removed_expired": 0,
     "removed_superseded": 0,
     "removed_non_news": 0,
     "retained": 26,
-    "total_items": 26,
+    "total_items": 31,
     "categories": {
-      "P2": 24,
-      "P4": 1,
-      "P1": 1
+      "P1": 1,
+      "P2": 29,
+      "P4": 1
     },
     "added_categories": {
       "P1": 0,
-      "P2": 0,
+      "P2": 5,
       "P4": 0
     },
     "coverage_complete": false,
-    "editorial_outcome": "INSUFFICIENT_COVERAGE",
+    "editorial_outcome": "NEWS_ADDED",
     "curation_audit": {
       "SRC-001": {
         "status": "not_due",
-        "reason": "Jadwal sholat Surabaya untuk hari ini sudah ada."
+        "reason": "Jadwal sholat hari ini sudah ada."
       },
       "SRC-002": {
         "status": "partial",
-        "discovered": null,
-        "original_opened": 1,
-        "eligible": 0,
-        "added": 0,
+        "reason": "Indeks bertanggal mencapai awal jendela P2. Cakupan P1 24 jam belum dipastikan; Gempas bukan alert aktif dan duplikat lintas media digabung.",
+        "discovered": 5,
+        "original_opened": 2,
+        "eligible": 2,
+        "added": 2,
         "duplicate": 0,
         "rejected": 3,
-        "deferred_unverified": 1,
-        "reason": "Indeks bertanggal, tetapi tautan insiden tol KM 801 membuka artikel lain dan halaman asli tidak dapat diakses. Perayaan telah selesai; prakiraan media bukan P4; liputan nasional tidak relevan. Paginasi belum menutup jendela.",
+        "deferred_unverified": 0,
         "examples": [
           "https://www.suarasurabaya.net/kelanakota/",
           "https://www.suarasurabaya.net/kelanakota/2027/dua-meninggal-dalam-kecelakaan-mobil-di-tol-gempol-pasuruan-km-801/"
@@ -54,14 +54,14 @@
       },
       "SRC-004": {
         "status": "partial",
-        "discovered": 0,
+        "reason": "Halaman utama menyatakan tidak ada nowcast aktif. Tautan kedua tidak dapat diakses; laporan alternatif sudah berakhir pukul 08.00 WIB.",
+        "discovered": 1,
         "original_opened": 0,
         "eligible": 0,
         "added": 0,
         "duplicate": 0,
-        "rejected": 0,
+        "rejected": 1,
         "deferred_unverified": 0,
-        "reason": "Halaman utama tidak menampilkan nowcast aktif; jalur kedua tidak bisa dibuka, kebaruan belum terkonfirmasi penuh.",
         "examples": [
           "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/35",
           "https://www.bmkg.go.id/alerts/nowcast/id"
@@ -73,6 +73,7 @@
       },
       "SRC-006": {
         "status": "partial",
+        "reason": "Indeks BPBD menampilkan arsip 2025; daftar Pemkot dan Pusdalops tidak menyediakan cakupan kejadian bertanggal yang dapat diperiksa.",
         "discovered": null,
         "original_opened": 0,
         "eligible": 0,
@@ -80,7 +81,6 @@
         "duplicate": 0,
         "rejected": null,
         "deferred_unverified": null,
-        "reason": "BPBD menampilkan arsip 2025, daftar Pemkot tidak tampil, dan Pusdalops tidak menampilkan daftar kejadian bertanggal.",
         "examples": [
           "https://bpbd.surabaya.go.id/",
           "https://www.surabaya.go.id/id/berita",
@@ -93,29 +93,29 @@
       },
       "SRC-008": {
         "status": "partial",
+        "reason": "Artikel panduan masuk tanpa mengklaim adanya insiden baru. Dua artikel di luar jendela; klaim spesifik malware iPhone ditahan karena rincian dan mitigasi belum diverifikasi dari sumber primer.",
         "discovered": null,
-        "original_opened": 5,
-        "eligible": 0,
-        "added": 0,
+        "original_opened": 4,
+        "eligible": 1,
+        "added": 1,
         "duplicate": 0,
-        "rejected": 4,
+        "rejected": 2,
         "deferred_unverified": 1,
-        "reason": "Klaim baru malware iPhone belum dikonfirmasi sumber primer yang sesuai. Empat artikel dibuka tetapi terbit di luar jendela enam jam; halaman indeks kedua tidak aktual.",
         "examples": [
           "https://inet.detik.com/indeks",
-          "https://inet.detik.com/security/d-8822667/ngeri-ribuan-iphone-kena-malware-cuma-gara-gara-gambar-logo"
+          "https://inet.detik.com/cyberlife/d-8822758/libur-tahun-baru-awas-jebakan-nonton-film-gratis-di-indoxxi-dan-lk21"
         ]
       },
       "SRC-009": {
         "status": "partial",
+        "reason": "Artikel evakuasi di Taman dan penutupan layanan SIM masuk. Dispensasi SIM tidak dimuat karena sumber berbeda mengenai batas akhir; Gempas dideduplikasi; rangkuman gempa tidak menunjukkan perubahan lokal terverifikasi.",
         "discovered": null,
-        "original_opened": 2,
-        "eligible": 0,
-        "added": 0,
-        "duplicate": 0,
-        "rejected": 1,
-        "deferred_unverified": 2,
-        "reason": "SIM belum terkonfirmasi primer atau independen. Pembersihan limbah Mojokerto terbit di luar jendela enam jam. Rangkuman gempa belum diverifikasi sebagai perubahan material yang unik.",
+        "original_opened": 4,
+        "eligible": 2,
+        "added": 2,
+        "duplicate": 1,
+        "rejected": null,
+        "deferred_unverified": 1,
         "examples": [
           "https://www.detik.com/jatim/berita/indeks",
           "https://www.detik.com/jatim/berita/d-8822492/sim-mati-saat-tahun-baru-2027-ini-jadwal-layanan-cak-bhabin-surabaya"
@@ -139,21 +139,21 @@
       },
       "local_discovery": {
         "status": "partial",
+        "reason": "Pencarian gabungan dilakukan untuk mobilitas, utilitas, keselamatan dan layanan. Temuan Gempas dan SIM ditangani lewat polling sumber; kesehatan layanan tidak dapat disimpulkan.",
         "discovered": null,
-        "original_opened": 1,
+        "original_opened": 0,
         "eligible": 0,
         "added": 0,
-        "duplicate": 0,
+        "duplicate": 2,
         "rejected": null,
         "deferred_unverified": null,
-        "reason": "Cakupan mobilitas, utilitas, keselamatan dan layanan belum lengkap. Rujukan SIM sama dengan SRC-009; hasil maritim bukan prakiraan kota.",
         "examples": [
-          "https://www.detik.com/jatim/berita/d-8822492/sim-mati-saat-tahun-baru-2027-ini-jadwal-layanan-cak-bhabin-surabaya",
-          "https://www.surabaya.go.id/id/berita/26111/bpbd-surabaya-minta-warga-waspada-cuaca-ekstrem-hingga-4-januari-2027"
+          "https://www.suarasurabaya.net/kelanakota/2027/dua-meninggal-dalam-kecelakaan-mobil-di-tol-gempol-pasuruan-km-801/",
+          "https://www.detik.com/jatim/berita/d-8822492/sim-mati-saat-tahun-baru-2027-ini-jadwal-layanan-cak-bhabin-surabaya"
         ]
       }
     },
-    "note": "Riset berhenti pada cutoff 120 detik sejak INIT. Checkpoint tidak dimajukan; byte feed dan kolom distribusi eksternal dipertahankan."
+    "note": "Riset opsional diakhiri menjelang batas 120 detik sejak INIT untuk validasi dan penulisan. Cakupan parsial; checkpoint dan kolom distribusi eksternal tidak diubah."
   },
   "recent_delivery_metadata": [
     {
@@ -554,6 +554,57 @@
       "source_time": "2027-01-01T00:10:00+07:00",
       "canonical_url": "https://www.detik.com/jatim/wisata/d-8822524/ganti-tahun-wisata-perahu-kalimas-surabaya-punya-wajah-baru",
       "added_at": "2027-01-01T05:16:38+07:00",
+      "status": "in_rss_not_verified_imported"
+    },
+    {
+      "guid": "urn:surabaya-news:detikjatim:8822783",
+      "category": "P2",
+      "source_id": "SRC-009",
+      "event_key": "taman-sidoarjo-mobil-sungai-pelayaran-2027-01-01",
+      "source_time": "2027-01-01T10:00:00+07:00",
+      "canonical_url": "https://www.detik.com/jatim/berita/d-8822783/sopir-ngantuk-toyota-yaris-tercebur-ke-sungai-pelayaran-sidoarjo",
+      "added_at": "2027-01-01T10:15:35+07:00",
+      "status": "in_rss_not_verified_imported"
+    },
+    {
+      "guid": "urn:surabaya-news:detikinet:8822758",
+      "category": "P2",
+      "source_id": "SRC-008",
+      "event_key": "panduan-keamanan-streaming-libur-tahun-baru-2027",
+      "source_time": "2027-01-01T09:45:00+07:00",
+      "canonical_url": "https://inet.detik.com/cyberlife/d-8822758/libur-tahun-baru-awas-jebakan-nonton-film-gratis-di-indoxxi-dan-lk21",
+      "added_at": "2027-01-01T10:15:35+07:00",
+      "status": "in_rss_not_verified_imported"
+    },
+    {
+      "guid": "urn:surabaya-news:ss:2027-01-01:tanggulangin-penyidikan-narkotika",
+      "category": "P2",
+      "source_id": "SRC-002",
+      "event_key": "sidoarjo-tanggulangin-penyidikan-narkotika-2027-01-01",
+      "source_time": "2027-01-01T09:43:00+07:00",
+      "canonical_url": "https://www.suarasurabaya.net/kelanakota/2027/polresta-sidoarjo-tangkap-dua-terduga-pengedar-sabu-sabu-di-tanggulangin/",
+      "added_at": "2027-01-01T10:15:35+07:00",
+      "status": "in_rss_not_verified_imported"
+    },
+    {
+      "guid": "urn:surabaya-news:ss:2027-01-01:gempas-km801",
+      "category": "P2",
+      "source_id": "SRC-002",
+      "event_key": "gempas-km801-kecelakaan-2027-01-01",
+      "source_time": "2027-01-01T08:24:00+07:00",
+      "canonical_url": "https://www.suarasurabaya.net/kelanakota/2027/dua-meninggal-dalam-kecelakaan-mobil-di-tol-gempol-pasuruan-km-801/",
+      "added_at": "2027-01-01T10:15:35+07:00",
+      "status": "in_rss_not_verified_imported"
+    },
+    {
+      "guid": "urn:surabaya-news:detikjatim:8822492",
+      "category": "P2",
+      "source_id": "SRC-009",
+      "event_key": "surabaya-sim-cak-bhabin-2027-01-01",
+      "source_time": "2027-01-01T05:30:00+07:00",
+      "expires_at": "2027-01-02T00:00:00+07:00",
+      "canonical_url": "https://www.detik.com/jatim/berita/d-8822492/sim-mati-saat-tahun-baru-2027-ini-jadwal-layanan-cak-bhabin-surabaya",
+      "added_at": "2027-01-01T10:15:35+07:00",
       "status": "in_rss_not_verified_imported"
     }
   ],
