@@ -2,34 +2,34 @@
   "schema_version": 1,
   "mode": "live_rss",
   "last_run": {
-    "started_at": "2027-01-02T00:12:17+07:00",
-    "at_wib": "2027-01-02T00:15:04+07:00",
+    "started_at": "2027-01-02T02:12:17+07:00",
+    "at_wib": "2027-01-02T02:14:20+07:00",
     "trigger": "schedule",
-    "slot_wib": "00:00",
+    "slot_wib": "02:00",
     "mode": "live_rss",
     "result": "prepared_for_github_verification",
-    "added": 0,
-    "removed_expired": 3,
+    "added": 1,
+    "removed_expired": 0,
     "removed_superseded": 0,
     "removed_non_news": 0,
     "retained": 31,
-    "total_items": 31,
+    "total_items": 32,
     "categories": {
       "P1": 1,
       "P2": 30,
-      "P4": 0
+      "P4": 1
     },
     "added_categories": {
       "P1": 0,
       "P2": 0,
-      "P4": 0
+      "P4": 1
     },
     "coverage_complete": false,
-    "editorial_outcome": "INSUFFICIENT_COVERAGE",
+    "editorial_outcome": "NEWS_ADDED",
     "curation_audit": {
       "SRC-004": {
         "status": "partial",
-        "reason": "Halaman utama tidak menampilkan waktu berlaku; kanal cadangan tidak dapat diakses.",
+        "reason": "Laman utama tidak menampilkan peringatan aktif, tetapi jam pemutakhiran tidak terbaca dan kanal cadangan tidak dapat diakses.",
         "discovered": null,
         "original_opened": 1,
         "eligible": 0,
@@ -44,36 +44,49 @@
       },
       "SRC-002": {
         "status": "partial",
-        "reason": "Indeks pertama terbuka, tetapi cap waktu dan cakupan tidak dapat dikonfirmasi.",
-        "discovered": null,
+        "reason": "Halaman pertama berhenti pada 21.57 WIB; laporan Benowo sudah ada di RSS.",
+        "discovered": 1,
         "original_opened": 0,
         "eligible": 0,
         "added": 0,
-        "duplicate": null,
+        "duplicate": 1,
         "rejected": null,
         "deferred_unverified": null,
         "examples": [
-          "https://www.suarasurabaya.net/kelanakota/"
+          "https://www.suarasurabaya.net/kelanakota/",
+          "https://www.suarasurabaya.net/kelanakota/2027/benowo-dan-pakal-surabaya-banjir-rel-kereta-api-tergenang/"
         ]
       },
       "local_discovery": {
         "status": "partial",
-        "reason": "Imbauan BPBD di luar batas usia; catatan BMKG tidak mengonfirmasi gangguan masih aktif.",
-        "discovered": null,
-        "original_opened": 2,
+        "reason": "Imbauan BPBD melewati batas usia; pencarian tidak mengonfirmasi gangguan aktif yang baru.",
+        "discovered": 1,
+        "original_opened": 1,
         "eligible": 0,
         "added": 0,
-        "duplicate": null,
+        "duplicate": 0,
         "rejected": 1,
-        "deferred_unverified": 1,
+        "deferred_unverified": 0,
         "examples": [
-          "https://surabaya.go.id/id/berita/26111/bpbd-surabaya-minta-warga-waspada-cuaca-ekstrem-hingga-4-januari-2027",
-          "https://pikacu.bmkg.go.id/bencana"
+          "https://www.surabaya.go.id/id/berita/26111/bpbd-surabaya-minta-warga-waspada-cuaca-ekstrem-hingga-4-januari-2027"
+        ]
+      },
+      "SRC-001": {
+        "status": "complete",
+        "reason": "Tanggal Masehi, tanggal Hijriah, kota dan enam waktu sesuai feed sumber.",
+        "discovered": 1,
+        "original_opened": 1,
+        "eligible": 1,
+        "added": 1,
+        "duplicate": 0,
+        "rejected": 0,
+        "deferred_unverified": 0,
+        "examples": [
+          "https://raw.githubusercontent.com/xilverkamui/rss-prayer-times/main/output/prayer_times_surabaya.xml"
         ]
       }
     },
     "not_checked": [
-      "SRC-001",
       "SRC-003",
       "SRC-005",
       "SRC-006",
@@ -88,6 +101,9 @@
     "source_checkpoints": {
       "SRC-004": {
         "last_complete_successful_poll_at": "2027-01-01T22:14:35+07:00"
+      },
+      "SRC-001": {
+        "last_complete_successful_poll_at": "2027-01-02T02:14:20+07:00"
       }
     },
     "event_synthesis": {
@@ -96,7 +112,7 @@
       "ugc_details_used": 0,
       "skipped_for_budget": 0
     },
-    "note": "Jam tenang; tidak ada P1 baru terverifikasi. Jadwal sholat baru belum jatuh tempo. Checkpoint tidak dimajukan."
+    "note": "Jam tenang; jadwal sholat terverifikasi. Tidak ada P1 baru terverifikasi; checkpoint pemantauan parsial tidak dimajukan."
   },
   "recent_delivery_metadata": [
     {
@@ -148,18 +164,6 @@
       "removed_at": "2027-01-01T23:15:06+07:00"
     },
     {
-      "guid": "jadwal-sholat-surabaya-2026-12-31",
-      "category": "P4",
-      "source_id": "SRC-001",
-      "event_key": "prayer-surabaya-2026-12-31",
-      "source_time": "2026-12-30T05:45:25+07:00",
-      "expires_at": "2027-01-01T00:00:00+07:00",
-      "canonical_url": "https://github.com/xilverkamui/rss-prayer-times#2026-12-31",
-      "added_at": "2026-12-31T07:49:36+07:00",
-      "status": "removed",
-      "removed_at": "2027-01-01T00:59:57+07:00"
-    },
-    {
       "guid": "urn:surabaya-news:detikjatim:8820852",
       "category": "P2",
       "source_id": "SRC-009",
@@ -188,18 +192,6 @@
       "canonical_url": "https://inet.detik.com/business/d-8820886/indonesia-bantah-ekspor-ulang-chip-nvidia-ke-china-ini-penjelasannya",
       "added_at": "2026-12-31T07:49:36+07:00",
       "status": "in_feed"
-    },
-    {
-      "source_id": "SRC-008",
-      "guid": "urn:surabaya-news:detikinet:8820901",
-      "event_key": "google-doodle-malam-tahun-baru-2026-12-31",
-      "source_time": "2026-12-31T08:45:00+07:00",
-      "expires_at": "2027-01-01T00:00:00+07:00",
-      "canonical_url": "https://inet.detik.com/cyberlife/d-8820901/google-doodle-hari-ini-sambut-malam-tahun-baru-2027-ada-kembang-api",
-      "category": "P2",
-      "added_at": "2026-12-31T09:16:40+07:00",
-      "status": "removed",
-      "removed_at": "2027-01-01T00:59:57+07:00"
     },
     {
       "source_id": "SRC-009",
@@ -596,6 +588,25 @@
       "source_time": "2027-01-01T18:44:00+07:00",
       "added_at": "2027-01-01T21:16:04+07:00",
       "status": "in_feed"
+    },
+    {
+      "source_id": "SRC-001",
+      "guid": "jadwal-sholat-surabaya-2027-01-02",
+      "category": "P4",
+      "event_key": "jadwal-sholat-surabaya-2027-01-02",
+      "source_time": "2027-01-01T05:43:45+07:00",
+      "expires_at": "2027-01-03T00:00:00+07:00",
+      "canonical_url": "https://github.com/xilverkamui/rss-prayer-times#2027-01-02",
+      "added_at": "2027-01-02T02:14:20+07:00",
+      "status": "in_feed",
+      "sources": [
+        {
+          "name": "Kemenag melalui RSS Prayer Times Surabaya",
+          "role": "lead",
+          "url": "https://github.com/xilverkamui/rss-prayer-times#2027-01-02",
+          "source_time_wib": "2027-01-01T05:43:45+07:00"
+        }
+      ]
     }
   ]
 }
