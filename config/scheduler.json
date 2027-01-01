@@ -90,6 +90,33 @@
     "source_rules": "config/sources.json#local_discovery",
     "p2_release": "immediately_after_verification_on_due_poll"
   },
+  "event_synthesis": {
+    "enabled": true,
+    "applies_to": "P1 and P2 events from local sources or local_discovery in the priority areas",
+    "excluded": [
+      "P4",
+      "SRC-003",
+      "SRC-004 alerts",
+      "SRC-008"
+    ],
+    "rules": "guidelines/editorial-policy.md#penggabungan-sumber-per-kejadian",
+    "target_sources_per_event": 2,
+    "max_sources_per_event": 4,
+    "max_supporting_batches_per_run": 1,
+    "single_source_item_allowed": true,
+    "delay_item_for_more_sources": false,
+    "summary_words_multi_source": [
+      40,
+      90
+    ],
+    "ugc": {
+      "allowed_as": "labelled_supporting_detail",
+      "label": "Belum terkonfirmasi",
+      "max_age_hours": 6,
+      "can_be_only_source": false,
+      "can_trigger_revision": false
+    }
+  },
   "execution": {
     "write_priority": "mandatory_after_validation",
     "initial_candidate_collection_target_seconds": 45,

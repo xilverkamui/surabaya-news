@@ -18,13 +18,26 @@ Hybrid Curated News, multiwilayah dengan prioritas awal Surabaya Raya, untuk mas
 ## Verifikasi dan koreksi
 - A — Sumber primer/resmi: periksa otoritas, tanggal, cakupan wilayah, dan konteks. Informasi resmi yang jelas dapat cukup untuk topik sesuai kewenangannya.
 - B — Media jurnalistik: periksa artikel asli, atribusi, waktu, dan bukti. Klaim sensitif/berisiko atau simpang siur memerlukan sumber primer atau konfirmasi independen.
-- C — Akun komunitas/UGC: gunakan sebagai petunjuk; jangan publikasi klaim material sebelum diverifikasi oleh sumber tepercaya yang independen.
+- C — Akun komunitas/UGC: gunakan sebagai petunjuk. Klaim yang belum diverifikasi sumber tepercaya hanya boleh tampil sebagai detail pendukung berlabel "Belum terkonfirmasi" sesuai bagian Penggabungan sumber per kejadian.
 - Jika informasi material berubah, koreksi secara terbuka dan jelas. Jangan menghapus jejak kesalahan hanya untuk menyembunyikannya.
 - Deduplikasi lintas sumber berdasarkan kejadian dan URL kanonik; satu kejadian dapat dipublikasikan kembali jika terdapat perubahan substantif yang dijelaskan.
 ## Keputusan yang perlu dikonfirmasi
-Rincian content pillars, topik yang dikecualikan, batas wilayah nasional/internasional, dan contoh ambang P1 lebih lanjut tetap dapat disempurnakan. Informasi dengan klaim material belum terverifikasi ditahan.
+Rincian content pillars, topik yang dikecualikan, batas wilayah nasional/internasional, dan contoh ambang P1 lebih lanjut tetap dapat disempurnakan. Informasi dengan klaim material belum terverifikasi ditahan, kecuali detail info warga berlabel yang memenuhi aturan di bawah.
 
 Cakupan prioritas: Surabaya Selatan (Jambangan, Gunungsari, HR Muhammad, Wonokromo), lalu Surabaya lainnya, Sidoarjo, Gresik dan Mojokerto termasuk penghubung jalan, tol, rel. Aturan operasional ini berlaku untuk kurasi RSS produksi, bukan izin mengubah distribusi eksternal.
 
 ## Pencarian proaktif lokal
-Cari lalu lintas, gangguan tol/rel, event/demo berdampak mobilitas, listrik, air, bencana dan pemberitahuan layanan dengan topik dan area dalam config/sources.json. Prioritaskan temuan 6 jam terakhir; validasi waktu kejadian dan sumber, dampak yang masih berlaku serta URL asli. P1 maksimal 24 jam dan harus aktif; P2 menggunakan freshness sejak polling berhasil terakhir yang berhak merilis P2, maksimal 24 jam; bila belum ada polling terverifikasi gunakan lookback 6 jam. Retensi feed 72 jam bukan jendela pengambilan berita. Jangan menambah ulang berita lama. Pencarian tidak mengesampingkan aktivasi sumber atau verifikasi. Tidak ditemukan laporan bukan bukti kondisi normal; jangan buat item kosong.
+Cari lalu lintas, gangguan tol/rel, event/demo berdampak mobilitas, listrik, air, bencana dan pemberitahuan layanan dengan topik dan area dalam config/sources.json. Prioritaskan temuan 6 jam terakhir; validasi waktu kejadian dan sumber, dampak yang masih berlaku serta URL asli. P1 maksimal 24 jam dan harus aktif; P2 menggunakan freshness sejak polling berhasil terakhir yang berhak merilis P2, maksimal 24 jam; bila belum ada polling terverifikasi gunakan lookback 6 jam. Retensi feed 72 jam bukan jendela pengambilan berita. Jangan menambah ulang berita lama. Pencarian tidak mengubah status aktivasi polling sumber dan tidak mengesampingkan verifikasi; sumber di luar registry hanya dipakai sesuai bagian di bawah. Tidak ditemukan laporan bukan bukti kondisi normal; jangan buat item kosong.
+
+## Penggabungan sumber per kejadian
+Berlaku untuk P1 dan P2 lokal di area prioritas. Tidak berlaku untuk P4, peringatan dini BMKG (SRC-004), dan teknologi nasional (SRC-008). Nilai batas ada di `event_synthesis` pada config/scheduler.json.
+
+- **Satu kejadian, satu item.** Kelompokkan temuan berdasarkan jenis kejadian, lokasi, dan waktu kejadian sebelum menulis. Jangan membuat item terpisah per media untuk kejadian yang sama, dan jangan menggabungkan kejadian berbeda menjadi digest.
+- **Cari pelengkap.** Setelah sumber utama terverifikasi, cari sumber lain untuk mengisi yang belum ada: penyebab, area dan dampak, status terbaru, masa berlaku, alternatif, atau pernyataan resmi. Dahulukan P1, lalu P2 yang berdampak pada mobilitas, keselamatan, dan layanan publik.
+- **Jangan menunda.** Item dengan satu sumber yang memenuhi syarat tetap terbit. Jika pelengkap tidak ditemukan atau waktu riset habis, terbitkan yang sudah terverifikasi.
+- **Sumber utama:** sumber aktif di registry, atau halaman asli instansi resmi yang berwenang. Media tepercaya di luar registry (redaksi jelas, artikel asli bertanggal, bukan agregator) boleh menjadi sumber pendukung, atau sumber utama bila dikonfirmasi satu sumber independen lain.
+- **Independensi.** Beberapa media yang mengutip rilis atau narasumber yang sama dihitung sebagai satu konfirmasi.
+- **Buka setiap sumber.** Hanya cantumkan sumber yang halaman aslinya dibuka dan faktanya dipakai di item. Snippet pencarian bukan sumber.
+- **Data berbeda.** Pakai keterangan instansi yang berwenang dan paling baru. Jika belum jelas, sebutkan perbedaannya beserta sumber masing-masing. Jangan merata-rata, memilih angka paling dramatis, atau menyimpulkan sendiri.
+- **Info warga.** Hanya dari halaman publik, berusia maksimal 6 jam, dengan lokasi dan waktu jelas, untuk kejadian yang sudah punya sumber utama terverifikasi. Tulis dalam kalimat terpisah yang diawali "Belum terkonfirmasi:". Jangan pakai di judul, sebagai dasar klasifikasi P1, atau untuk korban, dugaan tindak pidana, tuduhan, dan identitas orang. Jangan menyebut nama atau akun warga.
+- **Perkembangan berikutnya.** Fakta material baru dari sumber terverifikasi menjadi item revisi dengan GUID tersendiri dan judul yang menjelaskan perubahannya. Sumber tambahan yang hanya mengulang fakta lama, atau info warga saja, tidak memicu item baru.
