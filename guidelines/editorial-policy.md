@@ -42,3 +42,11 @@ Berlaku untuk P1 dan P2 lokal di area prioritas. Tidak berlaku untuk P4, peringa
 - **Data berbeda.** Pakai keterangan instansi yang berwenang dan paling baru. Jika belum jelas, sebutkan perbedaannya dan asal tiap data di dalam kalimat. Jangan merata-rata, memilih angka paling dramatis, atau menyimpulkan sendiri.
 - **Info warga.** Hanya dari halaman publik, berusia maksimal 6 jam, dengan lokasi dan waktu jelas, untuk kejadian yang sudah punya sumber utama terverifikasi. Tulis dalam kalimat terpisah yang diawali "Belum terkonfirmasi:". Jangan pakai di judul, sebagai dasar klasifikasi P1, atau untuk korban, dugaan tindak pidana, tuduhan, dan identitas orang. Jangan menyebut nama atau akun warga.
 - **Perkembangan berikutnya.** Fakta material baru dari sumber terverifikasi menjadi item revisi dengan GUID tersendiri dan judul yang menjelaskan perubahannya. Sumber tambahan yang hanya mengulang fakta lama, atau info warga saja, tidak memicu item baru.
+
+## Insight AI
+Saran praktis buatan AI pada slot 04, 08, 12, 16 dan 20 WIB, paling banyak satu item per slot. Insight adalah interpretasi, bukan berita, sehingga wajib diberi keterangan AI.
+
+- **Dasar:** hanya item lokal di feed yang masih berlaku, termasuk prakiraan dan peringatan BMKG serta item yang ditambahkan pada run yang sama. Sebutkan fakta dasarnya di tiap saran. Tidak ada riset tambahan dan tidak ada fakta baru.
+- **Isi:** tindakan yang bisa langsung dilakukan pembaca pada periode slot itu. Ikuti fokus per jam di config/sources.json.
+- **Lewati** bila tidak ada dasar yang masih berlaku, atau sarannya sama dengan insight sebelumnya tanpa perubahan kondisi. Jangan membuat saran umum sebagai pengisi.
+- **Jangan** memakai info warga, berita teknologi, atau kasus kriminal sebagai dasar; jangan memberi nasihat medis, hukum atau keuangan; jangan menyebut rute alternatif yang tidak ada di sumber; jangan menyatakan kondisi aman atau lancar.

@@ -117,6 +117,29 @@
       "can_trigger_revision": false
     }
   },
+  "ai_insight": {
+    "enabled": true,
+    "category": "P4",
+    "slots": [
+      "04:00",
+      "08:00",
+      "12:00",
+      "16:00",
+      "20:00"
+    ],
+    "max_items_per_slot": 1,
+    "insights_per_item": [
+      1,
+      2
+    ],
+    "max_words": 80,
+    "basis": "valid_local_items_in_feed_only",
+    "extra_research_allowed": false,
+    "skip_if_no_new_basis": true,
+    "expires_at": "next_slot",
+    "guid_pattern": "urn:surabaya-news:insight:YYYY-MM-DD:HH",
+    "link": "https://github.com/xilverkamui/surabaya-news#insight-ai"
+  },
   "execution": {
     "write_priority": "mandatory_after_validation",
     "initial_candidate_collection_target_seconds": 45,
@@ -184,6 +207,8 @@
     "target_total_run_seconds": 180,
     "max_fallback_batches_per_source_or_local_discovery_per_run": 1,
     "optional_request_timeout_seconds": 20,
+    "max_original_pages_per_run": 12,
+    "max_research_rounds_per_run": 3,
     "external_delivery_checks": false
   }
 }

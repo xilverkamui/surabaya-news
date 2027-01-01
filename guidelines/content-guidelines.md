@@ -42,8 +42,22 @@ Tampilkan data yang terbaca dan sebutkan dalam satu kalimat apa yang belum terse
 Contoh format (isi rekaan, bukan prakiraan):
 
 ```
-BMKG memperkirakan hujan ringan di Kecamatan A pada Sabtu (2/1). Suhu pukul 04.00–08.00 WIB sekitar 25–26°C. Kondisi cuaca per jam belum tersedia.
+BMKG memperkirakan hujan ringan di Surabaya Selatan pada Sabtu (2/1). Suhu pukul 04.00–08.00 WIB sekitar 25–26°C. Kondisi cuaca per jam belum tersedia.
 
 Sumber: BMKG
 Waktu sumber: prakiraan per jam 1 Januari 2027, 19.00 WIB; prakiraan harian jam tidak tercantum
+```
+
+## Format Insight AI
+Satu item berisi 1–2 saran praktis, maksimal sekitar 80 kata. Aturan isi ada di guidelines/editorial-policy.md. Judul diawali "Insight AI:". Keterangan AI menggantikan baris "Sumber:" dan "Waktu sumber:", dan tetap didahului satu baris kosong.
+
+Contoh format (isi rekaan):
+
+```
+Insight AI: antisipasi perjalanan sore
+
+1. Siapkan jas hujan dan waktu tempuh lebih panjang. BMKG memperingatkan potensi hujan lebat di Surabaya Selatan hingga 18.30 WIB.
+2. Penumpang kereta sebaiknya mengecek jadwal sebelum berangkat. KAI masih membatasi kecepatan di lintasan A.
+
+Dibuat otomatis oleh AI dari berita di kanal ini. Cek informasi resmi sebelum mengambil keputusan.
 ```
