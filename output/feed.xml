@@ -5,8 +5,68 @@
     <link>https://github.com/xilverkamui/surabaya-news</link>
     <description>Berita riil terkurasi Surabaya Raya, layanan publik, dan teknologi nasional.</description>
     <language>id-ID</language>
-    <lastBuildDate>Fri, 01 Jan 2027 05:16:06 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 06:15:32 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/xilverkamui/surabaya-news/main/output/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>BMKG: Potensi hujan lebat dan petir di Surabaya hingga 14.30 WIB</title>
+      <link>https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/35</link>
+      <guid isPermaLink="false">urn:surabaya-news:bmkg:nowcast:35:2027-01-01T11:45+07:00</guid>
+      <pubDate>Fri, 01 Jan 2027 06:15:32 +0000</pubDate>
+      <category>P1</category>
+      <description>BMKG memperingatkan potensi hujan sedang hingga lebat disertai petir dan angin kencang mulai pukul 12.15 WIB di Wonokromo, Sawahan, dan Dukuhpakis. Kondisi dapat meluas, antara lain ke Jambangan, Wiyung, dan Gayungan, serta diperkirakan berlangsung hingga pukul 14.30 WIB.
+Sumber: BMKG Jawa Timur
+Waktu sumber: 1 Januari 2027, 11.45 WIB
+https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/35</description>
+      <content:encoded><![CDATA[BMKG memperingatkan potensi hujan sedang hingga lebat disertai petir dan angin kencang mulai pukul 12.15 WIB di Wonokromo, Sawahan, dan Dukuhpakis. Kondisi dapat meluas, antara lain ke Jambangan, Wiyung, dan Gayungan, serta diperkirakan berlangsung hingga pukul 14.30 WIB.<br/>
+Sumber: BMKG Jawa Timur<br/>
+Waktu sumber: 1 Januari 2027, 11.45 WIB<br/>
+https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/35]]></content:encoded>
+    </item>
+    <item>
+      <title>Relawan mahasiswa bantu layanan informasi penumpang di Terminal Purabaya</title>
+      <link>https://www.detik.com/jatim/berita/d-8822966/30-mahasiswa-untag-surabaya-kkn-tematik-di-terminal-purabaya-selama-nataru</link>
+      <guid isPermaLink="false">urn:surabaya-news:detikjatim:8822966</guid>
+      <pubDate>Fri, 01 Jan 2027 06:15:32 +0000</pubDate>
+      <category>P2</category>
+      <description>Sebanyak 30 mahasiswa Untag Surabaya mengikuti program relawan Natal dan Tahun Baru di Terminal Purabaya, Sidoarjo. Menurut pengelola terminal, para relawan membantu petugas di pos informasi, termasuk menjawab pertanyaan penumpang tentang jadwal dan tarif perjalanan.
+Sumber: detikJatim
+Waktu sumber: 1 Januari 2027, 12.45 WIB
+https://www.detik.com/jatim/berita/d-8822966/30-mahasiswa-untag-surabaya-kkn-tematik-di-terminal-purabaya-selama-nataru</description>
+      <content:encoded><![CDATA[Sebanyak 30 mahasiswa Untag Surabaya mengikuti program relawan Natal dan Tahun Baru di Terminal Purabaya, Sidoarjo. Menurut pengelola terminal, para relawan membantu petugas di pos informasi, termasuk menjawab pertanyaan penumpang tentang jadwal dan tarif perjalanan.<br/>
+Sumber: detikJatim<br/>
+Waktu sumber: 1 Januari 2027, 12.45 WIB<br/>
+https://www.detik.com/jatim/berita/d-8822966/30-mahasiswa-untag-surabaya-kkn-tematik-di-terminal-purabaya-selama-nataru]]></content:encoded>
+    </item>
+    <item>
+      <title>Polda Jatim arahkan wisatawan mengecek kondisi jalur di pos pelayanan libur Tahun Baru</title>
+      <link>https://www.detik.com/jatim/berita/d-8822871/wisatawan-jatim-bisa-jalur-rawan-bencana-di-posyan</link>
+      <guid isPermaLink="false">urn:surabaya-news:detikjatim:8822871</guid>
+      <pubDate>Fri, 01 Jan 2027 06:15:32 +0000</pubDate>
+      <category>P2</category>
+      <description>Kapolda Jawa Timur menyarankan warga yang bepergian ke objek wisata selama libur Tahun Baru memanfaatkan pos pelayanan terpadu. Menurut kepolisian, pos tersebut menyediakan informasi kondisi cuaca dan jalan yang dapat dilalui, terutama bagi wisatawan yang menuju kawasan rawan banjir atau longsor.
+Sumber: detikJatim
+Waktu sumber: 1 Januari 2027, 11.15 WIB
+https://www.detik.com/jatim/berita/d-8822871/wisatawan-jatim-bisa-jalur-rawan-bencana-di-posyan</description>
+      <content:encoded><![CDATA[Kapolda Jawa Timur menyarankan warga yang bepergian ke objek wisata selama libur Tahun Baru memanfaatkan pos pelayanan terpadu. Menurut kepolisian, pos tersebut menyediakan informasi kondisi cuaca dan jalan yang dapat dilalui, terutama bagi wisatawan yang menuju kawasan rawan banjir atau longsor.<br/>
+Sumber: detikJatim<br/>
+Waktu sumber: 1 Januari 2027, 11.15 WIB<br/>
+https://www.detik.com/jatim/berita/d-8822871/wisatawan-jatim-bisa-jalur-rawan-bencana-di-posyan]]></content:encoded>
+    </item>
+    <item>
+      <title>iVerify laporkan kampanye pencurian data yang menyasar iPhone</title>
+      <link>https://inet.detik.com/security/d-8822667/ngeri-ribuan-iphone-kena-malware-cuma-gara-gara-gambar-logo</link>
+      <guid isPermaLink="false">urn:surabaya-news:detikinet:8822667</guid>
+      <pubDate>Fri, 01 Jan 2027 06:15:32 +0000</pubDate>
+      <category>P2</category>
+      <description>Perusahaan keamanan iVerify melaporkan kampanye perangkat lunak berbahaya yang menyasar iPhone di lebih dari 90 negara dan wilayah. Pengguna dapat mengurangi risiko dengan memasang pembaruan iOS terbaru yang tersedia untuk perangkat mereka.
+Sumber: detikINET
+Waktu sumber: 1 Januari 2027, 07.30 WIB
+https://inet.detik.com/security/d-8822667/ngeri-ribuan-iphone-kena-malware-cuma-gara-gara-gambar-logo</description>
+      <content:encoded><![CDATA[Perusahaan keamanan iVerify melaporkan kampanye perangkat lunak berbahaya yang menyasar iPhone di lebih dari 90 negara dan wilayah. Pengguna dapat mengurangi risiko dengan memasang pembaruan iOS terbaru yang tersedia untuk perangkat mereka.<br/>
+Sumber: detikINET<br/>
+Waktu sumber: 1 Januari 2027, 07.30 WIB<br/>
+https://inet.detik.com/security/d-8822667/ngeri-ribuan-iphone-kena-malware-cuma-gara-gara-gambar-logo]]></content:encoded>
+    </item>
     <item>
       <title>DLH Surabaya angkut enam ton sampah setelah perayaan Tahun Baru</title>
       <link>https://www.suarasurabaya.net/kelanakota/2027/dlh-surabaya-catat-sampah-tahun-baru-capai-6-ton-120-petugas-dikerahkan-untuk-bersihkan/</link>

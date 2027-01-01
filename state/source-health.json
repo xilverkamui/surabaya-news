@@ -12,8 +12,8 @@
     {
       "id": "SRC-002",
       "status": "limited",
-      "last_checked_wib": "2027-01-01T12:16:06+07:00",
-      "note": "Dua halaman tidak memastikan cakupan P1 24 jam; pembersihan DLH terverifikasi; Gempas awal dan Tanggulangin duplikat.",
+      "last_checked_wib": "2027-01-01T13:15:32+07:00",
+      "note": "Dua halaman indeks diperiksa; cakupan 24 jam belum dipastikan. Laporan DLH sudah ada; dugaan Gempas tidak dihitung sebagai perkembangan terkonfirmasi.",
       "origin": "Newsroom_current_run"
     },
     {
@@ -26,8 +26,8 @@
     {
       "id": "SRC-004",
       "status": "limited",
-      "last_checked_wib": "2027-01-01T12:16:06+07:00",
-      "note": "Halaman utama tidak menampilkan nowcast aktif; jalur alternatif tidak dapat diakses melalui ekstraksi web.",
+      "last_checked_wib": "2027-01-01T13:15:32+07:00",
+      "note": "Nowcast resmi 11.45 WIB masih berlaku hingga 14.30 WIB; jalur alternatif konfigurasi tidak dapat diakses.",
       "origin": "Newsroom_current_run"
     },
     {
@@ -40,8 +40,8 @@
     {
       "id": "SRC-006",
       "status": "limited",
-      "last_checked_wib": "2027-01-01T12:16:06+07:00",
-      "note": "BPBD dan Pusdalops dibuka; indeks Pemkot tanpa daftar bertanggal dan hasil fallback di luar jendela.",
+      "last_checked_wib": "2027-01-01T13:15:32+07:00",
+      "note": "Indeks Pemkot tidak menampilkan daftar bertanggal; BPBD dan Pusdalops belum memastikan cakupan.",
       "origin": "Newsroom_current_run"
     },
     {
@@ -54,15 +54,15 @@
     {
       "id": "SRC-008",
       "status": "limited",
-      "last_checked_wib": "2027-01-01T12:16:06+07:00",
-      "note": "Indeks belum menutup jendela waktu; panduan streaming sudah di RSS.",
+      "last_checked_wib": "2027-01-01T13:15:32+07:00",
+      "note": "Indeks tanpa waktu; panduan streaming sudah ada, dua artikel asli di luar jendela.",
       "origin": "Newsroom_current_run"
     },
     {
       "id": "SRC-009",
       "status": "limited",
-      "last_checked_wib": "2027-01-01T12:16:06+07:00",
-      "note": "Polisi mengonfirmasi pembaruan jumlah korban Gempas; laporan awal dan layanan SIM sudah tercatat, indeks belum lengkap.",
+      "last_checked_wib": "2027-01-01T13:15:32+07:00",
+      "note": "Indeks dengan waktu relatif belum mencakup semua jendela; dua artikel lokal/layanan layak, laporan Gempas mengulang peristiwa tanpa perkembangan terkonfirmasi, Trenggalek tidak berdampak langsung pada area prioritas.",
       "origin": "Newsroom_current_run"
     },
     {
