@@ -4,21 +4,21 @@
   "publisher_import_verified": false,
   "publisher_publication_verified": false,
   "last_run": {
-    "started_at": "2027-01-01T07:12:21+07:00",
-    "at_wib": "2027-01-01T07:15:04+07:00",
+    "started_at": "2027-01-01T08:12:17+07:00",
+    "at_wib": "2027-01-01T08:15:19+07:00",
     "trigger": "schedule",
-    "slot_wib": "07:00",
+    "slot_wib": "08:00",
     "mode": "live_rss",
     "result": "prepared_for_github_verification",
     "added": 0,
     "removed_expired": 2,
     "removed_superseded": 0,
     "removed_non_news": 0,
-    "retained": 28,
-    "total_items": 28,
+    "retained": 26,
+    "total_items": 26,
     "categories": {
       "P1": 1,
-      "P2": 26,
+      "P2": 24,
       "P4": 1
     },
     "added_categories": {
@@ -31,43 +31,63 @@
     "curation_audit": {
       "SRC-001": {
         "status": "not_due",
-        "reason": "Jadwal hari ini sudah ada dalam RSS."
+        "reason": "Jadwal sholat hari ini sudah ada."
       },
       "SRC-002": {
         "status": "partial",
         "discovered": null,
-        "original_opened": 1,
+        "original_opened": 0,
         "eligible": 0,
         "added": 0,
         "duplicate": 0,
-        "rejected": 1,
+        "rejected": null,
         "deferred_unverified": null,
-        "reason": "Indeks tertanggal dan fallback dibaca; laporan perayaan 00.53 di luar jendela P2 dan tidak memuat dampak yang masih berlaku.",
+        "reason": "Indeks bertanggal dan fallback belum menutup jendela; hasil terbaru yang terlihat didominasi acara yang sudah berakhir.",
         "examples": [
           "https://www.suarasurabaya.net/kelanakota/"
         ]
       },
       "SRC-003": {
-        "status": "not_due",
-        "reason": "Bukan slot prakiraan."
+        "status": "partial",
+        "discovered": 1,
+        "original_opened": 1,
+        "eligible": 0,
+        "added": 0,
+        "duplicate": 0,
+        "rejected": 0,
+        "deferred_unverified": 1,
+        "reason": "Prakiraan Jambangan diperbarui 07.00 WIB, tetapi ekstraksi tidak menunjukkan kondisi cuaca per jam yang dapat dicocokkan dengan suhu; observasi tidak dipakai.",
+        "examples": [
+          "https://www.bmkg.go.id/cuaca/prakiraan-cuaca/35.78"
+        ]
       },
       "SRC-004": {
-        "status": "complete",
+        "status": "partial",
         "discovered": 1,
         "original_opened": 1,
         "eligible": 0,
         "added": 0,
         "duplicate": 0,
         "rejected": 1,
-        "deferred_unverified": 0,
-        "reason": "Nowcasting 06.00–08.00 WIB aktif di luar Surabaya Raya; tidak ada area prioritas tercantum.",
+        "deferred_unverified": null,
+        "reason": "Peringatan 06.00–08.00 WIB sudah berakhir dan tidak mencakup Surabaya Raya; jalur BMKG kedua tidak dapat diakses.",
         "examples": [
           "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/35"
         ]
       },
       "SRC-005": {
-        "status": "not_due",
-        "reason": "Bukan slot empat-jam."
+        "status": "partial",
+        "discovered": null,
+        "original_opened": 0,
+        "eligible": 0,
+        "added": 0,
+        "duplicate": 0,
+        "rejected": null,
+        "deferred_unverified": null,
+        "reason": "Beranda dan fallback belum menutup cakupan pengumuman bertanggal.",
+        "examples": [
+          "https://www.pdam-sby.go.id/"
+        ]
       },
       "SRC-006": {
         "status": "partial",
@@ -78,10 +98,9 @@
         "duplicate": 0,
         "rejected": null,
         "deferred_unverified": null,
-        "reason": "Indeks BPBD berisi arsip lama; daftar Pemkot tidak terbaca, fallback tidak menutup cakupan.",
+        "reason": "BPBD menampilkan arsip; daftar Pemkot tidak tampil dan fallback belum menutup cakupan.",
         "examples": [
-          "https://bpbd.surabaya.go.id/",
-          "https://www.surabaya.go.id/id/berita"
+          "https://bpbd.surabaya.go.id/"
         ]
       },
       "SRC-007": {
@@ -91,13 +110,13 @@
       "SRC-008": {
         "status": "partial",
         "discovered": null,
-        "original_opened": 4,
+        "original_opened": 0,
         "eligible": 0,
         "added": 0,
         "duplicate": 0,
-        "rejected": 4,
+        "rejected": null,
         "deferred_unverified": null,
-        "reason": "Indeks tanpa jam dan fallback tidak menutup jendela. Empat artikel asli: tiga di luar pilar teknologi praktis, satu opini lama.",
+        "reason": "Indeks dan fallback tidak memberi cakupan waktu yang terverifikasi.",
         "examples": [
           "https://inet.detik.com/indeks"
         ]
@@ -105,16 +124,15 @@
       "SRC-009": {
         "status": "partial",
         "discovered": null,
-        "original_opened": 4,
+        "original_opened": 2,
         "eligible": 0,
         "added": 0,
         "duplicate": 0,
-        "rejected": 2,
+        "rejected": null,
         "deferred_unverified": 2,
-        "reason": "Dua indeks waktu relatif dan fallback; wisata Gresik tanpa perkembangan, perayaan Sidoarjo lewat, dispensasi SIM belum terkonfirmasi independen, rangkuman gempa belum tuntas diverifikasi.",
+        "reason": "SIM belum dikonfirmasi oleh sumber primer atau independen; rangkuman gempa belum terverifikasi sebagai perkembangan material yang unik.",
         "examples": [
-          "https://www.detik.com/jatim/berita/indeks",
-          "https://www.detik.com/jatim/berita/d-8822492/sim-mati-saat-tahun-baru-2027-ini-jadwal-layanan-cak-bhabin-surabaya"
+          "https://www.detik.com/jatim/berita/indeks"
         ]
       },
       "SRC-010": {
@@ -126,14 +144,6 @@
         "reason": "Tidak aktif."
       },
       "SRC-012": {
-        "status": "not_due",
-        "reason": "Bukan slot diagnostik."
-      },
-      "SRC-013": {
-        "status": "not_due",
-        "reason": "Bukan slot diagnostik."
-      },
-      "local_discovery": {
         "status": "partial",
         "discovered": null,
         "original_opened": 1,
@@ -142,13 +152,41 @@
         "duplicate": 0,
         "rejected": null,
         "deferred_unverified": null,
-        "reason": "Pencarian mobilitas, utilitas, keselamatan dan layanan menghasilkan arsip/perayaan dan petunjuk SIM yang telah diperiksa melalui SRC-009; tidak ada tambahan unik terverifikasi.",
+        "reason": "Indeks dan satu artikel asli dibuka; diagnostik belum konklusif, tidak untuk rilis.",
         "examples": [
-          "https://www.detik.com/jatim/berita/d-8822492/sim-mati-saat-tahun-baru-2027-ini-jadwal-layanan-cak-bhabin-surabaya"
+          "https://www.cnbcindonesia.com/"
+        ]
+      },
+      "SRC-013": {
+        "status": "partial",
+        "discovered": null,
+        "original_opened": 1,
+        "eligible": 0,
+        "added": 0,
+        "duplicate": 0,
+        "rejected": null,
+        "deferred_unverified": null,
+        "reason": "Indeks dan satu artikel asli dibuka; diagnostik belum konklusif, tidak untuk rilis.",
+        "examples": [
+          "https://www.cnbcindonesia.com/tech"
+        ]
+      },
+      "local_discovery": {
+        "status": "partial",
+        "discovered": null,
+        "original_opened": 2,
+        "eligible": 0,
+        "added": 0,
+        "duplicate": 0,
+        "rejected": 2,
+        "deferred_unverified": null,
+        "reason": "Petunjuk SIM Surabaya lama; penyesuaian layanan Sidoarjo dari luar daftar sumber belum dikonfirmasi primer dan pekerjaan pipa yang dilaporkan berakhir pagi ini. Cakupan belum lengkap.",
+        "examples": [
+          "https://suaradesa.co/daerah/tahun-baru-2027-layanan-sim-sidoarjo-tutup-diskon-pdam-berakhir/"
         ]
       }
     },
-    "note": "Kurasi ditutup pada batas anggaran sejak INIT. Dua pengaturan lalu lintas khusus malam pergantian tahun berakhir. Checkpoint tidak dimajukan; status distribusi eksternal dipertahankan."
+    "note": "Pencarian ditutup pada batas 120 detik sejak INIT. Tidak ada checkpoint yang dimajukan; status distribusi eksternal dipertahankan."
   },
   "recent_delivery_metadata": [
     {
@@ -417,7 +455,8 @@
       "canonical_url": "https://www.suarasurabaya.net/kelanakota/2026/5-tempat-gratis-rayakan-malam-tahun-baru-2027-di-surabaya-ada-pesta-kembang-api/",
       "category": "P2",
       "added_at": "2026-12-31T10:16:19+07:00",
-      "status": "in_rss_not_verified_imported"
+      "status": "expired_removed_not_verified_imported",
+      "removed_at": "2027-01-01T08:15:19+07:00"
     },
     {
       "source_id": "SRC-004",
@@ -492,7 +531,8 @@
       "canonical_url": "https://www.suarasurabaya.net/kelanakota/2026/puncak-gelombang-ii-nataru-terminal-purabaya-perkirakan-penumpang-tembus-55-ribu-orang/",
       "category": "P2",
       "added_at": "2026-12-31T14:15:21+07:00",
-      "status": "in_rss_not_verified_imported"
+      "status": "expired_removed_not_verified_imported",
+      "removed_at": "2027-01-01T08:15:19+07:00"
     },
     {
       "source_id": "SRC-004",
