@@ -5,19 +5,31 @@
     <link>https://github.com/xilverkamui/surabaya-news</link>
     <description>Berita riil terkurasi Surabaya Raya, layanan publik, dan teknologi nasional.</description>
     <language>id-ID</language>
-    <lastBuildDate>Fri, 01 Jan 2027 11:15:26 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 12:16:10 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/xilverkamui/surabaya-news/main/output/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
-      <title>BMKG: Waspada hujan lebat dan petir di sebagian Surabaya Raya hingga 18.30 WIB</title>
-      <link>https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/35</link>
-      <guid isPermaLink="false">urn:surabaya-news:bmkg:nowcast:35:2027-01-01T16:35+07:00</guid>
-      <pubDate>Fri, 01 Jan 2027 10:15:18 +0000</pubDate>
+      <title>KAI batasi kecepatan kereta di Benowo, Surabaya</title>
+      <link>https://www.suarasurabaya.net/kelanakota/2027/benowo-dan-pakal-surabaya-banjir-rel-kereta-api-tergenang/</link>
+      <guid isPermaLink="false">urn:surabaya-news:ss:2027-01-01:benowo-pembatasan-kecepatan-ka</guid>
+      <pubDate>Fri, 01 Jan 2027 12:16:10 +0000</pubDate>
       <category>P1</category>
-      <description>BMKG memperingatkan potensi hujan sedang hingga lebat disertai petir dan angin kencang hingga pukul 18.30 WIB, Jumat (1/1). Peringatan mencakup antara lain Krembung dan Jabon (Sidoarjo), Manyar dan Kebomas (Gresik), serta Pacet dan Trawas (Mojokerto). Hujan berpotensi meluas ke sejumlah kecamatan di Surabaya, termasuk Wonocolo, Gayungan, dan Wiyung.
+      <description>KAI Daop 8 Surabaya mengonfirmasi pembatasan kecepatan kereta saat melintasi Benowo pada Jumat sore (1/1). Pembatasan itu disampaikan setelah muncul laporan genangan di Benowo dan Pakal. KAI belum menyebutkan kapan pembatasan berakhir dalam laporan tersebut.
 
-Sumber: BMKG Jawa Timur
-Waktu sumber: 1 Januari 2027, 16.35 WIB</description>
-      <content:encoded><![CDATA[BMKG memperingatkan potensi hujan sedang hingga lebat disertai petir dan angin kencang hingga pukul 18.30 WIB, Jumat (1/1). Peringatan mencakup antara lain Krembung dan Jabon (Sidoarjo), Manyar dan Kebomas (Gresik), serta Pacet dan Trawas (Mojokerto). Hujan berpotensi meluas ke sejumlah kecamatan di Surabaya, termasuk Wonocolo, Gayungan, dan Wiyung.<br/><br/>Sumber: BMKG Jawa Timur<br/>Waktu sumber: 1 Januari 2027, 16.35 WIB]]></content:encoded>
+Sumber: Suara Surabaya
+Waktu sumber: 1 Januari 2027, 18.29 WIB</description>
+      <content:encoded><![CDATA[KAI Daop 8 Surabaya mengonfirmasi pembatasan kecepatan kereta saat melintasi Benowo pada Jumat sore (1/1). Pembatasan itu disampaikan setelah muncul laporan genangan di Benowo dan Pakal. KAI belum menyebutkan kapan pembatasan berakhir dalam laporan tersebut.<br/><br/>Sumber: Suara Surabaya<br/>Waktu sumber: 1 Januari 2027, 18.29 WIB]]></content:encoded>
+    </item>
+    <item>
+      <title>Arus dari Surabaya ke Kota Batu meningkat lewat Singosari</title>
+      <link>https://www.detik.com/jatim/wisata/d-8823297/volume-kendaraan-di-kota-batu-naik-pada-awal-libur-tahun-baru-2027</link>
+      <guid isPermaLink="false">urn:surabaya-news:detikjatim:8823297</guid>
+      <pubDate>Fri, 01 Jan 2027 12:16:10 +0000</pubDate>
+      <category>P2</category>
+      <description>Polres Batu mencatat arus kendaraan menuju Kota Batu meningkat sejak sekitar pukul 13.00 WIB pada Jumat (1/1). Arus tertinggi datang dari arah Surabaya melalui pintu keluar Tol Singosari dan Karangploso. Polisi menempatkan tim pengurai di titik rawan padat dan memperkirakan arus masuk tetap meningkat hingga Sabtu (2/1).
+
+Sumber: detikJatim
+Waktu sumber: 1 Januari 2027, 17.28 WIB</description>
+      <content:encoded><![CDATA[Polres Batu mencatat arus kendaraan menuju Kota Batu meningkat sejak sekitar pukul 13.00 WIB pada Jumat (1/1). Arus tertinggi datang dari arah Surabaya melalui pintu keluar Tol Singosari dan Karangploso. Polisi menempatkan tim pengurai di titik rawan padat dan memperkirakan arus masuk tetap meningkat hingga Sabtu (2/1).<br/><br/>Sumber: detikJatim<br/>Waktu sumber: 1 Januari 2027, 17.28 WIB]]></content:encoded>
     </item>
     <item>
       <title>Dindik Jatim libatkan kejaksaan dalam pengawasan dana BOS dan BOP</title>

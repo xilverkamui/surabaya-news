@@ -12,8 +12,8 @@
     {
       "id": "SRC-002",
       "status": "limited",
-      "last_checked_wib": "2027-01-01T18:15:26+07:00",
-      "note": "Indeks bertanggal; tautan salah label menuju berita Dindik yang sudah ada. Halaman lanjutan tidak menampilkan daftar. Kandidat lain belum terverifikasi.",
+      "last_checked_wib": "2027-01-01T19:16:10+07:00",
+      "note": "KAI mengonfirmasi pembatasan kecepatan di Benowo. Dindik dan KBS telah tercakup; cakupan indeks belum lengkap.",
       "origin": "Newsroom_current_run"
     },
     {
@@ -26,8 +26,8 @@
     {
       "id": "SRC-004",
       "status": "ok",
-      "last_checked_wib": "2027-01-01T18:15:26+07:00",
-      "note": "Nowcast 16.35 WIB hingga 18.30 WIB tidak berubah dan sudah ada di feed.",
+      "last_checked_wib": "2027-01-01T19:16:10+07:00",
+      "note": "Halaman BMKG menyatakan tidak ada nowcast aktif; alert 18.30 WIB kedaluwarsa. Halaman alternatif tidak dapat diakses.",
       "origin": "Newsroom_current_run"
     },
     {
@@ -40,8 +40,8 @@
     {
       "id": "SRC-006",
       "status": "limited",
-      "last_checked_wib": "2027-01-01T18:15:26+07:00",
-      "note": "Beranda BPBD terbuka pada batch awal; ekstraksi lanjutan tidak tersedia dan indeks Pemkot tanpa daftar kejadian.",
+      "last_checked_wib": "2027-01-01T19:16:10+07:00",
+      "note": "Beranda BPBD terbuka, indeks Pemkot tanpa daftar. Temuan pencarian sudah di luar jendela.",
       "origin": "Newsroom_current_run"
     },
     {
@@ -54,15 +54,15 @@
     {
       "id": "SRC-008",
       "status": "limited",
-      "last_checked_wib": "2027-01-01T18:15:26+07:00",
-      "note": "Indeks tanpa jam; Merindo sudah tercakup. Kandidat lain belum dibuka sebelum cutoff.",
+      "last_checked_wib": "2027-01-01T19:16:10+07:00",
+      "note": "Indeks terbuka, tetapi kandidat dan cakupan waktu belum diverifikasi.",
       "origin": "Newsroom_current_run"
     },
     {
       "id": "SRC-009",
       "status": "limited",
-      "last_checked_wib": "2027-01-01T18:15:26+07:00",
-      "note": "Indeks berwaktu relatif; halaman lanjut dan satu artikel Tol Gempas dibuka, tetapi perkembangan material belum terverifikasi.",
+      "last_checked_wib": "2027-01-01T19:16:10+07:00",
+      "note": "Arus Surabaya–Batu terverifikasi; laporan sampah duplikat. Cakupan indeks belum lengkap.",
       "origin": "Newsroom_current_run"
     },
     {
@@ -96,8 +96,8 @@
   ],
   "local_discovery": {
     "status": "limited",
-    "last_checked_wib": "2027-01-01T18:15:26+07:00",
-    "origin": "Newsroom_current_run",
-    "note": "Temuan berupa laporan lama dan petunjuk komunitas tanpa konfirmasi; cakupan wilayah belum lengkap."
+    "last_checked_wib": "2027-01-01T19:16:10+07:00",
+    "note": "Pencarian mobilitas, keselamatan, utilitas dan layanan menemukan laporan lama atau sudah tercakup; cakupan wilayah belum terverifikasi.",
+    "origin": "Newsroom_current_run"
   }
 }

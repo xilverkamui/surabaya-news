@@ -4,30 +4,30 @@
   "publisher_import_verified": false,
   "publisher_publication_verified": false,
   "last_run": {
-    "started_at": "2027-01-01T18:12:17+07:00",
-    "at_wib": "2027-01-01T18:15:26+07:00",
+    "started_at": "2027-01-01T19:12:17+07:00",
+    "at_wib": "2027-01-01T19:16:10+07:00",
     "trigger": "schedule",
-    "slot_wib": "18:00",
+    "slot_wib": "19:00",
     "mode": "live_rss",
     "result": "prepared_for_github_verification",
-    "added": 0,
-    "removed_expired": 10,
+    "added": 2,
+    "removed_expired": 1,
     "removed_superseded": 0,
     "removed_non_news": 0,
-    "retained": 31,
-    "total_items": 31,
+    "retained": 30,
+    "total_items": 32,
     "categories": {
       "P1": 1,
-      "P2": 29,
+      "P2": 30,
       "P4": 1
     },
     "added_categories": {
-      "P1": 0,
-      "P2": 0,
+      "P1": 1,
+      "P2": 1,
       "P4": 0
     },
     "coverage_complete": false,
-    "editorial_outcome": "INSUFFICIENT_COVERAGE",
+    "editorial_outcome": "NEWS_ADDED",
     "curation_audit": {
       "SRC-001": {
         "status": "not_due",
@@ -41,20 +41,6 @@
         "deferred_unverified": null,
         "examples": []
       },
-      "SRC-002": {
-        "status": "partial",
-        "reason": "Indeks bertanggal; tautan salah label menuju berita Dindik yang sudah ada. Halaman lanjutan tidak menampilkan daftar. Kandidat lain belum terverifikasi.",
-        "discovered": 10,
-        "original_opened": 1,
-        "eligible": 0,
-        "added": 0,
-        "duplicate": 1,
-        "rejected": null,
-        "deferred_unverified": null,
-        "examples": [
-          "https://www.suarasurabaya.net/kelanakota/"
-        ]
-      },
       "SRC-003": {
         "status": "not_due",
         "reason": "Bukan slot prakiraan.",
@@ -66,20 +52,6 @@
         "rejected": null,
         "deferred_unverified": null,
         "examples": []
-      },
-      "SRC-004": {
-        "status": "complete",
-        "reason": "Nowcast 16.35 WIB hingga 18.30 WIB tidak berubah dan sudah ada di feed.",
-        "discovered": 1,
-        "original_opened": 1,
-        "eligible": 0,
-        "added": 0,
-        "duplicate": 1,
-        "rejected": 0,
-        "deferred_unverified": 0,
-        "examples": [
-          "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/35"
-        ]
       },
       "SRC-005": {
         "status": "not_due",
@@ -93,21 +65,6 @@
         "deferred_unverified": null,
         "examples": []
       },
-      "SRC-006": {
-        "status": "partial",
-        "reason": "Beranda BPBD terbuka pada batch awal; ekstraksi lanjutan tidak tersedia dan indeks Pemkot tanpa daftar kejadian.",
-        "discovered": null,
-        "original_opened": 0,
-        "eligible": 0,
-        "added": 0,
-        "duplicate": null,
-        "rejected": null,
-        "deferred_unverified": null,
-        "examples": [
-          "https://bpbd.surabaya.go.id/",
-          "https://www.surabaya.go.id/id/berita"
-        ]
-      },
       "SRC-007": {
         "status": "inactive",
         "reason": "Tidak aktif.",
@@ -119,35 +76,6 @@
         "rejected": null,
         "deferred_unverified": null,
         "examples": []
-      },
-      "SRC-008": {
-        "status": "partial",
-        "reason": "Indeks tanpa jam; Merindo sudah tercakup. Kandidat lain belum dibuka sebelum cutoff.",
-        "discovered": 20,
-        "original_opened": 0,
-        "eligible": 0,
-        "added": 0,
-        "duplicate": 1,
-        "rejected": null,
-        "deferred_unverified": null,
-        "examples": [
-          "https://inet.detik.com/indeks"
-        ]
-      },
-      "SRC-009": {
-        "status": "partial",
-        "reason": "Indeks berwaktu relatif; halaman lanjut dan satu artikel Tol Gempas dibuka, tetapi perkembangan material belum terverifikasi.",
-        "discovered": null,
-        "original_opened": 1,
-        "eligible": 0,
-        "added": 0,
-        "duplicate": null,
-        "rejected": null,
-        "deferred_unverified": 1,
-        "examples": [
-          "https://www.detik.com/jatim/berita/indeks",
-          "https://www.detik.com/jatim/berita/d-8823296/kecelakaan-xpander-tewaskan-3-orang-ternyata-tabrak-truk-di-tol-gempas"
-        ]
       },
       "SRC-010": {
         "status": "merged",
@@ -197,9 +125,37 @@
         "deferred_unverified": null,
         "examples": []
       },
-      "local_discovery": {
+      "SRC-002": {
         "status": "partial",
-        "reason": "Temuan berupa laporan lama dan petunjuk komunitas tanpa konfirmasi; cakupan wilayah belum lengkap.",
+        "reason": "KAI mengonfirmasi pembatasan kecepatan di Benowo. Dindik dan KBS telah tercakup; cakupan indeks belum lengkap.",
+        "discovered": null,
+        "original_opened": 3,
+        "eligible": 1,
+        "added": 1,
+        "duplicate": 2,
+        "rejected": 2,
+        "deferred_unverified": null,
+        "examples": [
+          "https://www.suarasurabaya.net/kelanakota/2027/benowo-dan-pakal-surabaya-banjir-rel-kereta-api-tergenang/"
+        ]
+      },
+      "SRC-004": {
+        "status": "complete",
+        "reason": "Halaman BMKG menyatakan tidak ada nowcast aktif; alert 18.30 WIB kedaluwarsa. Halaman alternatif tidak dapat diakses.",
+        "discovered": 0,
+        "original_opened": 1,
+        "eligible": 0,
+        "added": 0,
+        "duplicate": 0,
+        "rejected": 0,
+        "deferred_unverified": 0,
+        "examples": [
+          "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/35"
+        ]
+      },
+      "SRC-006": {
+        "status": "partial",
+        "reason": "Beranda BPBD terbuka, indeks Pemkot tanpa daftar. Temuan pencarian sudah di luar jendela.",
         "discovered": null,
         "original_opened": 0,
         "eligible": 0,
@@ -208,16 +164,59 @@
         "rejected": null,
         "deferred_unverified": null,
         "examples": [
-          "https://listrikpadam.com/kabupaten-kota/kota-surabaya"
+          "https://bpbd.surabaya.go.id/",
+          "https://www.surabaya.go.id/id/berita"
+        ]
+      },
+      "SRC-008": {
+        "status": "partial",
+        "reason": "Indeks terbuka, tetapi kandidat dan cakupan waktu belum diverifikasi.",
+        "discovered": null,
+        "original_opened": 0,
+        "eligible": 0,
+        "added": 0,
+        "duplicate": null,
+        "rejected": null,
+        "deferred_unverified": null,
+        "examples": [
+          "https://inet.detik.com/indeks"
+        ]
+      },
+      "SRC-009": {
+        "status": "partial",
+        "reason": "Arus Surabaya–Batu terverifikasi; laporan sampah duplikat. Cakupan indeks belum lengkap.",
+        "discovered": null,
+        "original_opened": 2,
+        "eligible": 1,
+        "added": 1,
+        "duplicate": 1,
+        "rejected": null,
+        "deferred_unverified": null,
+        "examples": [
+          "https://www.detik.com/jatim/wisata/d-8823297/volume-kendaraan-di-kota-batu-naik-pada-awal-libur-tahun-baru-2027"
+        ]
+      },
+      "local_discovery": {
+        "status": "partial",
+        "reason": "Pencarian mobilitas, keselamatan, utilitas dan layanan menemukan laporan lama atau sudah tercakup; cakupan wilayah belum terverifikasi.",
+        "discovered": null,
+        "original_opened": 0,
+        "eligible": 0,
+        "added": 0,
+        "duplicate": null,
+        "rejected": null,
+        "deferred_unverified": null,
+        "examples": [
+          "https://www.surabaya.go.id/id/berita/26111/bpbd-surabaya-minta-warga-waspada-cuaca-ekstrem-hingga-4-januari-2027"
         ]
       }
     },
     "source_checkpoints": {
       "SRC-004": {
-        "last_complete_successful_poll_at": "2027-01-01T18:15:26+07:00"
+        "last_complete_successful_poll_at": "2027-01-01T19:16:10+07:00"
       }
     },
-    "note": "Cutoff penelusuran 120 detik sejak INIT. Tanpa berita baru terverifikasi; retensi 72 jam diterapkan. Distribusi eksternal tidak diperiksa."
+    "note": "Penelusuran opsional diakhiri menjelang batas 120 detik sejak INIT; checkpoint parsial dipertahankan. Distribusi eksternal tidak diperiksa."
   },
   "recent_delivery_metadata": [
     {
@@ -817,8 +816,9 @@
       "source_time": "2027-01-01T16:35:00+07:00",
       "canonical_url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/35",
       "added_at": "2027-01-01T17:15:18+07:00",
-      "status": "in_rss_not_verified_imported",
-      "expires_at": "2027-01-01T18:30:00+07:00"
+      "status": "expired_removed_not_verified_imported",
+      "expires_at": "2027-01-01T18:30:00+07:00",
+      "removed_at": "2027-01-01T19:16:10+07:00"
     },
     {
       "guid": "urn:surabaya-news:ss:2027-01-01:dindik-kejaksaan-bos-bop",
@@ -838,6 +838,26 @@
       "source_time": "2027-01-01T15:48:00+07:00",
       "canonical_url": "https://inet.detik.com/telecommunication/d-8823173/ekspansi-ke-indonesia-timur-triasmitra-gelar-kabel-laut-1-322-km",
       "added_at": "2027-01-01T17:15:18+07:00",
+      "status": "in_rss_not_verified_imported"
+    },
+    {
+      "source_id": "SRC-002",
+      "event_key": "benowo-pembatasan-kecepatan-ka-2027-01-01",
+      "source_time": "2027-01-01T18:29:00+07:00",
+      "canonical_url": "https://www.suarasurabaya.net/kelanakota/2027/benowo-dan-pakal-surabaya-banjir-rel-kereta-api-tergenang/",
+      "guid": "urn:surabaya-news:ss:2027-01-01:benowo-pembatasan-kecepatan-ka",
+      "category": "P1",
+      "added_at": "2027-01-01T19:16:10+07:00",
+      "status": "in_rss_not_verified_imported"
+    },
+    {
+      "source_id": "SRC-009",
+      "event_key": "arus-surabaya-batu-tahun-baru-2027-01-01",
+      "source_time": "2027-01-01T17:28:00+07:00",
+      "canonical_url": "https://www.detik.com/jatim/wisata/d-8823297/volume-kendaraan-di-kota-batu-naik-pada-awal-libur-tahun-baru-2027",
+      "guid": "urn:surabaya-news:detikjatim:8823297",
+      "category": "P2",
+      "added_at": "2027-01-01T19:16:10+07:00",
       "status": "in_rss_not_verified_imported"
     }
   ],
