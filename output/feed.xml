@@ -5,8 +5,20 @@
     <link>https://github.com/xilverkamui/surabaya-news</link>
     <description>Berita riil terkurasi Surabaya Raya, layanan publik, dan teknologi nasional.</description>
     <language>id-ID</language>
-    <lastBuildDate>Fri, 01 Jan 2027 08:15:11 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 09:15:39 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/xilverkamui/surabaya-news/main/output/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Kebun Binatang Surabaya catat 16 ribu pengunjung hingga pukul 14.00 WIB</title>
+      <link>https://www.suarasurabaya.net/kelanakota/2027/16-ribu-orang-kunjungi-kbs-di-tahun-baru-2027-turun-separuh-dari-tahun-lalu/</link>
+      <guid isPermaLink="false">urn:surabaya-news:ss:2027-01-01:kbs-kunjungan-tahun-baru</guid>
+      <pubDate>Fri, 01 Jan 2027 09:15:39 +0000</pubDate>
+      <category>P2</category>
+      <description>Kebun Binatang Surabaya mencatat sekitar 16.000 pengunjung hingga pukul 14.00 WIB pada 1 Januari. Angka itu masih sementara karena kebun binatang beroperasi hingga pukul 16.00 WIB. Pengelola mencatat 75.538 kunjungan selama periode libur 24 hingga 31 Desember 2026.
+
+Sumber: Suara Surabaya
+Waktu sumber: 1 Januari 2027, 15.21 WIB</description>
+      <content:encoded><![CDATA[Kebun Binatang Surabaya mencatat sekitar 16.000 pengunjung hingga pukul 14.00 WIB pada 1 Januari. Angka itu masih sementara karena kebun binatang beroperasi hingga pukul 16.00 WIB. Pengelola mencatat 75.538 kunjungan selama periode libur 24 hingga 31 Desember 2026.<br/><br/>Sumber: Suara Surabaya<br/>Waktu sumber: 1 Januari 2027, 15.21 WIB]]></content:encoded>
+    </item>
     <item>
       <title>Pencurian motor di tempat ibadah Gresik: jemaah minta patroli</title>
       <link>https://www.detik.com/jatim/berita/d-8823104/teror-curanmor-di-masjid-musala-gresik-bikin-warga-waswas-beribadah</link>
