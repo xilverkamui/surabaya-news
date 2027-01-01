@@ -12,8 +12,8 @@
     {
       "id": "SRC-002",
       "status": "limited",
-      "last_checked_wib": "2027-01-01T21:16:04+07:00",
-      "note": "Dua halaman Kelana Kota. Benowo sudah tercakup; barang tertinggal KAI belum terverifikasi melalui artikel asli sumber aktif.",
+      "last_checked_wib": "2027-01-01T22:14:35+07:00",
+      "note": "Dua halaman indeks ditelaah. Benowo duplikat; indeks dan tautan asli tidak konsisten antarsnapshot. Kandidat lokal belum terverifikasi.",
       "origin": "Newsroom_current_run"
     },
     {
@@ -26,8 +26,8 @@
     {
       "id": "SRC-004",
       "status": "ok",
-      "last_checked_wib": "2027-01-01T21:16:04+07:00",
-      "note": "Nowcast 20.30 WIB aktif dan berpotensi meluas ke Jabon, Sangkapura, dan Tambak.",
+      "last_checked_wib": "2027-01-01T22:14:35+07:00",
+      "note": "BMKG masih menampilkan pembaruan 20.30 WIB, berlaku hingga 23.59 WIB; revisi yang sama sudah ada di feed.",
       "origin": "Newsroom_current_run"
     },
     {
@@ -40,8 +40,8 @@
     {
       "id": "SRC-006",
       "status": "limited",
-      "last_checked_wib": "2027-01-01T21:16:04+07:00",
-      "note": "Beranda BPBD menampilkan berita lama; indeks Pemkot tidak menampilkan daftar baru.",
+      "last_checked_wib": "2027-01-01T22:14:35+07:00",
+      "note": "Indeks Pemkot tidak memuat daftar berita, beranda BPBD menampilkan berita lama, dan Pusdalops tidak menampilkan daftar kejadian baru.",
       "origin": "Newsroom_current_run"
     },
     {
@@ -54,15 +54,15 @@
     {
       "id": "SRC-008",
       "status": "limited",
-      "last_checked_wib": "2027-01-01T21:16:04+07:00",
-      "note": "Laporan Akamai terverifikasi; Merindo sudah tercakup. Lunarlink tidak menunjukkan dampak praktis bagi pembaca Indonesia; sebagian tautan berubah antar snapshot.",
+      "last_checked_wib": "2027-01-01T22:14:35+07:00",
+      "note": "Indeks tidak menampilkan waktu WIB. Akamai sudah ada di RSS; artikel lain belum terverifikasi sebelum cutoff.",
       "origin": "Newsroom_current_run"
     },
     {
       "id": "SRC-009",
       "status": "limited",
-      "last_checked_wib": "2027-01-01T21:16:04+07:00",
-      "note": "Indeks bertanggal relatif dan tautan tidak konsisten antar snapshot. Kampung Pancasila, pencurian motor Gresik, dan jadwal PELNI sudah tercakup.",
+      "last_checked_wib": "2027-01-01T22:14:35+07:00",
+      "note": "Indeks menunjukkan waktu relatif. Laporan banjir Driyorejo belum dibuka pada sumber asli sebelum cutoff.",
       "origin": "Newsroom_current_run"
     },
     {
