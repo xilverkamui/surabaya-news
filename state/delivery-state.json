@@ -2,10 +2,10 @@
   "schema_version": 1,
   "mode": "live_rss",
   "last_run": {
-    "started_at": "2027-01-02T05:12:17+07:00",
-    "at_wib": "2027-01-02T05:14:50+07:00",
+    "started_at": "2027-01-02T06:12:17+07:00",
+    "at_wib": "2027-01-02T06:14:36+07:00",
     "trigger": "schedule",
-    "slot_wib": "05:00",
+    "slot_wib": "06:00",
     "mode": "live_rss",
     "result": "prepared_for_github_verification",
     "added": 0,
@@ -29,9 +29,9 @@
     "curation_audit": {
       "SRC-004": {
         "status": "partial",
-        "reason": "Laman utama menyatakan nihil peringatan aktif tanpa jam pembaruan; tautan cadangan tidak dapat diakses.",
+        "reason": "Laman utama menyatakan nihil tanpa jam pembaruan; cadangan tidak terbuka, alternatif tidak memberi waktu berlaku.",
         "discovered": null,
-        "original_opened": 1,
+        "original_opened": 2,
         "eligible": 0,
         "added": 0,
         "duplicate": null,
@@ -44,13 +44,13 @@
       },
       "SRC-002": {
         "status": "partial",
-        "reason": "Indeks berhenti 21.57 WIB; Benowo duplikat; waktu sumber arus balik belum terverifikasi.",
+        "reason": "Indeks berhenti 21.57 WIB; arus balik di luar jendela; tidak ada perkembangan terverifikasi Benowo.",
         "discovered": null,
-        "original_opened": 3,
+        "original_opened": 1,
         "eligible": 0,
         "added": 0,
-        "duplicate": 1,
-        "rejected": null,
+        "duplicate": null,
+        "rejected": 1,
         "deferred_unverified": null,
         "examples": [
           "https://www.suarasurabaya.net/kelanakota/",
@@ -59,7 +59,7 @@
       },
       "SRC-006": {
         "status": "partial",
-        "reason": "Indeks Pemkot kosong; beranda BPBD lama; Pusdalops tidak menampilkan daftar kejadian segar.",
+        "reason": "Beranda BPBD menampilkan berita lama; indeks Pemkot kosong; Pusdalops tidak menunjukkan daftar kejadian segar.",
         "discovered": null,
         "original_opened": 0,
         "eligible": 0,
@@ -75,13 +75,13 @@
       },
       "SRC-009": {
         "status": "partial",
-        "reason": "Driyorejo terbit di luar jendela P2; genangan masih aktif belum terkonfirmasi; cakupan indeks belum lengkap.",
+        "reason": "Indeks berwaktu relatif; status aktif genangan Driyorejo belum terverifikasi; artikel wisata di luar jendela.",
         "discovered": null,
-        "original_opened": 1,
+        "original_opened": 2,
         "eligible": 0,
         "added": 0,
         "duplicate": null,
-        "rejected": null,
+        "rejected": 1,
         "deferred_unverified": 1,
         "examples": [
           "https://www.detik.com/jatim/berita/indeks",
@@ -90,14 +90,14 @@
       },
       "SRC-008": {
         "status": "partial",
-        "reason": "Indeks tanpa waktu WIB; tiga halaman kandidat terbuka tetapi waktu terbit belum terbaca.",
+        "reason": "Indeks tanpa jam; waktu terbit tiga artikel tidak terbaca; satu video tidak dapat dibuka.",
         "discovered": null,
         "original_opened": 3,
         "eligible": 0,
         "added": 0,
         "duplicate": null,
         "rejected": null,
-        "deferred_unverified": 3,
+        "deferred_unverified": null,
         "examples": [
           "https://inet.detik.com/indeks",
           "https://inet.detik.com/business/d-8823566/apa-admin-erafone-pernah-minta-transfer-ke-rekening-pribadi-lewat-whatsapp"
@@ -105,17 +105,16 @@
       },
       "local_discovery": {
         "status": "partial",
-        "reason": "Tidak ada konfirmasi dampak aktif Driyorejo; temuan cuaca rutin dan laporan lama tidak memenuhi syarat.",
+        "reason": "Laporan BNPB membahas kejadian lama Mojokerto; dampak lokal terkini belum terkonfirmasi.",
         "discovered": null,
-        "original_opened": 0,
+        "original_opened": 1,
         "eligible": 0,
         "added": 0,
         "duplicate": null,
-        "rejected": null,
+        "rejected": 1,
         "deferred_unverified": null,
         "examples": [
-          "https://memorandum.disway.id/gresik/read/178724/hujan-deras-dan-drainase-tak-memadai-picu-banjir-di-driyorejo-gresik",
-          "https://www.surabaya.go.id/id/berita/26111/bpbd-surabaya-minta-warga-waspada-cuaca-ekstrem-hingga-4-januari-2027"
+          "https://www.bnpb.go.id/berita/perkembangan-situasi-dan-penanganan-bencana-di-tanah-air-1-januari-2027"
         ]
       }
     },
@@ -147,7 +146,7 @@
       "status": "skipped",
       "reason": "Bukan slot Insight AI."
     },
-    "note": "Jadwal sholat hari ini sudah ada. Riset berhenti setelah tiga putaran. Feed dan checkpoint parsial tidak diubah."
+    "note": "Jadwal sholat hari ini sudah ada. Tiga putaran riset selesai; feed dan checkpoint parsial tidak berubah."
   },
   "recent_delivery_metadata": [
     {
