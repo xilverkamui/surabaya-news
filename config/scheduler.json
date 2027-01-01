@@ -70,15 +70,20 @@
     "stable_guid": true,
     "expire_time_bound_items": true,
     "retention_basis": "original_pubDate",
-    "metadata_retention_hours": 72
+    "content_encoded": false
   },
   "publisher": {
-    "type": "publer_native_rss",
-    "initial_mode": "no_action",
-    "test_channel_required": true,
-    "target_seconds": 90,
-    "min_seconds": 60,
-    "max_target_seconds": 120
+    "type": "external_rss_reader",
+    "name": "rss-publisher",
+    "polls_at_minute": 5,
+    "requires": [
+      "title",
+      "link",
+      "guid",
+      "pubDate",
+      "description"
+    ],
+    "managed_outside_this_repo": true
   },
   "diagnostic": {
     "pending_activation_never_release": true
@@ -90,14 +95,63 @@
     "source_rules": "config/sources.json#local_discovery",
     "p2_release": "immediately_after_verification_on_due_poll"
   },
+  "event_synthesis": {
+    "enabled": true,
+    "applies_to": "P1 and P2 events from local sources or local_discovery in the priority areas",
+    "excluded": [
+      "P4",
+      "SRC-003",
+      "SRC-004 alerts",
+      "SRC-008"
+    ],
+    "rules": "guidelines/editorial-policy.md#penggabungan-sumber-per-kejadian",
+    "target_sources_per_event": 2,
+    "max_sources_per_event": 4,
+    "max_supporting_batches_per_run": 1,
+    "single_source_item_allowed": true,
+    "delay_item_for_more_sources": false,
+    "summary_words_multi_source": [
+      40,
+      90
+    ],
+    "ugc": {
+      "allowed_as": "labelled_supporting_detail",
+      "label": "Belum terkonfirmasi",
+      "max_age_hours": 6,
+      "can_be_only_source": false,
+      "can_trigger_revision": false
+    }
+  },
+  "ai_insight": {
+    "enabled": true,
+    "category": "P4",
+    "slots": [
+      "04:00",
+      "08:00",
+      "12:00",
+      "16:00",
+      "20:00"
+    ],
+    "max_items_per_slot": 1,
+    "insights_per_item": [
+      1,
+      2
+    ],
+    "max_words": 80,
+    "basis": "valid_local_items_in_feed_only",
+    "extra_research_allowed": false,
+    "skip_if_no_new_basis": true,
+    "expires_at": "next_slot",
+    "guid_pattern": "urn:surabaya-news:insight:YYYY-MM-DD:HH",
+    "link": "https://github.com/xilverkamui/surabaya-news#insight-ai"
+  },
   "execution": {
     "write_priority": "mandatory_after_validation",
-    "initial_candidate_collection_target_seconds": 45,
     "write_verify_reserve_seconds": 45,
     "budget_kind": "bounded_optional_research_mandatory_commit",
     "partial_verified_candidates_commit": true,
     "checkpoint_only_after_complete_coverage": true,
-    "heartbeat_every_run": true,
+    "heartbeat_every_run": "except_quiet_hours_without_feed_change",
     "stage_report_required": true,
     "stage_report_destination": "scheduled_task_result",
     "stages": [
@@ -131,10 +185,6 @@
       "raw_verification",
       "recovery_action"
     ],
-    "candidate_collection_target_range_seconds": [
-      45,
-      60
-    ],
     "raw_verification": {
       "timing": "after_github_verification",
       "blocking_for_git_commit": false,
@@ -152,11 +202,44 @@
       "INSUFFICIENT_COVERAGE"
     ],
     "candidate_audit_required": true,
-    "curation_hard_stop_seconds": 75,
-    "optional_research_cutoff_from_run_start_seconds": 120,
-    "target_total_run_seconds": 180,
     "max_fallback_batches_per_source_or_local_discovery_per_run": 1,
     "optional_request_timeout_seconds": 20,
-    "external_delivery_checks": false
+    "max_original_pages_per_run": 12,
+    "max_research_rounds_per_run": 3,
+    "external_delivery_checks": false,
+    "research_cutoff_from_curate_start_seconds": 120,
+    "target_total_run_seconds": 240,
+    "slow_start_threshold_seconds": 240,
+    "run_deadline_seconds": 600
+  },
+  "schedule": {
+    "recommended_start_minute": 50,
+    "slot_rule": "start minute 45-59 belongs to the next hour's slot; otherwise the current hour",
+    "slot_date": "date of the slot, so 23:50 is slot 00:00 of the next day",
+    "alert_min_validity_after_slot_minutes": 15
+  },
+  "quiet_hours": {
+    "slots": [
+      "23:00",
+      "00:00",
+      "01:00",
+      "02:00",
+      "03:00"
+    ],
+    "allowed": [
+      "SRC-004 alerts",
+      "urgent P1 from SRC-002 first page and one local search",
+      "SRC-001 prayer times when due",
+      "removal of expired items"
+    ],
+    "max_original_pages": 3,
+    "max_research_rounds": 2,
+    "commit_only_if_feed_changes": true
+  },
+  "state": {
+    "metadata_basis": "items_in_feed",
+    "removed_item_metadata_retention_hours": 24,
+    "audit_only_attempted_sources": true,
+    "source_health_write": "only_when_status_changes"
   }
 }
