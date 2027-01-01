@@ -5,19 +5,8 @@
     <link>https://github.com/xilverkamui/surabaya-news</link>
     <description>Berita riil terkurasi Surabaya Raya, layanan publik, dan teknologi nasional.</description>
     <language>id-ID</language>
-    <lastBuildDate>Fri, 01 Jan 2027 16:15:06 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 17:15:04 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/xilverkamui/surabaya-news/main/output/feed.xml" rel="self" type="application/rss+xml"/>
-    <item>
-      <title>BMKG: Hujan lebat berpotensi meluas ke Jabon dan Bawean</title>
-      <link>https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/35</link>
-      <guid isPermaLink="false">urn:surabaya-news:bmkg:nowcast:35:2027-01-01T20:30+07:00</guid>
-      <pubDate>Fri, 01 Jan 2027 14:16:04 +0000</pubDate>
-      <category>P1</category>
-      <description>Peringatan dini BMKG Jawa Timur menyebut hujan sedang hingga lebat yang dapat disertai petir dan angin kencang berpotensi meluas ke Jabon (Sidoarjo) serta Sangkapura dan Tambak (Gresik). Peringatan berlaku mulai pukul 21.00 WIB dan kondisi diperkirakan dapat bertahan hingga 23.59 WIB, Jumat (1/1).
-
-Sumber: BMKG Jawa Timur
-Waktu sumber: 1 Januari 2027, 20.30 WIB</description>
-    </item>
     <item>
       <title>KAI batasi kecepatan kereta di Benowo, Surabaya</title>
       <link>https://www.suarasurabaya.net/kelanakota/2027/benowo-dan-pakal-surabaya-banjir-rel-kereta-api-tergenang/</link>
@@ -272,17 +261,6 @@ Waktu sumber: 1 Januari 2027, 08.24 WIB
 https://www.suarasurabaya.net/kelanakota/2027/dua-meninggal-dalam-kecelakaan-mobil-di-tol-gempol-pasuruan-km-801/</description>
     </item>
     <item>
-      <title>Layanan SIM Satpas Colombo Surabaya tutup pada 1 Januari</title>
-      <link>https://www.detik.com/jatim/berita/d-8822492/sim-mati-saat-tahun-baru-2027-ini-jadwal-layanan-cak-bhabin-surabaya</link>
-      <guid isPermaLink="false">urn:surabaya-news:detikjatim:8822492</guid>
-      <pubDate>Fri, 01 Jan 2027 03:15:35 +0000</pubDate>
-      <category>P2</category>
-      <description>Satpas Colombo Surabaya, SIM Keliling, dan gerai SIM Corner tidak melayani perpanjangan pada Jumat, 1 Januari 2027. Penutupan berlaku untuk layanan tatap muka tersebut. Pemohon dapat memeriksa pengumuman Satpas Colombo sebelum mendatangi lokasi pada hari berikutnya.
-Sumber: detikJatim
-Waktu sumber: 1 Januari 2027, 05.30 WIB
-https://www.detik.com/jatim/berita/d-8822492/sim-mati-saat-tahun-baru-2027-ini-jadwal-layanan-cak-bhabin-surabaya</description>
-    </item>
-    <item>
       <title>Wisata Perahu Kalimas dibuka kembali, atraksi cahaya hadir tiap akhir pekan</title>
       <link>https://www.detik.com/jatim/wisata/d-8822524/ganti-tahun-wisata-perahu-kalimas-surabaya-punya-wajah-baru</link>
       <guid isPermaLink="false">urn:surabaya-news:detikjatim:8822524</guid>
@@ -292,24 +270,6 @@ https://www.detik.com/jatim/berita/d-8822492/sim-mati-saat-tahun-baru-2027-ini-j
 Sumber: detikJatim
 Waktu sumber: 1 Januari 2027, 00.10 WIB
 https://www.detik.com/jatim/wisata/d-8822524/ganti-tahun-wisata-perahu-kalimas-surabaya-punya-wajah-baru</description>
-    </item>
-    <item>
-      <title>Jadwal Sholat Surabaya, Jumat 1 Januari 2027</title>
-      <link>https://github.com/xilverkamui/rss-prayer-times#2027-01-01</link>
-      <guid isPermaLink="false">jadwal-sholat-surabaya-2027-01-01</guid>
-      <pubDate>Thu, 31 Dec 2026 21:15:35 +0000</pubDate>
-      <category>P4</category>
-      <description>Jadwal Sholat Surabaya, Jumat 1 Januari 2027
-23 Rajab 1448 H
-Imsak: 03:43 WIB
-Subuh: 03:53 WIB
-Zuhur: 11:36 WIB
-Asar: 15:02 WIB
-Magrib: 17:52 WIB
-Isya: 19:08 WIB
-Sumber: Kemenag melalui RSS Prayer Times Surabaya (CC BY-NC-SA 3.0).
-Waktu sumber: 31 Desember 2026, 05:49 WIB
-https://github.com/xilverkamui/rss-prayer-times#2027-01-01</description>
     </item>
     <item>
       <title>Astro laporkan insiden data pengguna dan minta pelanggan mengganti kata sandi</title>
