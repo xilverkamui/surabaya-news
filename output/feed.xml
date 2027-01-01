@@ -5,8 +5,18 @@
     <link>https://github.com/xilverkamui/surabaya-news</link>
     <description>Berita riil terkurasi Surabaya Raya, layanan publik, dan teknologi nasional.</description>
     <language>id-ID</language>
-    <lastBuildDate>Fri, 01 Jan 2027 19:14:20 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 21:16:43 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/xilverkamui/surabaya-news/main/output/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Insight AI: cek ulang jadwal kapal Surabaya–Makassar</title>
+      <link>https://github.com/xilverkamui/surabaya-news#insight-ai</link>
+      <guid isPermaLink="false">urn:surabaya-news:insight:2027-01-02:04</guid>
+      <pubDate>Fri, 01 Jan 2027 21:16:43 +0000</pubDate>
+      <category>P4</category>
+      <description>Sebelum berangkat ke pelabuhan, cek ulang jadwal KM Tidar di kanal resmi PELNI. Berita di feed ini mencatat rencana keberangkatan dari Surabaya pukul 05.00 WIB, tetapi jadwal bisa berubah.
+
+Dibuat otomatis oleh AI dari berita di kanal ini. Cek informasi resmi sebelum mengambil keputusan.</description>
+    </item>
     <item>
       <title>Jadwal Sholat Surabaya, Sabtu 2 Januari 2027</title>
       <link>https://github.com/xilverkamui/rss-prayer-times#2027-01-02</link>

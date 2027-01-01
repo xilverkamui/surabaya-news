@@ -2,22 +2,22 @@
   "schema_version": 1,
   "mode": "live_rss",
   "last_run": {
-    "started_at": "2027-01-02T02:12:17+07:00",
-    "at_wib": "2027-01-02T02:14:20+07:00",
+    "started_at": "2027-01-02T04:12:17+07:00",
+    "at_wib": "2027-01-02T04:16:43+07:00",
     "trigger": "schedule",
-    "slot_wib": "02:00",
+    "slot_wib": "04:00",
     "mode": "live_rss",
     "result": "prepared_for_github_verification",
     "added": 1,
     "removed_expired": 0,
     "removed_superseded": 0,
     "removed_non_news": 0,
-    "retained": 31,
-    "total_items": 32,
+    "retained": 32,
+    "total_items": 33,
     "categories": {
       "P1": 1,
       "P2": 30,
-      "P4": 1
+      "P4": 2
     },
     "added_categories": {
       "P1": 0,
@@ -25,11 +25,11 @@
       "P4": 1
     },
     "coverage_complete": false,
-    "editorial_outcome": "NEWS_ADDED",
+    "editorial_outcome": "INSUFFICIENT_COVERAGE",
     "curation_audit": {
       "SRC-004": {
         "status": "partial",
-        "reason": "Laman utama tidak menampilkan peringatan aktif, tetapi jam pemutakhiran tidak terbaca dan kanal cadangan tidak dapat diakses.",
+        "reason": "Laman utama tanpa peringatan aktif; waktu pembaruan tidak terlihat dan kanal cadangan tidak dapat diakses.",
         "discovered": null,
         "original_opened": 1,
         "eligible": 0,
@@ -38,15 +38,29 @@
         "rejected": null,
         "deferred_unverified": null,
         "examples": [
-          "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/35",
-          "https://www.bmkg.go.id/alerts/nowcast/id"
+          "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/35"
+        ]
+      },
+      "SRC-003": {
+        "status": "partial",
+        "reason": "Tanggal kolom dan pasangan nilai per jam tidak terverifikasi untuk slot ini.",
+        "discovered": null,
+        "original_opened": 4,
+        "eligible": 0,
+        "added": 0,
+        "duplicate": null,
+        "rejected": null,
+        "deferred_unverified": 1,
+        "examples": [
+          "https://www.bmkg.go.id/cuaca/prakiraan-cuaca/35.78",
+          "https://www.bmkg.go.id/cuaca/prakiraan-cuaca/35.78.23.1001"
         ]
       },
       "SRC-002": {
         "status": "partial",
-        "reason": "Halaman pertama berhenti pada 21.57 WIB; laporan Benowo sudah ada di RSS.",
-        "discovered": 1,
-        "original_opened": 0,
+        "reason": "Indeks terakhir 21.57 WIB; Benowo sudah ada, artikel arus balik belum terverifikasi.",
+        "discovered": null,
+        "original_opened": 1,
         "eligible": 0,
         "added": 0,
         "duplicate": 1,
@@ -54,49 +68,117 @@
         "deferred_unverified": null,
         "examples": [
           "https://www.suarasurabaya.net/kelanakota/",
-          "https://www.suarasurabaya.net/kelanakota/2027/benowo-dan-pakal-surabaya-banjir-rel-kereta-api-tergenang/"
+          "https://www.suarasurabaya.net/kelanakota/2027/korlantas-polri-prediksi-puncak-arus-balik-libur-tahun-baru-terjadi-minggu-besok/"
         ]
       },
-      "local_discovery": {
+      "SRC-005": {
+        "status": "unavailable",
+        "reason": "Situs tidak dapat diakses dan pencarian tidak menemukan pengumuman segar yang dapat diperiksa.",
+        "discovered": null,
+        "original_opened": 0,
+        "eligible": 0,
+        "added": 0,
+        "duplicate": null,
+        "rejected": null,
+        "deferred_unverified": null,
+        "examples": [
+          "https://www.pdam-sby.go.id/"
+        ]
+      },
+      "SRC-006": {
         "status": "partial",
-        "reason": "Imbauan BPBD melewati batas usia; pencarian tidak mengonfirmasi gangguan aktif yang baru.",
+        "reason": "Indeks Pemkot tidak menampilkan daftar; Pusdalops tidak memberikan daftar kejadian baru yang terverifikasi.",
+        "discovered": null,
+        "original_opened": 0,
+        "eligible": 0,
+        "added": 0,
+        "duplicate": null,
+        "rejected": null,
+        "deferred_unverified": null,
+        "examples": [
+          "https://www.surabaya.go.id/id/berita",
+          "https://bpbd.surabaya.go.id/view/pusdalops"
+        ]
+      },
+      "SRC-009": {
+        "status": "partial",
+        "reason": "Tautan indeks Driyorejo membuka laporan Kota Batu; sumber asli Driyorejo belum terverifikasi.",
+        "discovered": null,
+        "original_opened": 1,
+        "eligible": 0,
+        "added": 0,
+        "duplicate": null,
+        "rejected": null,
+        "deferred_unverified": 1,
+        "examples": [
+          "https://www.detik.com/jatim/berita/indeks",
+          "https://www.detik.com/jatim/berita/d-8823573/kali-avour-meluap-jalan-desa-di-driyorejo-gresik-terendam-banjir/amp"
+        ]
+      },
+      "SRC-008": {
+        "status": "partial",
+        "reason": "Waktu dan isi kandidat erafone belum terverifikasi; artikel Komdigi sudah ada.",
+        "discovered": null,
+        "original_opened": 2,
+        "eligible": 0,
+        "added": 0,
+        "duplicate": 1,
+        "rejected": null,
+        "deferred_unverified": null,
+        "examples": [
+          "https://inet.detik.com/indeks",
+          "https://inet.detik.com/business/d-8823566/apa-admin-erafone-pernah-minta-transfer-ke-rekening-pribadi-lewat-whatsapp"
+        ]
+      },
+      "SRC-012": {
+        "status": "partial",
+        "reason": "Indeks dan tautan sampel terbuka; URL sampel bertanggal 31 Desember, bukan kandidat segar.",
         "discovered": 1,
         "original_opened": 1,
         "eligible": 0,
         "added": 0,
-        "duplicate": 0,
-        "rejected": 1,
-        "deferred_unverified": 0,
+        "duplicate": null,
+        "rejected": null,
+        "deferred_unverified": null,
         "examples": [
-          "https://www.surabaya.go.id/id/berita/26111/bpbd-surabaya-minta-warga-waspada-cuaca-ekstrem-hingga-4-januari-2027"
+          "https://www.cnbcindonesia.com/indeks"
         ]
       },
-      "SRC-001": {
-        "status": "complete",
-        "reason": "Tanggal Masehi, tanggal Hijriah, kota dan enam waktu sesuai feed sumber.",
+      "SRC-013": {
+        "status": "partial",
+        "reason": "Kanal dan tautan sampel terbuka; URL sampel bertanggal 31 Desember, bukan kandidat segar.",
         "discovered": 1,
         "original_opened": 1,
-        "eligible": 1,
-        "added": 1,
-        "duplicate": 0,
-        "rejected": 0,
-        "deferred_unverified": 0,
+        "eligible": 0,
+        "added": 0,
+        "duplicate": null,
+        "rejected": null,
+        "deferred_unverified": null,
         "examples": [
-          "https://raw.githubusercontent.com/xilverkamui/rss-prayer-times/main/output/prayer_times_surabaya.xml"
+          "https://www.cnbcindonesia.com/tech"
+        ]
+      },
+      "local_discovery": {
+        "status": "partial",
+        "reason": "Laporan listrik tanpa konfirmasi resmi; temuan lalu lintas dan cuaca tidak memverifikasi kejadian baru.",
+        "discovered": null,
+        "original_opened": 0,
+        "eligible": 0,
+        "added": 0,
+        "duplicate": null,
+        "rejected": null,
+        "deferred_unverified": null,
+        "examples": [
+          "https://listrikpadam.com/provinsi/jawa-timur",
+          "https://surabaya.go.id/id/berita/26111/bpbd-surabaya-minta-warga-waspada-cuaca-ekstrem-hingga-4-januari-2027"
         ]
       }
     },
     "not_checked": [
-      "SRC-003",
-      "SRC-005",
-      "SRC-006",
+      "SRC-001",
       "SRC-007",
-      "SRC-008",
-      "SRC-009",
       "SRC-010",
-      "SRC-011",
-      "SRC-012",
-      "SRC-013"
+      "SRC-011"
     ],
     "source_checkpoints": {
       "SRC-004": {
@@ -110,9 +192,13 @@
       "multi_source_items": 0,
       "single_source_items": 0,
       "ugc_details_used": 0,
-      "skipped_for_budget": 0
+      "skipped_for_budget": null
     },
-    "note": "Jam tenang; jadwal sholat terverifikasi. Tidak ada P1 baru terverifikasi; checkpoint pemantauan parsial tidak dimajukan."
+    "ai_insight": {
+      "status": "added",
+      "basis_guid": "urn:surabaya-news:detikjatim:8822994"
+    },
+    "note": "Jadwal sholat sudah ada. Tidak ada berita baru terverifikasi; checkpoint parsial tidak dimajukan."
   },
   "recent_delivery_metadata": [
     {
@@ -607,6 +693,16 @@
           "source_time_wib": "2027-01-01T05:43:45+07:00"
         }
       ]
+    },
+    {
+      "guid": "urn:surabaya-news:insight:2027-01-02:04",
+      "category": "P4",
+      "event_key": "insight-ai-2027-01-02-04",
+      "canonical_url": "https://github.com/xilverkamui/surabaya-news#insight-ai",
+      "added_at": "2027-01-02T04:16:43+07:00",
+      "expires_at": "2027-01-02T08:00:00+07:00",
+      "status": "in_feed",
+      "sources": []
     }
   ]
 }
