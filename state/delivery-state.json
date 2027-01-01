@@ -4,30 +4,30 @@
   "publisher_import_verified": false,
   "publisher_publication_verified": false,
   "last_run": {
-    "started_at": "2027-01-01T17:12:17+07:00",
-    "at_wib": "2027-01-01T17:15:18+07:00",
+    "started_at": "2027-01-01T18:12:17+07:00",
+    "at_wib": "2027-01-01T18:15:26+07:00",
     "trigger": "schedule",
-    "slot_wib": "17:00",
+    "slot_wib": "18:00",
     "mode": "live_rss",
     "result": "prepared_for_github_verification",
-    "added": 3,
-    "removed_expired": 0,
+    "added": 0,
+    "removed_expired": 10,
     "removed_superseded": 0,
     "removed_non_news": 0,
-    "retained": 38,
-    "total_items": 41,
+    "retained": 31,
+    "total_items": 31,
     "categories": {
       "P1": 1,
-      "P2": 39,
+      "P2": 29,
       "P4": 1
     },
     "added_categories": {
-      "P1": 1,
-      "P2": 2,
+      "P1": 0,
+      "P2": 0,
       "P4": 0
     },
     "coverage_complete": false,
-    "editorial_outcome": "NEWS_ADDED",
+    "editorial_outcome": "INSUFFICIENT_COVERAGE",
     "curation_audit": {
       "SRC-001": {
         "status": "not_due",
@@ -43,17 +43,16 @@
       },
       "SRC-002": {
         "status": "partial",
-        "reason": "Indeks bertanggal; tautan awal tidak selalu sesuai label. Jendela belum lengkap. Perkara ESDM ditahan tanpa konfirmasi independen; laporan Korlantas tidak merinci dampak lokal.",
+        "reason": "Indeks bertanggal; tautan salah label menuju berita Dindik yang sudah ada. Halaman lanjutan tidak menampilkan daftar. Kandidat lain belum terverifikasi.",
         "discovered": 10,
-        "original_opened": 7,
-        "eligible": 1,
-        "added": 1,
+        "original_opened": 1,
+        "eligible": 0,
+        "added": 0,
         "duplicate": 1,
-        "rejected": 4,
-        "deferred_unverified": 1,
+        "rejected": null,
+        "deferred_unverified": null,
         "examples": [
-          "https://www.suarasurabaya.net/kelanakota/",
-          "https://www.suarasurabaya.net/kelanakota/2027/dindik-jatim-gandeng-kejaksaan-awasi-pengelolaan-dana-bos-dan-bop/"
+          "https://www.suarasurabaya.net/kelanakota/"
         ]
       },
       "SRC-003": {
@@ -70,12 +69,12 @@
       },
       "SRC-004": {
         "status": "complete",
-        "reason": "Pembaruan resmi 16.35 WIB berlaku hingga 18.30 WIB; area inti dan potensi perluasan terverifikasi.",
+        "reason": "Nowcast 16.35 WIB hingga 18.30 WIB tidak berubah dan sudah ada di feed.",
         "discovered": 1,
         "original_opened": 1,
-        "eligible": 1,
-        "added": 1,
-        "duplicate": 0,
+        "eligible": 0,
+        "added": 0,
+        "duplicate": 1,
         "rejected": 0,
         "deferred_unverified": 0,
         "examples": [
@@ -96,7 +95,7 @@
       },
       "SRC-006": {
         "status": "partial",
-        "reason": "Laman BPBD terbuka; indeks Pemkot hanya menampilkan judul halaman. Cakupan kejadian aktif belum lengkap.",
+        "reason": "Beranda BPBD terbuka pada batch awal; ekstraksi lanjutan tidak tersedia dan indeks Pemkot tanpa daftar kejadian.",
         "discovered": null,
         "original_opened": 0,
         "eligible": 0,
@@ -123,31 +122,31 @@
       },
       "SRC-008": {
         "status": "partial",
-        "reason": "Indeks tanpa jam; kedua artikel dibuka, satu tautan salah label mengarah ke galeri. Cakupan belum lengkap.",
-        "discovered": null,
-        "original_opened": 2,
-        "eligible": 1,
-        "added": 1,
-        "duplicate": 0,
-        "rejected": 1,
+        "reason": "Indeks tanpa jam; Merindo sudah tercakup. Kandidat lain belum dibuka sebelum cutoff.",
+        "discovered": 20,
+        "original_opened": 0,
+        "eligible": 0,
+        "added": 0,
+        "duplicate": 1,
+        "rejected": null,
         "deferred_unverified": null,
         "examples": [
-          "https://inet.detik.com/indeks",
-          "https://inet.detik.com/telecommunication/d-8823173/ekspansi-ke-indonesia-timur-triasmitra-gelar-kabel-laut-1-322-km"
+          "https://inet.detik.com/indeks"
         ]
       },
       "SRC-009": {
         "status": "partial",
-        "reason": "Indeks berwaktu relatif; sejumlah laporan sudah tercakup, lead lain belum diverifikasi atau tidak menunjukkan dampak langsung.",
+        "reason": "Indeks berwaktu relatif; halaman lanjut dan satu artikel Tol Gempas dibuka, tetapi perkembangan material belum terverifikasi.",
         "discovered": null,
-        "original_opened": 0,
+        "original_opened": 1,
         "eligible": 0,
         "added": 0,
         "duplicate": null,
         "rejected": null,
-        "deferred_unverified": null,
+        "deferred_unverified": 1,
         "examples": [
-          "https://www.detik.com/jatim/berita/indeks"
+          "https://www.detik.com/jatim/berita/indeks",
+          "https://www.detik.com/jatim/berita/d-8823296/kecelakaan-xpander-tewaskan-3-orang-ternyata-tabrak-truk-di-tol-gempas"
         ]
       },
       "SRC-010": {
@@ -200,26 +199,25 @@
       },
       "local_discovery": {
         "status": "partial",
-        "reason": "Pencarian keselamatan, lalu lintas, utilitas dan layanan menemukan peringatan BMKG terkait; tidak ada item tambahan terverifikasi dan cakupan wilayah belum lengkap.",
+        "reason": "Temuan berupa laporan lama dan petunjuk komunitas tanpa konfirmasi; cakupan wilayah belum lengkap.",
         "discovered": null,
-        "original_opened": 1,
+        "original_opened": 0,
         "eligible": 0,
         "added": 0,
-        "duplicate": 1,
+        "duplicate": null,
         "rejected": null,
         "deferred_unverified": null,
         "examples": [
-          "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/35",
-          "https://stamet-tolitoli.bmkg.go.id/cuaca/peringatan-dini/detail?wilayah=CJT"
+          "https://listrikpadam.com/kabupaten-kota/kota-surabaya"
         ]
       }
     },
     "source_checkpoints": {
       "SRC-004": {
-        "last_complete_successful_poll_at": "2027-01-01T17:15:18+07:00"
+        "last_complete_successful_poll_at": "2027-01-01T18:15:26+07:00"
       }
     },
-    "note": "Riset berhenti pada batas waktu. Checkpoint yang belum lengkap dan status distribusi tidak diubah."
+    "note": "Cutoff penelusuran 120 detik sejak INIT. Tanpa berita baru terverifikasi; retensi 72 jam diterapkan. Distribusi eksternal tidak diperiksa."
   },
   "recent_delivery_metadata": [
     {
@@ -283,63 +281,63 @@
       "category": "P2",
       "canonical_url": "https://inet.detik.com/games-news/d-8818498/mengulik-game-nyelip-yang-viral-bikinnya-tak-hanya-mengandalkan-ai",
       "added_at": "2026-12-29T17:23:23+07:00",
-      "status": "in_rss_not_verified_imported"
+      "status": "expired_removed_not_verified_imported"
     },
     {
       "guid": "urn:surabaya-news:detikinet:8818428",
       "category": "P2",
       "canonical_url": "https://inet.detik.com/cyberlife/d-8818428/terungkap-7-aplikasi-yang-dipakai-pekerja-it-korea-utara",
       "added_at": "2026-12-29T17:23:23+07:00",
-      "status": "in_rss_not_verified_imported"
+      "status": "expired_removed_not_verified_imported"
     },
     {
       "guid": "urn:surabaya-news:detikinet:8818214",
       "category": "P2",
       "canonical_url": "https://inet.detik.com/cyberlife/d-8818214/google-hapus-2-fitur-gmail-mulai-januari-2027-ini-dampaknya",
       "added_at": "2026-12-29T17:23:23+07:00",
-      "status": "in_rss_not_verified_imported"
+      "status": "expired_removed_not_verified_imported"
     },
     {
       "guid": "urn:surabaya-news:detikjatim:8818262",
       "category": "P2",
       "canonical_url": "https://www.detik.com/jatim/berita/d-8818262/gubernur-khofifah-salurkan-rp-19-8-m-untuk-19-845-murid-slb-di-jatim",
       "added_at": "2026-12-29T17:23:23+07:00",
-      "status": "in_rss_not_verified_imported"
+      "status": "expired_removed_not_verified_imported"
     },
     {
       "guid": "urn:surabaya-news:detikjatim:8818141",
       "category": "P2",
       "canonical_url": "https://www.detik.com/jatim/berita/d-8818141/geger-buaya-muncul-saat-banjir-di-sidoarjo",
       "added_at": "2026-12-29T17:23:23+07:00",
-      "status": "in_rss_not_verified_imported"
+      "status": "expired_removed_not_verified_imported"
     },
     {
       "guid": "urn:surabaya-news:detikinet:8818162",
       "category": "P2",
       "canonical_url": "https://inet.detik.com/law-and-policy/d-8818162/hari-terakhir-konser-bts-di-gbk-komdigi-perketat-pengawasan-frekuensi",
       "added_at": "2026-12-29T17:23:23+07:00",
-      "status": "in_rss_not_verified_imported"
+      "status": "expired_removed_not_verified_imported"
     },
     {
       "guid": "urn:surabaya-news:detikinet:8818071",
       "category": "P2",
       "canonical_url": "https://inet.detik.com/cyberlife/d-8818071/chatgpt-kini-bisa-bikin-aplikasi-ios-langsung-dari-iphone",
       "added_at": "2026-12-29T17:23:23+07:00",
-      "status": "in_rss_not_verified_imported"
+      "status": "expired_removed_not_verified_imported"
     },
     {
       "guid": "urn:surabaya-news:detikjatim:8818060",
       "category": "P2",
       "canonical_url": "https://www.detik.com/jatim/jogo-omah/d-8818060/kapolda-jatim-larang-anggota-transaksional-saat-tegakkan-hukum",
       "added_at": "2026-12-29T17:23:23+07:00",
-      "status": "in_rss_not_verified_imported"
+      "status": "expired_removed_not_verified_imported"
     },
     {
       "guid": "urn:surabaya-news:detikinet:8818016",
       "category": "P2",
       "canonical_url": "https://inet.detik.com/telecommunication/d-8818016/kabel-laut-papua-selatan-terganggu-telkom-kerahkan-satelit",
       "added_at": "2026-12-29T17:23:23+07:00",
-      "status": "in_rss_not_verified_imported"
+      "status": "expired_removed_not_verified_imported"
     },
     {
       "guid": "urn:surabaya-news:bmkg:nowcast:35:2026-12-29T17:05+07:00",
@@ -355,7 +353,7 @@
       "category": "P2",
       "canonical_url": "https://www.suarasurabaya.net/kelanakota/2026/subandi-libatkan-seluruh-kepala-desa-untuk-percepat-penanganan-banjir-di-sidoarjo/",
       "added_at": "2026-12-29T18:06:10+07:00",
-      "status": "in_rss_not_verified_imported"
+      "status": "expired_removed_not_verified_imported"
     },
     {
       "guid": "urn:surabaya-news:detikinet:8818432",

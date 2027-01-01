@@ -12,8 +12,8 @@
     {
       "id": "SRC-002",
       "status": "limited",
-      "last_checked_wib": "2027-01-01T17:15:18+07:00",
-      "note": "Indeks bertanggal; tautan awal tidak selalu sesuai label. Jendela belum lengkap. Perkara ESDM ditahan tanpa konfirmasi independen; laporan Korlantas tidak merinci dampak lokal.",
+      "last_checked_wib": "2027-01-01T18:15:26+07:00",
+      "note": "Indeks bertanggal; tautan salah label menuju berita Dindik yang sudah ada. Halaman lanjutan tidak menampilkan daftar. Kandidat lain belum terverifikasi.",
       "origin": "Newsroom_current_run"
     },
     {
@@ -26,8 +26,8 @@
     {
       "id": "SRC-004",
       "status": "ok",
-      "last_checked_wib": "2027-01-01T17:15:18+07:00",
-      "note": "Pembaruan resmi 16.35 WIB berlaku hingga 18.30 WIB; area inti dan potensi perluasan terverifikasi.",
+      "last_checked_wib": "2027-01-01T18:15:26+07:00",
+      "note": "Nowcast 16.35 WIB hingga 18.30 WIB tidak berubah dan sudah ada di feed.",
       "origin": "Newsroom_current_run"
     },
     {
@@ -40,8 +40,8 @@
     {
       "id": "SRC-006",
       "status": "limited",
-      "last_checked_wib": "2027-01-01T17:15:18+07:00",
-      "note": "Laman BPBD terbuka; indeks Pemkot hanya menampilkan judul halaman. Cakupan kejadian aktif belum lengkap.",
+      "last_checked_wib": "2027-01-01T18:15:26+07:00",
+      "note": "Beranda BPBD terbuka pada batch awal; ekstraksi lanjutan tidak tersedia dan indeks Pemkot tanpa daftar kejadian.",
       "origin": "Newsroom_current_run"
     },
     {
@@ -54,15 +54,15 @@
     {
       "id": "SRC-008",
       "status": "limited",
-      "last_checked_wib": "2027-01-01T17:15:18+07:00",
-      "note": "Indeks tanpa jam; kedua artikel dibuka, satu tautan salah label mengarah ke galeri. Cakupan belum lengkap.",
+      "last_checked_wib": "2027-01-01T18:15:26+07:00",
+      "note": "Indeks tanpa jam; Merindo sudah tercakup. Kandidat lain belum dibuka sebelum cutoff.",
       "origin": "Newsroom_current_run"
     },
     {
       "id": "SRC-009",
       "status": "limited",
-      "last_checked_wib": "2027-01-01T17:15:18+07:00",
-      "note": "Indeks berwaktu relatif; sejumlah laporan sudah tercakup, lead lain belum diverifikasi atau tidak menunjukkan dampak langsung.",
+      "last_checked_wib": "2027-01-01T18:15:26+07:00",
+      "note": "Indeks berwaktu relatif; halaman lanjut dan satu artikel Tol Gempas dibuka, tetapi perkembangan material belum terverifikasi.",
       "origin": "Newsroom_current_run"
     },
     {
@@ -96,8 +96,8 @@
   ],
   "local_discovery": {
     "status": "limited",
-    "last_checked_wib": "2027-01-01T17:15:18+07:00",
+    "last_checked_wib": "2027-01-01T18:15:26+07:00",
     "origin": "Newsroom_current_run",
-    "note": "Pencarian keselamatan, lalu lintas, utilitas dan layanan menemukan peringatan BMKG terkait; tidak ada item tambahan terverifikasi dan cakupan wilayah belum lengkap."
+    "note": "Temuan berupa laporan lama dan petunjuk komunitas tanpa konfirmasi; cakupan wilayah belum lengkap."
   }
 }
