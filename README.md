@@ -14,7 +14,7 @@ Ringkasan saja; nilai dan aturan yang berlaku ada di config/scheduler.json, guid
 - **Isi:** berita P1 dan P2, jadwal sholat, prakiraan BMKG, dan Insight AI. Kejadian lokal dapat menggabungkan beberapa sumber dalam satu item.
 - **Jam tenang (slot 23:00–03:00):** hanya peringatan BMKG, berita urgent dan jadwal sholat. Tanpa perubahan feed, tidak ada commit.
 - **Batas run:** riset maksimal 2 menit, 12 halaman artikel dan 3 putaran. Run berhenti tanpa menulis bila melewati 10 menit sebelum penulisan dimulai.
-- **Retensi:** feed 72 jam; item yang punya masa berlaku keluar lebih awal. GUID dan pubDate tidak berubah.
+- **Retensi:** feed 48 jam; item yang punya masa berlaku keluar lebih awal. GUID dan pubDate tidak berubah.
 - **Keamanan:** semua file dan riwayat Git bersifat publik. Jangan simpan token, data pribadi atau log mentah.
 - **Pemisahan:** V1/V2 lama, branch uji dan Update Surabaya Raya tidak diubah oleh workflow ini.
 

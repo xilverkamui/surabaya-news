@@ -17,7 +17,7 @@ Gunakan model Hybrid: satu visual utama berbentuk 1:1 per posting. Untuk P1/P2, 
 ## Keputusan terbuka
 Nama dan identitas brand, warna, tipografi, dan template detail.
 
-Untuk RSS produksi, teks lengkap tanpa URL ditulis sekali di description, termasuk nama dan waktu sumber; item baru tidak memakai content:encoded. Untuk semua kategori, beri tepat satu baris kosong sebelum baris "Sumber:"; "Waktu sumber:" tepat di bawahnya tanpa baris kosong. URL hanya ditulis di `<link>`, karena distributor menambahkan tautan sendiri dari field itu. Aturan ini berlaku untuk item baru; item lama yang masih dipertahankan tidak ditulis ulang. Semua publikasi melalui RSS; aturan publikasi langsung V1 tidak berlaku pada workflow RSS.
+Untuk RSS produksi, teks lengkap tanpa URL ditulis sekali di description, termasuk nama dan waktu sumber; jangan memakai content:encoded. Untuk semua kategori, beri tepat satu baris kosong sebelum baris "Sumber:"; "Waktu sumber:" tepat di bawahnya tanpa baris kosong. URL hanya ditulis di `<link>`, karena distributor menambahkan tautan sendiri dari field itu. Aturan ini berlaku untuk item baru; item lama yang masih dipertahankan tidak ditulis ulang. Semua publikasi melalui RSS; aturan publikasi langsung V1 tidak berlaku pada workflow RSS.
 
 - Untuk gangguan lokal, sertakan waktu sumber (atau nyatakan jam tidak tercantum), area, dampak, status/masa berlaku dan alternatif/tindakan praktis bila terverifikasi. Jangan menyimpulkan kondisi normal dari tidak adanya laporan.
 
