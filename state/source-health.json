@@ -12,36 +12,36 @@
     {
       "id": "SRC-002",
       "status": "limited",
-      "last_checked_wib": "2027-01-01T19:16:10+07:00",
-      "note": "KAI mengonfirmasi pembatasan kecepatan di Benowo. Dindik dan KBS telah tercakup; cakupan indeks belum lengkap.",
+      "last_checked_wib": "2027-01-01T20:15:33+07:00",
+      "note": "Dua halaman indeks dibaca. Benowo, Dindik dan KBS sudah tercakup; perkembangan gempa tanpa dampak langsung wilayah prioritas yang terverifikasi. Perkara ESDM tidak dipakai tanpa konfirmasi tambahan.",
       "origin": "Newsroom_current_run"
     },
     {
       "id": "SRC-003",
       "status": "limited",
-      "last_checked_wib": "2027-01-01T16:15:39+07:00",
-      "note": "Kondisi dan suhu per jam Jambangan tidak dapat dicocokkan; observasi 15.50 WIB tidak dipakai.",
+      "last_checked_wib": "2027-01-01T20:15:33+07:00",
+      "note": "Pemutakhiran Jambangan 19.00 WIB terbaca; kondisi per jam tidak terbaca, sehingga tidak dapat dicocokkan dengan suhu dan jam.",
       "origin": "Newsroom_current_run"
     },
     {
       "id": "SRC-004",
       "status": "ok",
-      "last_checked_wib": "2027-01-01T19:16:10+07:00",
-      "note": "Halaman BMKG menyatakan tidak ada nowcast aktif; alert 18.30 WIB kedaluwarsa. Halaman alternatif tidak dapat diakses.",
+      "last_checked_wib": "2027-01-01T20:15:33+07:00",
+      "note": "Laman resmi Jawa Timur menyatakan tidak ada nowcast aktif.",
       "origin": "Newsroom_current_run"
     },
     {
       "id": "SRC-005",
-      "status": "limited",
-      "last_checked_wib": "2027-01-01T16:15:39+07:00",
-      "note": "Beranda terbuka; daftar bertanggal belum terverifikasi. Info Jambangan yang ditemukan sudah lama.",
+      "status": "unavailable",
+      "last_checked_wib": "2027-01-01T20:15:33+07:00",
+      "note": "Situs tidak dapat diakses melalui pembaca web; pencarian tidak menemukan pengumuman segar yang dapat dibuka.",
       "origin": "Newsroom_current_run"
     },
     {
       "id": "SRC-006",
       "status": "limited",
-      "last_checked_wib": "2027-01-01T19:16:10+07:00",
-      "note": "Beranda BPBD terbuka, indeks Pemkot tanpa daftar. Temuan pencarian sudah di luar jendela.",
+      "last_checked_wib": "2027-01-01T20:15:33+07:00",
+      "note": "Beranda BPBD menampilkan berita lama; indeks Pemkot tidak menampilkan daftar artikel baru dan pencarian tidak memverifikasi kejadian baru.",
       "origin": "Newsroom_current_run"
     },
     {
@@ -54,15 +54,15 @@
     {
       "id": "SRC-008",
       "status": "limited",
-      "last_checked_wib": "2027-01-01T19:16:10+07:00",
-      "note": "Indeks terbuka, tetapi kandidat dan cakupan waktu belum diverifikasi.",
+      "last_checked_wib": "2027-01-01T20:15:33+07:00",
+      "note": "Tim terpadu terverifikasi. Indeks tanpa cap waktu dan sejumlah tautan belum diverifikasi; artikel iPhone dan streaming sudah tercakup.",
       "origin": "Newsroom_current_run"
     },
     {
       "id": "SRC-009",
       "status": "limited",
-      "last_checked_wib": "2027-01-01T19:16:10+07:00",
-      "note": "Arus Surabaya–Batu terverifikasi; laporan sampah duplikat. Cakupan indeks belum lengkap.",
+      "last_checked_wib": "2027-01-01T20:15:33+07:00",
+      "note": "Arah pembangunan Surabaya terverifikasi. Tol Gempas tidak dipakai: kejadian sudah tercakup dan laporan lanjutan memuat tanggal yang tidak konsisten. Indeks berwaktu relatif.",
       "origin": "Newsroom_current_run"
     },
     {
@@ -82,22 +82,22 @@
     {
       "id": "SRC-012",
       "status": "limited",
-      "last_checked_wib": "2027-01-01T16:15:39+07:00",
-      "note": "Beranda terbuka; sampel ekonomi praktis segar belum terverifikasi. Diagnostik.",
+      "last_checked_wib": "2027-01-01T20:15:33+07:00",
+      "note": "Beranda terbuka; belum memverifikasi sampel ekonomi praktis yang segar. Diagnostik saja.",
       "origin": "Newsroom_current_run"
     },
     {
       "id": "SRC-013",
       "status": "limited",
-      "last_checked_wib": "2027-01-01T16:15:39+07:00",
-      "note": "Kanal dan satu artikel dapat dibuka, tetapi tautan berbeda dari label dan artikel di luar jendela prioritas. Diagnostik.",
+      "last_checked_wib": "2027-01-01T20:15:33+07:00",
+      "note": "Kanal dan satu halaman asli terbuka; tautan sorotan menuju artikel bertanggal 31 Desember, di luar jendela prioritas. Diagnostik saja.",
       "origin": "Newsroom_current_run"
     }
   ],
   "local_discovery": {
     "status": "limited",
-    "last_checked_wib": "2027-01-01T19:16:10+07:00",
-    "note": "Pencarian mobilitas, keselamatan, utilitas dan layanan menemukan laporan lama atau sudah tercakup; cakupan wilayah belum terverifikasi.",
+    "last_checked_wib": "2027-01-01T20:15:33+07:00",
+    "note": "Temuan Benowo sudah tercakup; laporan listrik warga belum dikonfirmasi resmi, dan cakupan wilayah belum lengkap.",
     "origin": "Newsroom_current_run"
   }
 }
