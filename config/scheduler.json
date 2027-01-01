@@ -31,7 +31,8 @@
       "12:00",
       "16:00",
       "20:00"
-    ]
+    ],
+    "forecast_max_copy_age_hours": 24
   },
   "monitor_groups": {
     "hourly": "every hour",
@@ -143,7 +144,14 @@
     "skip_if_no_new_basis": true,
     "expires_at": "next_slot",
     "guid_pattern": "urn:surabaya-news:insight:YYYY-MM-DD:HH",
-    "link": "https://github.com/xilverkamui/surabaya-news#insight-ai"
+    "link": "https://github.com/xilverkamui/surabaya-news#insight-ai",
+    "basis_min_validity_after_slot_minutes": 120,
+    "basis_topics": [
+      "weather",
+      "traffic and public transport",
+      "public services",
+      "disaster or safety"
+    ]
   },
   "execution": {
     "write_priority": "mandatory_after_validation",
@@ -151,7 +159,7 @@
     "budget_kind": "bounded_optional_research_mandatory_commit",
     "partial_verified_candidates_commit": true,
     "checkpoint_only_after_complete_coverage": true,
-    "heartbeat_every_run": "except_quiet_hours_without_feed_change",
+    "heartbeat_every_run": true,
     "stage_report_required": true,
     "stage_report_destination": "scheduled_task_result",
     "stages": [
@@ -210,31 +218,19 @@
     "research_cutoff_from_curate_start_seconds": 120,
     "target_total_run_seconds": 240,
     "slow_start_threshold_seconds": 240,
-    "run_deadline_seconds": 600
+    "run_deadline_seconds": 600,
+    "slow_start_scope": [
+      "SRC-004 alerts",
+      "urgent P1 from SRC-002 first page",
+      "P4 items due in this slot",
+      "removal of expired items"
+    ]
   },
   "schedule": {
     "recommended_start_minute": 50,
     "slot_rule": "start minute 45-59 belongs to the next hour's slot; otherwise the current hour",
     "slot_date": "date of the slot, so 23:50 is slot 00:00 of the next day",
     "alert_min_validity_after_slot_minutes": 15
-  },
-  "quiet_hours": {
-    "slots": [
-      "23:00",
-      "00:00",
-      "01:00",
-      "02:00",
-      "03:00"
-    ],
-    "allowed": [
-      "SRC-004 alerts",
-      "urgent P1 from SRC-002 first page and one local search",
-      "SRC-001 prayer times when due",
-      "removal of expired items"
-    ],
-    "max_original_pages": 3,
-    "max_research_rounds": 2,
-    "commit_only_if_feed_changes": true
   },
   "state": {
     "metadata_basis": "items_in_feed",
