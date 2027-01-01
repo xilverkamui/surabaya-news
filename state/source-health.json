@@ -12,8 +12,8 @@
     {
       "id": "SRC-002",
       "status": "limited",
-      "last_checked_wib": "2027-01-01T08:15:19+07:00",
-      "note": "Indeks bertanggal dan fallback belum menutup jendela; hasil terbaru yang terlihat didominasi acara yang sudah berakhir.",
+      "last_checked_wib": "2027-01-01T09:15:47+07:00",
+      "note": "Indeks bertanggal, tetapi tautan insiden tol KM 801 membuka artikel lain dan halaman asli tidak dapat diakses. Perayaan telah selesai; prakiraan media bukan P4; liputan nasional tidak relevan. Paginasi belum menutup jendela.",
       "origin": "Newsroom_current_run"
     },
     {
@@ -26,8 +26,8 @@
     {
       "id": "SRC-004",
       "status": "limited",
-      "last_checked_wib": "2027-01-01T08:15:19+07:00",
-      "note": "Peringatan 06.00–08.00 WIB sudah berakhir dan tidak mencakup Surabaya Raya; jalur BMKG kedua tidak dapat diakses.",
+      "last_checked_wib": "2027-01-01T09:15:47+07:00",
+      "note": "Halaman utama tidak menampilkan nowcast aktif; jalur kedua tidak bisa dibuka, kebaruan belum terkonfirmasi penuh.",
       "origin": "Newsroom_current_run"
     },
     {
@@ -40,8 +40,8 @@
     {
       "id": "SRC-006",
       "status": "limited",
-      "last_checked_wib": "2027-01-01T08:15:19+07:00",
-      "note": "BPBD menampilkan arsip; daftar Pemkot tidak tampil dan fallback belum menutup cakupan.",
+      "last_checked_wib": "2027-01-01T09:15:47+07:00",
+      "note": "BPBD menampilkan arsip 2025, daftar Pemkot tidak tampil, dan Pusdalops tidak menampilkan daftar kejadian bertanggal.",
       "origin": "Newsroom_current_run"
     },
     {
@@ -54,15 +54,15 @@
     {
       "id": "SRC-008",
       "status": "limited",
-      "last_checked_wib": "2027-01-01T08:15:19+07:00",
-      "note": "Indeks dan fallback tidak memberi cakupan waktu yang terverifikasi.",
+      "last_checked_wib": "2027-01-01T09:15:47+07:00",
+      "note": "Klaim baru malware iPhone belum dikonfirmasi sumber primer yang sesuai. Empat artikel dibuka tetapi terbit di luar jendela enam jam; halaman indeks kedua tidak aktual.",
       "origin": "Newsroom_current_run"
     },
     {
       "id": "SRC-009",
       "status": "limited",
-      "last_checked_wib": "2027-01-01T08:15:19+07:00",
-      "note": "SIM belum dikonfirmasi oleh sumber primer atau independen; rangkuman gempa belum terverifikasi sebagai perkembangan material yang unik.",
+      "last_checked_wib": "2027-01-01T09:15:47+07:00",
+      "note": "SIM belum terkonfirmasi primer atau independen. Pembersihan limbah Mojokerto terbit di luar jendela enam jam. Rangkuman gempa belum diverifikasi sebagai perubahan material yang unik.",
       "origin": "Newsroom_current_run"
     },
     {
@@ -96,8 +96,8 @@
   ],
   "local_discovery": {
     "status": "limited",
-    "last_checked_wib": "2027-01-01T08:15:19+07:00",
+    "last_checked_wib": "2027-01-01T09:15:47+07:00",
     "origin": "Newsroom_current_run",
-    "note": "Petunjuk SIM Surabaya lama; penyesuaian layanan Sidoarjo dari luar daftar sumber belum dikonfirmasi primer dan pekerjaan pipa yang dilaporkan berakhir pagi ini. Cakupan belum lengkap."
+    "note": "Cakupan mobilitas, utilitas, keselamatan dan layanan belum lengkap. Rujukan SIM sama dengan SRC-009; hasil maritim bukan prakiraan kota."
   }
 }

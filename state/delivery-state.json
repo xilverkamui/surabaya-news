@@ -4,22 +4,22 @@
   "publisher_import_verified": false,
   "publisher_publication_verified": false,
   "last_run": {
-    "started_at": "2027-01-01T08:12:17+07:00",
-    "at_wib": "2027-01-01T08:15:19+07:00",
+    "started_at": "2027-01-01T09:12:17+07:00",
+    "at_wib": "2027-01-01T09:15:47+07:00",
     "trigger": "schedule",
-    "slot_wib": "08:00",
+    "slot_wib": "09:00",
     "mode": "live_rss",
     "result": "prepared_for_github_verification",
     "added": 0,
-    "removed_expired": 2,
+    "removed_expired": 0,
     "removed_superseded": 0,
     "removed_non_news": 0,
     "retained": 26,
     "total_items": 26,
     "categories": {
-      "P1": 1,
       "P2": 24,
-      "P4": 1
+      "P4": 1,
+      "P1": 1
     },
     "added_categories": {
       "P1": 0,
@@ -31,63 +31,45 @@
     "curation_audit": {
       "SRC-001": {
         "status": "not_due",
-        "reason": "Jadwal sholat hari ini sudah ada."
+        "reason": "Jadwal sholat Surabaya untuk hari ini sudah ada."
       },
       "SRC-002": {
         "status": "partial",
         "discovered": null,
-        "original_opened": 0,
+        "original_opened": 1,
         "eligible": 0,
         "added": 0,
         "duplicate": 0,
-        "rejected": null,
-        "deferred_unverified": null,
-        "reason": "Indeks bertanggal dan fallback belum menutup jendela; hasil terbaru yang terlihat didominasi acara yang sudah berakhir.",
+        "rejected": 3,
+        "deferred_unverified": 1,
+        "reason": "Indeks bertanggal, tetapi tautan insiden tol KM 801 membuka artikel lain dan halaman asli tidak dapat diakses. Perayaan telah selesai; prakiraan media bukan P4; liputan nasional tidak relevan. Paginasi belum menutup jendela.",
         "examples": [
-          "https://www.suarasurabaya.net/kelanakota/"
+          "https://www.suarasurabaya.net/kelanakota/",
+          "https://www.suarasurabaya.net/kelanakota/2027/dua-meninggal-dalam-kecelakaan-mobil-di-tol-gempol-pasuruan-km-801/"
         ]
       },
       "SRC-003": {
+        "status": "not_due",
+        "reason": "Bukan slot prakiraan."
+      },
+      "SRC-004": {
         "status": "partial",
-        "discovered": 1,
-        "original_opened": 1,
+        "discovered": 0,
+        "original_opened": 0,
         "eligible": 0,
         "added": 0,
         "duplicate": 0,
         "rejected": 0,
-        "deferred_unverified": 1,
-        "reason": "Prakiraan Jambangan diperbarui 07.00 WIB, tetapi ekstraksi tidak menunjukkan kondisi cuaca per jam yang dapat dicocokkan dengan suhu; observasi tidak dipakai.",
+        "deferred_unverified": 0,
+        "reason": "Halaman utama tidak menampilkan nowcast aktif; jalur kedua tidak bisa dibuka, kebaruan belum terkonfirmasi penuh.",
         "examples": [
-          "https://www.bmkg.go.id/cuaca/prakiraan-cuaca/35.78"
-        ]
-      },
-      "SRC-004": {
-        "status": "partial",
-        "discovered": 1,
-        "original_opened": 1,
-        "eligible": 0,
-        "added": 0,
-        "duplicate": 0,
-        "rejected": 1,
-        "deferred_unverified": null,
-        "reason": "Peringatan 06.00–08.00 WIB sudah berakhir dan tidak mencakup Surabaya Raya; jalur BMKG kedua tidak dapat diakses.",
-        "examples": [
-          "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/35"
+          "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/35",
+          "https://www.bmkg.go.id/alerts/nowcast/id"
         ]
       },
       "SRC-005": {
-        "status": "partial",
-        "discovered": null,
-        "original_opened": 0,
-        "eligible": 0,
-        "added": 0,
-        "duplicate": 0,
-        "rejected": null,
-        "deferred_unverified": null,
-        "reason": "Beranda dan fallback belum menutup cakupan pengumuman bertanggal.",
-        "examples": [
-          "https://www.pdam-sby.go.id/"
-        ]
+        "status": "not_due",
+        "reason": "Bukan slot empat jam."
       },
       "SRC-006": {
         "status": "partial",
@@ -98,9 +80,11 @@
         "duplicate": 0,
         "rejected": null,
         "deferred_unverified": null,
-        "reason": "BPBD menampilkan arsip; daftar Pemkot tidak tampil dan fallback belum menutup cakupan.",
+        "reason": "BPBD menampilkan arsip 2025, daftar Pemkot tidak tampil, dan Pusdalops tidak menampilkan daftar kejadian bertanggal.",
         "examples": [
-          "https://bpbd.surabaya.go.id/"
+          "https://bpbd.surabaya.go.id/",
+          "https://www.surabaya.go.id/id/berita",
+          "https://bpbd.surabaya.go.id/view/pusdalops"
         ]
       },
       "SRC-007": {
@@ -110,15 +94,16 @@
       "SRC-008": {
         "status": "partial",
         "discovered": null,
-        "original_opened": 0,
+        "original_opened": 5,
         "eligible": 0,
         "added": 0,
         "duplicate": 0,
-        "rejected": null,
-        "deferred_unverified": null,
-        "reason": "Indeks dan fallback tidak memberi cakupan waktu yang terverifikasi.",
+        "rejected": 4,
+        "deferred_unverified": 1,
+        "reason": "Klaim baru malware iPhone belum dikonfirmasi sumber primer yang sesuai. Empat artikel dibuka tetapi terbit di luar jendela enam jam; halaman indeks kedua tidak aktual.",
         "examples": [
-          "https://inet.detik.com/indeks"
+          "https://inet.detik.com/indeks",
+          "https://inet.detik.com/security/d-8822667/ngeri-ribuan-iphone-kena-malware-cuma-gara-gara-gambar-logo"
         ]
       },
       "SRC-009": {
@@ -128,11 +113,12 @@
         "eligible": 0,
         "added": 0,
         "duplicate": 0,
-        "rejected": null,
+        "rejected": 1,
         "deferred_unverified": 2,
-        "reason": "SIM belum dikonfirmasi oleh sumber primer atau independen; rangkuman gempa belum terverifikasi sebagai perkembangan material yang unik.",
+        "reason": "SIM belum terkonfirmasi primer atau independen. Pembersihan limbah Mojokerto terbit di luar jendela enam jam. Rangkuman gempa belum diverifikasi sebagai perubahan material yang unik.",
         "examples": [
-          "https://www.detik.com/jatim/berita/indeks"
+          "https://www.detik.com/jatim/berita/indeks",
+          "https://www.detik.com/jatim/berita/d-8822492/sim-mati-saat-tahun-baru-2027-ini-jadwal-layanan-cak-bhabin-surabaya"
         ]
       },
       "SRC-010": {
@@ -144,49 +130,30 @@
         "reason": "Tidak aktif."
       },
       "SRC-012": {
-        "status": "partial",
-        "discovered": null,
-        "original_opened": 1,
-        "eligible": 0,
-        "added": 0,
-        "duplicate": 0,
-        "rejected": null,
-        "deferred_unverified": null,
-        "reason": "Indeks dan satu artikel asli dibuka; diagnostik belum konklusif, tidak untuk rilis.",
-        "examples": [
-          "https://www.cnbcindonesia.com/"
-        ]
+        "status": "not_due",
+        "reason": "Bukan slot diagnostik."
       },
       "SRC-013": {
-        "status": "partial",
-        "discovered": null,
-        "original_opened": 1,
-        "eligible": 0,
-        "added": 0,
-        "duplicate": 0,
-        "rejected": null,
-        "deferred_unverified": null,
-        "reason": "Indeks dan satu artikel asli dibuka; diagnostik belum konklusif, tidak untuk rilis.",
-        "examples": [
-          "https://www.cnbcindonesia.com/tech"
-        ]
+        "status": "not_due",
+        "reason": "Bukan slot diagnostik."
       },
       "local_discovery": {
         "status": "partial",
         "discovered": null,
-        "original_opened": 2,
+        "original_opened": 1,
         "eligible": 0,
         "added": 0,
         "duplicate": 0,
-        "rejected": 2,
+        "rejected": null,
         "deferred_unverified": null,
-        "reason": "Petunjuk SIM Surabaya lama; penyesuaian layanan Sidoarjo dari luar daftar sumber belum dikonfirmasi primer dan pekerjaan pipa yang dilaporkan berakhir pagi ini. Cakupan belum lengkap.",
+        "reason": "Cakupan mobilitas, utilitas, keselamatan dan layanan belum lengkap. Rujukan SIM sama dengan SRC-009; hasil maritim bukan prakiraan kota.",
         "examples": [
-          "https://suaradesa.co/daerah/tahun-baru-2027-layanan-sim-sidoarjo-tutup-diskon-pdam-berakhir/"
+          "https://www.detik.com/jatim/berita/d-8822492/sim-mati-saat-tahun-baru-2027-ini-jadwal-layanan-cak-bhabin-surabaya",
+          "https://www.surabaya.go.id/id/berita/26111/bpbd-surabaya-minta-warga-waspada-cuaca-ekstrem-hingga-4-januari-2027"
         ]
       }
     },
-    "note": "Pencarian ditutup pada batas 120 detik sejak INIT. Tidak ada checkpoint yang dimajukan; status distribusi eksternal dipertahankan."
+    "note": "Riset berhenti pada cutoff 120 detik sejak INIT. Checkpoint tidak dimajukan; byte feed dan kolom distribusi eksternal dipertahankan."
   },
   "recent_delivery_metadata": [
     {
