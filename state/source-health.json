@@ -12,8 +12,8 @@
     {
       "id": "SRC-002",
       "status": "limited",
-      "last_checked_wib": "2027-01-01T05:16:38+07:00",
-      "note": "Dua halaman Kelana Kota bertanggal; artikel Kalimas 22.50 di luar lookback 6 jam, tiga laporan perayaan tidak memberi perkembangan praktis yang masih berlaku.",
+      "last_checked_wib": "2027-01-01T07:15:04+07:00",
+      "note": "Indeks tertanggal dan fallback dibaca; laporan perayaan 00.53 di luar jendela P2 dan tidak memuat dampak yang masih berlaku.",
       "origin": "Newsroom_current_run"
     },
     {
@@ -26,8 +26,8 @@
     {
       "id": "SRC-004",
       "status": "ok",
-      "last_checked_wib": "2027-01-01T05:16:38+07:00",
-      "note": "Halaman resmi menyatakan tidak ada nowcasting aktif di Jawa Timur saat diperiksa.",
+      "last_checked_wib": "2027-01-01T07:15:04+07:00",
+      "note": "Nowcasting 06.00–08.00 WIB aktif di luar Surabaya Raya; tidak ada area prioritas tercantum.",
       "origin": "Newsroom_current_run"
     },
     {
@@ -40,8 +40,8 @@
     {
       "id": "SRC-006",
       "status": "limited",
-      "last_checked_wib": "2027-01-01T05:16:38+07:00",
-      "note": "Indeks BPBD menampilkan berita lama dan ekstraksi daftar Pemkot tidak lengkap; fallback belum menutup jendela.",
+      "last_checked_wib": "2027-01-01T07:15:04+07:00",
+      "note": "Indeks BPBD berisi arsip lama; daftar Pemkot tidak terbaca, fallback tidak menutup cakupan.",
       "origin": "Newsroom_current_run"
     },
     {
@@ -54,15 +54,15 @@
     {
       "id": "SRC-008",
       "status": "limited",
-      "last_checked_wib": "2027-01-01T05:16:38+07:00",
-      "note": "Indeks dan pencarian fallback dibaca sebagian; laporan ASUS 22.30 serta tiga artikel lain dibuka tetapi lebih tua dari lookback 6 jam. Cakupan belum tuntas.",
+      "last_checked_wib": "2027-01-01T07:15:04+07:00",
+      "note": "Indeks tanpa jam dan fallback tidak menutup jendela. Empat artikel asli: tiga di luar pilar teknologi praktis, satu opini lama.",
       "origin": "Newsroom_current_run"
     },
     {
       "id": "SRC-009",
       "status": "limited",
-      "last_checked_wib": "2027-01-01T05:16:38+07:00",
-      "note": "Dua halaman indeks dengan waktu relatif dan fallback; peluncuran Kalimas 00.10 WIB menambah konfirmasi operasi rutin setelah pengumuman awal. Berita limbah 22.30 di luar lookback; penyekatan Cito tidak terverifikasi masih aktif.",
+      "last_checked_wib": "2027-01-01T07:15:04+07:00",
+      "note": "Dua indeks waktu relatif dan fallback; wisata Gresik tanpa perkembangan, perayaan Sidoarjo lewat, dispensasi SIM belum terkonfirmasi independen, rangkuman gempa belum tuntas diverifikasi.",
       "origin": "Newsroom_current_run"
     },
     {
@@ -96,8 +96,8 @@
   ],
   "local_discovery": {
     "status": "limited",
-    "last_checked_wib": "2027-01-01T05:16:38+07:00",
+    "last_checked_wib": "2027-01-01T07:15:04+07:00",
     "origin": "Newsroom_current_run",
-    "note": "Pencarian mobilitas, utilitas, keselamatan dan layanan dilakukan. Hasil didominasi pemberitahuan lama dan agenda pergantian tahun; tidak ada tambahan unik yang terverifikasi."
+    "note": "Pencarian mobilitas, utilitas, keselamatan dan layanan menghasilkan arsip/perayaan dan petunjuk SIM yang telah diperiksa melalui SRC-009; tidak ada tambahan unik terverifikasi."
   }
 }

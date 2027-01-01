@@ -4,30 +4,30 @@
   "publisher_import_verified": false,
   "publisher_publication_verified": false,
   "last_run": {
-    "started_at": "2027-01-01T05:12:17+07:00",
-    "at_wib": "2027-01-01T05:16:38+07:00",
+    "started_at": "2027-01-01T07:12:21+07:00",
+    "at_wib": "2027-01-01T07:15:04+07:00",
     "trigger": "schedule",
-    "slot_wib": "05:00",
+    "slot_wib": "07:00",
     "mode": "live_rss",
     "result": "prepared_for_github_verification",
-    "added": 1,
-    "removed_expired": 0,
+    "added": 0,
+    "removed_expired": 2,
     "removed_superseded": 0,
     "removed_non_news": 0,
-    "retained": 29,
-    "total_items": 30,
+    "retained": 28,
+    "total_items": 28,
     "categories": {
-      "P1": 2,
-      "P2": 27,
+      "P1": 1,
+      "P2": 26,
       "P4": 1
     },
     "added_categories": {
       "P1": 0,
-      "P2": 1,
+      "P2": 0,
       "P4": 0
     },
     "coverage_complete": false,
-    "editorial_outcome": "NEWS_ADDED",
+    "editorial_outcome": "INSUFFICIENT_COVERAGE",
     "curation_audit": {
       "SRC-001": {
         "status": "not_due",
@@ -36,16 +36,15 @@
       "SRC-002": {
         "status": "partial",
         "discovered": null,
-        "original_opened": 4,
+        "original_opened": 1,
         "eligible": 0,
         "added": 0,
         "duplicate": 0,
-        "rejected": 4,
+        "rejected": 1,
         "deferred_unverified": null,
-        "reason": "Dua halaman Kelana Kota bertanggal; artikel Kalimas 22.50 di luar lookback 6 jam, tiga laporan perayaan tidak memberi perkembangan praktis yang masih berlaku.",
+        "reason": "Indeks tertanggal dan fallback dibaca; laporan perayaan 00.53 di luar jendela P2 dan tidak memuat dampak yang masih berlaku.",
         "examples": [
-          "https://www.suarasurabaya.net/kelanakota/",
-          "https://www.suarasurabaya.net/kelanakota/2026/pemkot-surabaya-launching-ulang-wisata-kalimas-jadi-opsi-wisata-masyarakat-tiap-akhir-pekan/"
+          "https://www.suarasurabaya.net/kelanakota/"
         ]
       },
       "SRC-003": {
@@ -54,14 +53,14 @@
       },
       "SRC-004": {
         "status": "complete",
-        "discovered": 0,
+        "discovered": 1,
         "original_opened": 1,
         "eligible": 0,
         "added": 0,
         "duplicate": 0,
-        "rejected": 0,
+        "rejected": 1,
         "deferred_unverified": 0,
-        "reason": "Halaman resmi menyatakan tidak ada nowcasting aktif di Jawa Timur saat diperiksa.",
+        "reason": "Nowcasting 06.00–08.00 WIB aktif di luar Surabaya Raya; tidak ada area prioritas tercantum.",
         "examples": [
           "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/35"
         ]
@@ -74,12 +73,12 @@
         "status": "partial",
         "discovered": null,
         "original_opened": 0,
-        "eligible": null,
+        "eligible": 0,
         "added": 0,
-        "duplicate": null,
+        "duplicate": 0,
         "rejected": null,
         "deferred_unverified": null,
-        "reason": "Indeks BPBD menampilkan berita lama dan ekstraksi daftar Pemkot tidak lengkap; fallback belum menutup jendela.",
+        "reason": "Indeks BPBD berisi arsip lama; daftar Pemkot tidak terbaca, fallback tidak menutup cakupan.",
         "examples": [
           "https://bpbd.surabaya.go.id/",
           "https://www.surabaya.go.id/id/berita"
@@ -98,26 +97,24 @@
         "duplicate": 0,
         "rejected": 4,
         "deferred_unverified": null,
-        "reason": "Indeks dan pencarian fallback dibaca sebagian; laporan ASUS 22.30 serta tiga artikel lain dibuka tetapi lebih tua dari lookback 6 jam. Cakupan belum tuntas.",
+        "reason": "Indeks tanpa jam dan fallback tidak menutup jendela. Empat artikel asli: tiga di luar pilar teknologi praktis, satu opini lama.",
         "examples": [
-          "https://inet.detik.com/indeks",
-          "https://inet.detik.com/security/d-8822046/asus-sarankan-239-model-laptop-dipensiunkan-celah-keamanan-tak-bisa-ditambal"
+          "https://inet.detik.com/indeks"
         ]
       },
       "SRC-009": {
         "status": "partial",
         "discovered": null,
-        "original_opened": 3,
-        "eligible": 1,
-        "added": 1,
+        "original_opened": 4,
+        "eligible": 0,
+        "added": 0,
         "duplicate": 0,
         "rejected": 2,
-        "deferred_unverified": null,
-        "reason": "Dua halaman indeks dengan waktu relatif dan fallback; peluncuran Kalimas 00.10 WIB menambah konfirmasi operasi rutin setelah pengumuman awal. Berita limbah 22.30 di luar lookback; penyekatan Cito tidak terverifikasi masih aktif.",
+        "deferred_unverified": 2,
+        "reason": "Dua indeks waktu relatif dan fallback; wisata Gresik tanpa perkembangan, perayaan Sidoarjo lewat, dispensasi SIM belum terkonfirmasi independen, rangkuman gempa belum tuntas diverifikasi.",
         "examples": [
           "https://www.detik.com/jatim/berita/indeks",
-          "https://www.detik.com/jatim/wisata/d-8822524/ganti-tahun-wisata-perahu-kalimas-surabaya-punya-wajah-baru",
-          "https://www.detik.com/jatim/berita/d-8821871/limbah-b3-dibersihkan-usai-7-bulan-cemari-permukiman-di-mojokerto"
+          "https://www.detik.com/jatim/berita/d-8822492/sim-mati-saat-tahun-baru-2027-ini-jadwal-layanan-cak-bhabin-surabaya"
         ]
       },
       "SRC-010": {
@@ -140,18 +137,18 @@
         "status": "partial",
         "discovered": null,
         "original_opened": 1,
-        "eligible": null,
+        "eligible": 0,
         "added": 0,
-        "duplicate": null,
+        "duplicate": 0,
         "rejected": null,
         "deferred_unverified": null,
-        "reason": "Pencarian mobilitas, utilitas, keselamatan dan layanan dilakukan. Hasil didominasi pemberitahuan lama dan agenda pergantian tahun; tidak ada tambahan unik yang terverifikasi.",
+        "reason": "Pencarian mobilitas, utilitas, keselamatan dan layanan menghasilkan arsip/perayaan dan petunjuk SIM yang telah diperiksa melalui SRC-009; tidak ada tambahan unik terverifikasi.",
         "examples": [
-          "https://www.detik.com/jatim/berita/d-8821694/malam-tahun-baru-2027-cek-rekayasa-lalu-lintas-di-sejumlah-wilayah-jatim"
+          "https://www.detik.com/jatim/berita/d-8822492/sim-mati-saat-tahun-baru-2027-ini-jadwal-layanan-cak-bhabin-surabaya"
         ]
       }
     },
-    "note": "Subset terverifikasi. Tidak ada checkpoint P2 yang dimajukan. Distribusi eksternal tidak diperiksa."
+    "note": "Kurasi ditutup pada batas anggaran sejak INIT. Dua pengaturan lalu lintas khusus malam pergantian tahun berakhir. Checkpoint tidak dimajukan; status distribusi eksternal dipertahankan."
   },
   "recent_delivery_metadata": [
     {
@@ -484,7 +481,8 @@
       "canonical_url": "https://www.suarasurabaya.net/kelanakota/2026/polres-pelabuhan-tanjung-perak-terapkan-penyekatan-2-titik-jelang-tahun-baru-2027-ini-rekayasanya/",
       "category": "P1",
       "added_at": "2026-12-31T14:15:21+07:00",
-      "status": "in_rss_not_verified_imported"
+      "status": "expired_removed_not_verified_imported",
+      "removed_at": "2027-01-01T07:15:04+07:00"
     },
     {
       "source_id": "SRC-002",
@@ -527,7 +525,8 @@
       "canonical_url": "https://www.suarasurabaya.net/kelanakota/2026/polresta-sidoarjo-siapkan-penyekatan-dan-tilang-manual-konvoi-sound-horeg-hingga-knalpot-brong-di-malam-tahun-baru/",
       "category": "P2",
       "added_at": "2026-12-31T18:15:39+07:00",
-      "status": "in_rss_not_verified_imported"
+      "status": "expired_removed_not_verified_imported",
+      "removed_at": "2027-01-01T07:15:04+07:00"
     },
     {
       "guid": "jadwal-sholat-surabaya-2027-01-01",
