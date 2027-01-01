@@ -37,7 +37,8 @@ Berlaku untuk P1 dan P2 lokal di area prioritas. Tidak berlaku untuk P4, peringa
 - **Jangan menunda.** Item dengan satu sumber yang memenuhi syarat tetap terbit. Jika pelengkap tidak ditemukan atau waktu riset habis, terbitkan yang sudah terverifikasi.
 - **Sumber utama:** sumber aktif di registry, atau halaman asli instansi resmi yang berwenang. Media tepercaya di luar registry (redaksi jelas, artikel asli bertanggal, bukan agregator) boleh menjadi sumber pendukung, atau sumber utama bila dikonfirmasi satu sumber independen lain.
 - **Independensi.** Beberapa media yang mengutip rilis atau narasumber yang sama dihitung sebagai satu konfirmasi.
-- **Buka setiap sumber.** Hanya cantumkan sumber yang halaman aslinya dibuka dan faktanya dipakai di item. Snippet pencarian bukan sumber.
-- **Data berbeda.** Pakai keterangan instansi yang berwenang dan paling baru. Jika belum jelas, sebutkan perbedaannya beserta sumber masing-masing. Jangan merata-rata, memilih angka paling dramatis, atau menyimpulkan sendiri.
+- **Buka setiap sumber.** Hanya pakai fakta dari halaman asli yang dibuka. Snippet pencarian bukan sumber.
+- **Tampilan bersih.** Item hanya mencantumkan sumber utama. Sumber pendukung dicatat di metadata, tidak didaftar di teks.
+- **Data berbeda.** Pakai keterangan instansi yang berwenang dan paling baru. Jika belum jelas, sebutkan perbedaannya dan asal tiap data di dalam kalimat. Jangan merata-rata, memilih angka paling dramatis, atau menyimpulkan sendiri.
 - **Info warga.** Hanya dari halaman publik, berusia maksimal 6 jam, dengan lokasi dan waktu jelas, untuk kejadian yang sudah punya sumber utama terverifikasi. Tulis dalam kalimat terpisah yang diawali "Belum terkonfirmasi:". Jangan pakai di judul, sebagai dasar klasifikasi P1, atau untuk korban, dugaan tindak pidana, tuduhan, dan identitas orang. Jangan menyebut nama atau akun warga.
 - **Perkembangan berikutnya.** Fakta material baru dari sumber terverifikasi menjadi item revisi dengan GUID tersendiri dan judul yang menjelaskan perubahannya. Sumber tambahan yang hanya mengulang fakta lama, atau info warga saja, tidak memicu item baru.
