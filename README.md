@@ -12,7 +12,6 @@ Ringkasan saja; nilai dan aturan yang berlaku ada di config/scheduler.json, guid
 - **Jadwal:** satu agent berjalan tiap jam, disarankan pada menit ke-50. Run menit 45–59 dihitung sebagai slot jam berikutnya, misalnya 03:50 menjadi slot 04:00. Jadwal sebenarnya diatur di platform AI.
 - **Distribusi:** rss-publisher membaca feed pada menit ke-5 dan memposting ke Telegram. Dikelola di luar repo ini.
 - **Isi:** berita P1 dan P2, jadwal sholat, prakiraan BMKG, dan Insight AI. Kejadian lokal dapat menggabungkan beberapa sumber dalam satu item.
-- **Jam tenang (slot 23:00–03:00):** hanya peringatan BMKG, berita urgent dan jadwal sholat. Tanpa perubahan feed, tidak ada commit.
 - **Batas run:** riset maksimal 2 menit, 12 halaman artikel dan 3 putaran. Run berhenti tanpa menulis bila melewati 10 menit sebelum penulisan dimulai.
 - **Retensi:** feed 48 jam; item yang punya masa berlaku keluar lebih awal. GUID dan pubDate tidak berubah.
 - **Keamanan:** semua file dan riwayat Git bersifat publik. Jangan simpan token, data pribadi atau log mentah.

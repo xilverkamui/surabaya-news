@@ -47,6 +47,8 @@ Berlaku untuk P1 dan P2 lokal di area prioritas. Tidak berlaku untuk P4, peringa
 Saran praktis buatan AI pada slot 04, 08, 12, 16 dan 20 WIB, paling banyak satu item per slot. Insight adalah interpretasi, bukan berita, sehingga wajib diberi keterangan AI.
 
 - **Dasar:** hanya item lokal di feed yang masih berlaku, termasuk prakiraan dan peringatan BMKG serta item yang ditambahkan pada run yang sama. Sebutkan fakta dasarnya di tiap saran. Tidak ada riset tambahan dan tidak ada fakta baru.
+- **Masih berguna saat dibaca:** dasarnya masih berlaku minimal 2 jam setelah jam slot. Jangan memakai acara atau keberangkatan yang dimulai sebelum itu.
+- **Relevan untuk banyak orang:** utamakan cuaca, lalu lintas dan transportasi umum, layanan publik, atau bencana. Jangan memakai satu jadwal kapal, satu acara, atau topik sempit lain.
 - **Isi:** tindakan yang bisa langsung dilakukan pembaca pada periode slot itu. Ikuti fokus per jam di config/sources.json.
 - **Lewati** bila tidak ada dasar yang masih berlaku, atau sarannya sama dengan insight sebelumnya tanpa perubahan kondisi. Jangan membuat saran umum sebagai pengisi.
 - **Jangan** memakai info warga, berita teknologi, atau kasus kriminal sebagai dasar; jangan memberi nasihat medis, hukum atau keuangan; jangan menyebut rute alternatif yang tidak ada di sumber; jangan menyatakan kondisi aman atau lancar.
