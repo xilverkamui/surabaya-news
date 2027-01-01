@@ -4,26 +4,26 @@
   "publisher_import_verified": false,
   "publisher_publication_verified": false,
   "last_run": {
-    "started_at": "2027-01-01T20:12:19+07:00",
-    "at_wib": "2027-01-01T20:15:33+07:00",
+    "started_at": "2027-01-01T21:12:20+07:00",
+    "at_wib": "2027-01-01T21:16:04+07:00",
     "trigger": "schedule",
-    "slot_wib": "20:00",
+    "slot_wib": "21:00",
     "mode": "live_rss",
     "result": "prepared_for_github_verification",
     "added": 2,
     "removed_expired": 0,
     "removed_superseded": 0,
     "removed_non_news": 0,
-    "retained": 32,
-    "total_items": 34,
+    "retained": 34,
+    "total_items": 36,
     "categories": {
-      "P1": 1,
-      "P2": 32,
+      "P1": 2,
+      "P2": 33,
       "P4": 1
     },
     "added_categories": {
-      "P1": 0,
-      "P2": 2,
+      "P1": 1,
+      "P2": 1,
       "P4": 0
     },
     "coverage_complete": false,
@@ -31,7 +31,7 @@
     "curation_audit": {
       "SRC-001": {
         "status": "not_due",
-        "reason": "Jadwal hari ini sudah ada; tidak perlu catch-up.",
+        "reason": "Jadwal hari ini sudah ada.",
         "discovered": null,
         "original_opened": 0,
         "eligible": 0,
@@ -41,52 +41,21 @@
         "deferred_unverified": null,
         "examples": []
       },
-      "SRC-002": {
-        "status": "partial",
-        "reason": "Dua halaman indeks dibaca. Benowo, Dindik dan KBS sudah tercakup; perkembangan gempa tanpa dampak langsung wilayah prioritas yang terverifikasi. Perkara ESDM tidak dipakai tanpa konfirmasi tambahan.",
-        "discovered": 20,
-        "original_opened": 4,
+      "SRC-003": {
+        "status": "not_due",
+        "reason": "Di luar slot 21 WIB.",
+        "discovered": null,
+        "original_opened": 0,
         "eligible": 0,
         "added": 0,
-        "duplicate": 3,
+        "duplicate": null,
         "rejected": null,
         "deferred_unverified": null,
-        "examples": [
-          "https://www.suarasurabaya.net/kelanakota/",
-          "https://www.suarasurabaya.net/kelanakota/page/2/"
-        ]
-      },
-      "SRC-003": {
-        "status": "partial",
-        "reason": "Pemutakhiran Jambangan 19.00 WIB terbaca; kondisi per jam tidak terbaca, sehingga tidak dapat dicocokkan dengan suhu dan jam.",
-        "discovered": 1,
-        "original_opened": 1,
-        "eligible": 0,
-        "added": 0,
-        "duplicate": 0,
-        "rejected": 0,
-        "deferred_unverified": 1,
-        "examples": [
-          "https://www.bmkg.go.id/cuaca/prakiraan-cuaca/35.78.23.1001"
-        ]
-      },
-      "SRC-004": {
-        "status": "complete",
-        "reason": "Laman resmi Jawa Timur menyatakan tidak ada nowcast aktif.",
-        "discovered": 0,
-        "original_opened": 1,
-        "eligible": 0,
-        "added": 0,
-        "duplicate": 0,
-        "rejected": 0,
-        "deferred_unverified": 0,
-        "examples": [
-          "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/35"
-        ]
+        "examples": []
       },
       "SRC-005": {
-        "status": "unavailable",
-        "reason": "Situs tidak dapat diakses melalui pembaca web; pencarian tidak menemukan pengumuman segar yang dapat dibuka.",
+        "status": "not_due",
+        "reason": "Di luar slot 21 WIB.",
         "discovered": null,
         "original_opened": 0,
         "eligible": 0,
@@ -94,24 +63,7 @@
         "duplicate": null,
         "rejected": null,
         "deferred_unverified": null,
-        "examples": [
-          "https://www.pdam-sby.go.id/"
-        ]
-      },
-      "SRC-006": {
-        "status": "partial",
-        "reason": "Beranda BPBD menampilkan berita lama; indeks Pemkot tidak menampilkan daftar artikel baru dan pencarian tidak memverifikasi kejadian baru.",
-        "discovered": null,
-        "original_opened": 0,
-        "eligible": 0,
-        "added": 0,
-        "duplicate": null,
-        "rejected": null,
-        "deferred_unverified": null,
-        "examples": [
-          "https://bpbd.surabaya.go.id/",
-          "https://www.surabaya.go.id/id/berita"
-        ]
+        "examples": []
       },
       "SRC-007": {
         "status": "inactive",
@@ -125,39 +77,9 @@
         "deferred_unverified": null,
         "examples": []
       },
-      "SRC-008": {
-        "status": "partial",
-        "reason": "Tim terpadu terverifikasi. Indeks tanpa cap waktu dan sejumlah tautan belum diverifikasi; artikel iPhone dan streaming sudah tercakup.",
-        "discovered": 20,
-        "original_opened": 6,
-        "eligible": 1,
-        "added": 1,
-        "duplicate": 2,
-        "rejected": null,
-        "deferred_unverified": null,
-        "examples": [
-          "https://inet.detik.com/indeks",
-          "https://inet.detik.com/law-and-policy/d-8823211/ribuan-anak-terpapar-konten-ekstremisme-komdigi-sisir-ruang-digital"
-        ]
-      },
-      "SRC-009": {
-        "status": "partial",
-        "reason": "Arah pembangunan Surabaya terverifikasi. Tol Gempas tidak dipakai: kejadian sudah tercakup dan laporan lanjutan memuat tanggal yang tidak konsisten. Indeks berwaktu relatif.",
-        "discovered": 20,
-        "original_opened": 3,
-        "eligible": 1,
-        "added": 1,
-        "duplicate": 0,
-        "rejected": 1,
-        "deferred_unverified": 1,
-        "examples": [
-          "https://www.detik.com/jatim/berita/indeks",
-          "https://www.detik.com/jatim/berita/d-8823372/resolusi-2027-walkot-eri-ingin-kampung-pancasila-jadi-fondasi-pembangunan"
-        ]
-      },
       "SRC-010": {
         "status": "merged",
-        "reason": "Digabung dengan SRC-006.",
+        "reason": "Digabung dengan BPBD.",
         "discovered": null,
         "original_opened": 0,
         "eligible": 0,
@@ -180,8 +102,61 @@
         "examples": []
       },
       "SRC-012": {
+        "status": "not_due",
+        "reason": "Di luar slot 21 WIB.",
+        "discovered": null,
+        "original_opened": 0,
+        "eligible": 0,
+        "added": 0,
+        "duplicate": null,
+        "rejected": null,
+        "deferred_unverified": null,
+        "examples": []
+      },
+      "SRC-013": {
+        "status": "not_due",
+        "reason": "Di luar slot 21 WIB.",
+        "discovered": null,
+        "original_opened": 0,
+        "eligible": 0,
+        "added": 0,
+        "duplicate": null,
+        "rejected": null,
+        "deferred_unverified": null,
+        "examples": []
+      },
+      "SRC-002": {
         "status": "partial",
-        "reason": "Beranda terbuka; belum memverifikasi sampel ekonomi praktis yang segar. Diagnostik saja.",
+        "reason": "Dua halaman Kelana Kota. Benowo sudah tercakup; barang tertinggal KAI belum terverifikasi melalui artikel asli sumber aktif.",
+        "discovered": null,
+        "original_opened": 2,
+        "eligible": 0,
+        "added": 0,
+        "duplicate": 1,
+        "rejected": null,
+        "deferred_unverified": null,
+        "examples": [
+          "https://www.suarasurabaya.net/kelanakota/",
+          "https://www.suarasurabaya.net/kelanakota/page/2/"
+        ]
+      },
+      "SRC-004": {
+        "status": "complete",
+        "reason": "Nowcast 20.30 WIB aktif dan berpotensi meluas ke Jabon, Sangkapura, dan Tambak.",
+        "discovered": 1,
+        "original_opened": 1,
+        "eligible": 1,
+        "added": 1,
+        "duplicate": 0,
+        "rejected": 0,
+        "deferred_unverified": 0,
+        "examples": [
+          "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/35"
+        ]
+      },
+      "SRC-006": {
+        "status": "partial",
+        "reason": "Beranda BPBD menampilkan berita lama; indeks Pemkot tidak menampilkan daftar baru.",
         "discovered": null,
         "original_opened": 0,
         "eligible": 0,
@@ -190,45 +165,60 @@
         "rejected": null,
         "deferred_unverified": null,
         "examples": [
-          "https://www.cnbcindonesia.com/"
+          "https://bpbd.surabaya.go.id/",
+          "https://www.surabaya.go.id/id/berita"
         ]
       },
-      "SRC-013": {
+      "SRC-008": {
         "status": "partial",
-        "reason": "Kanal dan satu halaman asli terbuka; tautan sorotan menuju artikel bertanggal 31 Desember, di luar jendela prioritas. Diagnostik saja.",
+        "reason": "Laporan Akamai terverifikasi; Merindo sudah tercakup. Lunarlink tidak menunjukkan dampak praktis bagi pembaca Indonesia; sebagian tautan berubah antar snapshot.",
         "discovered": null,
-        "original_opened": 1,
-        "eligible": 0,
-        "added": 0,
-        "duplicate": 0,
+        "original_opened": 7,
+        "eligible": 1,
+        "added": 1,
+        "duplicate": 1,
         "rejected": 1,
         "deferred_unverified": null,
         "examples": [
-          "https://www.cnbcindonesia.com/tech"
+          "https://inet.detik.com/indeks",
+          "https://inet.detik.com/security/d-8823290/prediksi-serangan-siber-2027-di-asia-pasifik-biayanya-makin-murah-mulai-rp-90-ribuan"
+        ]
+      },
+      "SRC-009": {
+        "status": "partial",
+        "reason": "Indeks bertanggal relatif dan tautan tidak konsisten antar snapshot. Kampung Pancasila, pencurian motor Gresik, dan jadwal PELNI sudah tercakup.",
+        "discovered": null,
+        "original_opened": 2,
+        "eligible": 0,
+        "added": 0,
+        "duplicate": 3,
+        "rejected": null,
+        "deferred_unverified": null,
+        "examples": [
+          "https://www.detik.com/jatim/berita/indeks"
         ]
       },
       "local_discovery": {
         "status": "partial",
-        "reason": "Temuan Benowo sudah tercakup; laporan listrik warga belum dikonfirmasi resmi, dan cakupan wilayah belum lengkap.",
+        "reason": "Benowo sudah tercakup; tidak ada konfirmasi baru untuk status pembatasan rel atau gangguan lokal lain.",
         "discovered": null,
-        "original_opened": 0,
+        "original_opened": 2,
         "eligible": 0,
         "added": 0,
         "duplicate": 1,
         "rejected": null,
         "deferred_unverified": null,
         "examples": [
-          "https://listrikpadam.com/provinsi/jawa-timur",
-          "https://www.suarasurabaya.net/kelanakota/"
+          "https://www.suarasurabaya.net/kelanakota/2027/benowo-dan-pakal-surabaya-banjir-rel-kereta-api-tergenang/"
         ]
       }
     },
     "source_checkpoints": {
       "SRC-004": {
-        "last_complete_successful_poll_at": "2027-01-01T20:15:33+07:00"
+        "last_complete_successful_poll_at": "2027-01-01T21:16:04+07:00"
       }
     },
-    "note": "Penelusuran opsional ditutup pada batas 120 detik sejak INIT; checkpoint parsial tidak dimajukan. Distribusi eksternal tidak diperiksa."
+    "note": "Riset opsional berhenti pada batas INIT. Checkpoint cakupan tidak lengkap tidak dimajukan. Distribusi tidak diperiksa."
   },
   "recent_delivery_metadata": [
     {
@@ -890,6 +880,27 @@
       "guid": "urn:surabaya-news:detikinet:8823211",
       "category": "P2",
       "added_at": "2027-01-01T20:15:33+07:00",
+      "status": "in_rss_not_verified_imported"
+    },
+    {
+      "source_id": "SRC-004",
+      "category": "P1",
+      "guid": "urn:surabaya-news:bmkg:nowcast:35:2027-01-01T20:30+07:00",
+      "event_key": "jatim-nowcast-2027-01-01-2030",
+      "canonical_url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/35",
+      "source_time": "2027-01-01T20:30:00+07:00",
+      "added_at": "2027-01-01T21:16:04+07:00",
+      "status": "in_rss_not_verified_imported",
+      "expires_at": "2027-01-01T23:59:00+07:00"
+    },
+    {
+      "source_id": "SRC-008",
+      "category": "P2",
+      "guid": "urn:surabaya-news:detikinet:8823290",
+      "event_key": "akamai-proyeksi-keamanan-cloud-asia-pasifik-2027",
+      "canonical_url": "https://inet.detik.com/security/d-8823290/prediksi-serangan-siber-2027-di-asia-pasifik-biayanya-makin-murah-mulai-rp-90-ribuan",
+      "source_time": "2027-01-01T18:44:00+07:00",
+      "added_at": "2027-01-01T21:16:04+07:00",
       "status": "in_rss_not_verified_imported"
     }
   ],

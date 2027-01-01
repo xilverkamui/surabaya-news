@@ -5,8 +5,20 @@
     <link>https://github.com/xilverkamui/surabaya-news</link>
     <description>Berita riil terkurasi Surabaya Raya, layanan publik, dan teknologi nasional.</description>
     <language>id-ID</language>
-    <lastBuildDate>Fri, 01 Jan 2027 13:15:33 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 14:16:04 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/xilverkamui/surabaya-news/main/output/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>BMKG: Hujan lebat berpotensi meluas ke Jabon dan Bawean</title>
+      <link>https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/35</link>
+      <guid isPermaLink="false">urn:surabaya-news:bmkg:nowcast:35:2027-01-01T20:30+07:00</guid>
+      <pubDate>Fri, 01 Jan 2027 14:16:04 +0000</pubDate>
+      <category>P1</category>
+      <description>Peringatan dini BMKG Jawa Timur menyebut hujan sedang hingga lebat yang dapat disertai petir dan angin kencang berpotensi meluas ke Jabon (Sidoarjo) serta Sangkapura dan Tambak (Gresik). Peringatan berlaku mulai pukul 21.00 WIB dan kondisi diperkirakan dapat bertahan hingga 23.59 WIB, Jumat (1/1).
+
+Sumber: BMKG Jawa Timur
+Waktu sumber: 1 Januari 2027, 20.30 WIB</description>
+      <content:encoded><![CDATA[Peringatan dini BMKG Jawa Timur menyebut hujan sedang hingga lebat yang dapat disertai petir dan angin kencang berpotensi meluas ke Jabon (Sidoarjo) serta Sangkapura dan Tambak (Gresik). Peringatan berlaku mulai pukul 21.00 WIB dan kondisi diperkirakan dapat bertahan hingga 23.59 WIB, Jumat (1/1).<br/><br/>Sumber: BMKG Jawa Timur<br/>Waktu sumber: 1 Januari 2027, 20.30 WIB]]></content:encoded>
+    </item>
     <item>
       <title>KAI batasi kecepatan kereta di Benowo, Surabaya</title>
       <link>https://www.suarasurabaya.net/kelanakota/2027/benowo-dan-pakal-surabaya-banjir-rel-kereta-api-tergenang/</link>
@@ -18,6 +30,18 @@
 Sumber: Suara Surabaya
 Waktu sumber: 1 Januari 2027, 18.29 WIB</description>
       <content:encoded><![CDATA[KAI Daop 8 Surabaya mengonfirmasi pembatasan kecepatan kereta saat melintasi Benowo pada Jumat sore (1/1). Pembatasan itu disampaikan setelah muncul laporan genangan di Benowo dan Pakal. KAI belum menyebutkan kapan pembatasan berakhir dalam laporan tersebut.<br/><br/>Sumber: Suara Surabaya<br/>Waktu sumber: 1 Januari 2027, 18.29 WIB]]></content:encoded>
+    </item>
+    <item>
+      <title>Akamai soroti perlunya membatasi akses agen AI di perusahaan</title>
+      <link>https://inet.detik.com/security/d-8823290/prediksi-serangan-siber-2027-di-asia-pasifik-biayanya-makin-murah-mulai-rp-90-ribuan</link>
+      <guid isPermaLink="false">urn:surabaya-news:detikinet:8823290</guid>
+      <pubDate>Fri, 01 Jan 2027 14:16:04 +0000</pubDate>
+      <category>P2</category>
+      <description>Dalam laporan prospek Asia Pasifik 2027, Akamai memperkirakan makin banyak perusahaan akan memakai agen AI untuk melayani pelanggan. Laporan itu menyoroti perlunya membatasi wewenang agen saat mengakses sistem bisnis serta menerapkan kontrol keamanan yang konsisten ketika aplikasi dijalankan di layanan cloud dan infrastruktur internal.
+
+Sumber: detikInet
+Waktu sumber: 1 Januari 2027, 18.44 WIB</description>
+      <content:encoded><![CDATA[Dalam laporan prospek Asia Pasifik 2027, Akamai memperkirakan makin banyak perusahaan akan memakai agen AI untuk melayani pelanggan. Laporan itu menyoroti perlunya membatasi wewenang agen saat mengakses sistem bisnis serta menerapkan kontrol keamanan yang konsisten ketika aplikasi dijalankan di layanan cloud dan infrastruktur internal.<br/><br/>Sumber: detikInet<br/>Waktu sumber: 1 Januari 2027, 18.44 WIB]]></content:encoded>
     </item>
     <item>
       <title>Surabaya jadikan Kampung Pancasila bagian dari arah pembangunan 2027</title>

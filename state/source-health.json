@@ -12,8 +12,8 @@
     {
       "id": "SRC-002",
       "status": "limited",
-      "last_checked_wib": "2027-01-01T20:15:33+07:00",
-      "note": "Dua halaman indeks dibaca. Benowo, Dindik dan KBS sudah tercakup; perkembangan gempa tanpa dampak langsung wilayah prioritas yang terverifikasi. Perkara ESDM tidak dipakai tanpa konfirmasi tambahan.",
+      "last_checked_wib": "2027-01-01T21:16:04+07:00",
+      "note": "Dua halaman Kelana Kota. Benowo sudah tercakup; barang tertinggal KAI belum terverifikasi melalui artikel asli sumber aktif.",
       "origin": "Newsroom_current_run"
     },
     {
@@ -26,8 +26,8 @@
     {
       "id": "SRC-004",
       "status": "ok",
-      "last_checked_wib": "2027-01-01T20:15:33+07:00",
-      "note": "Laman resmi Jawa Timur menyatakan tidak ada nowcast aktif.",
+      "last_checked_wib": "2027-01-01T21:16:04+07:00",
+      "note": "Nowcast 20.30 WIB aktif dan berpotensi meluas ke Jabon, Sangkapura, dan Tambak.",
       "origin": "Newsroom_current_run"
     },
     {
@@ -40,8 +40,8 @@
     {
       "id": "SRC-006",
       "status": "limited",
-      "last_checked_wib": "2027-01-01T20:15:33+07:00",
-      "note": "Beranda BPBD menampilkan berita lama; indeks Pemkot tidak menampilkan daftar artikel baru dan pencarian tidak memverifikasi kejadian baru.",
+      "last_checked_wib": "2027-01-01T21:16:04+07:00",
+      "note": "Beranda BPBD menampilkan berita lama; indeks Pemkot tidak menampilkan daftar baru.",
       "origin": "Newsroom_current_run"
     },
     {
@@ -54,15 +54,15 @@
     {
       "id": "SRC-008",
       "status": "limited",
-      "last_checked_wib": "2027-01-01T20:15:33+07:00",
-      "note": "Tim terpadu terverifikasi. Indeks tanpa cap waktu dan sejumlah tautan belum diverifikasi; artikel iPhone dan streaming sudah tercakup.",
+      "last_checked_wib": "2027-01-01T21:16:04+07:00",
+      "note": "Laporan Akamai terverifikasi; Merindo sudah tercakup. Lunarlink tidak menunjukkan dampak praktis bagi pembaca Indonesia; sebagian tautan berubah antar snapshot.",
       "origin": "Newsroom_current_run"
     },
     {
       "id": "SRC-009",
       "status": "limited",
-      "last_checked_wib": "2027-01-01T20:15:33+07:00",
-      "note": "Arah pembangunan Surabaya terverifikasi. Tol Gempas tidak dipakai: kejadian sudah tercakup dan laporan lanjutan memuat tanggal yang tidak konsisten. Indeks berwaktu relatif.",
+      "last_checked_wib": "2027-01-01T21:16:04+07:00",
+      "note": "Indeks bertanggal relatif dan tautan tidak konsisten antar snapshot. Kampung Pancasila, pencurian motor Gresik, dan jadwal PELNI sudah tercakup.",
       "origin": "Newsroom_current_run"
     },
     {
@@ -96,8 +96,8 @@
   ],
   "local_discovery": {
     "status": "limited",
-    "last_checked_wib": "2027-01-01T20:15:33+07:00",
-    "note": "Temuan Benowo sudah tercakup; laporan listrik warga belum dikonfirmasi resmi, dan cakupan wilayah belum lengkap.",
+    "last_checked_wib": "2027-01-01T21:16:04+07:00",
+    "note": "Benowo sudah tercakup; tidak ada konfirmasi baru untuk status pembatasan rel atau gangguan lokal lain.",
     "origin": "Newsroom_current_run"
   }
 }
