@@ -25,9 +25,9 @@
     },
     {
       "id": "SRC-004",
-      "status": "ok",
-      "last_checked_wib": "2027-01-01T22:14:35+07:00",
-      "note": "BMKG masih menampilkan pembaruan 20.30 WIB, berlaku hingga 23.59 WIB; revisi yang sama sudah ada di feed.",
+      "status": "limited",
+      "last_checked_wib": "2027-01-01T23:15:06+07:00",
+      "note": "Wilayah dan masa berlaku cocok dengan RSS; jam pembaruan tidak terverifikasi, kanal cadangan tidak dapat dibuka.",
       "origin": "Newsroom_current_run"
     },
     {

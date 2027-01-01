@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>Info Surabaya Terkini</title>
     <link>https://github.com/xilverkamui/surabaya-news</link>
     <description>Berita riil terkurasi Surabaya Raya, layanan publik, dan teknologi nasional.</description>
     <language>id-ID</language>
-    <lastBuildDate>Fri, 01 Jan 2027 15:14:35 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 16:15:06 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/xilverkamui/surabaya-news/main/output/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>BMKG: Hujan lebat berpotensi meluas ke Jabon dan Bawean</title>
@@ -17,7 +17,6 @@
 
 Sumber: BMKG Jawa Timur
 Waktu sumber: 1 Januari 2027, 20.30 WIB</description>
-      <content:encoded><![CDATA[Peringatan dini BMKG Jawa Timur menyebut hujan sedang hingga lebat yang dapat disertai petir dan angin kencang berpotensi meluas ke Jabon (Sidoarjo) serta Sangkapura dan Tambak (Gresik). Peringatan berlaku mulai pukul 21.00 WIB dan kondisi diperkirakan dapat bertahan hingga 23.59 WIB, Jumat (1/1).<br/><br/>Sumber: BMKG Jawa Timur<br/>Waktu sumber: 1 Januari 2027, 20.30 WIB]]></content:encoded>
     </item>
     <item>
       <title>KAI batasi kecepatan kereta di Benowo, Surabaya</title>
@@ -29,7 +28,6 @@ Waktu sumber: 1 Januari 2027, 20.30 WIB</description>
 
 Sumber: Suara Surabaya
 Waktu sumber: 1 Januari 2027, 18.29 WIB</description>
-      <content:encoded><![CDATA[KAI Daop 8 Surabaya mengonfirmasi pembatasan kecepatan kereta saat melintasi Benowo pada Jumat sore (1/1). Pembatasan itu disampaikan setelah muncul laporan genangan di Benowo dan Pakal. KAI belum menyebutkan kapan pembatasan berakhir dalam laporan tersebut.<br/><br/>Sumber: Suara Surabaya<br/>Waktu sumber: 1 Januari 2027, 18.29 WIB]]></content:encoded>
     </item>
     <item>
       <title>Akamai soroti perlunya membatasi akses agen AI di perusahaan</title>
@@ -41,7 +39,6 @@ Waktu sumber: 1 Januari 2027, 18.29 WIB</description>
 
 Sumber: detikInet
 Waktu sumber: 1 Januari 2027, 18.44 WIB</description>
-      <content:encoded><![CDATA[Dalam laporan prospek Asia Pasifik 2027, Akamai memperkirakan makin banyak perusahaan akan memakai agen AI untuk melayani pelanggan. Laporan itu menyoroti perlunya membatasi wewenang agen saat mengakses sistem bisnis serta menerapkan kontrol keamanan yang konsisten ketika aplikasi dijalankan di layanan cloud dan infrastruktur internal.<br/><br/>Sumber: detikInet<br/>Waktu sumber: 1 Januari 2027, 18.44 WIB]]></content:encoded>
     </item>
     <item>
       <title>Surabaya jadikan Kampung Pancasila bagian dari arah pembangunan 2027</title>
@@ -53,7 +50,6 @@ Waktu sumber: 1 Januari 2027, 18.44 WIB</description>
 
 Sumber: detikJatim
 Waktu sumber: 1 Januari 2027, 19.00 WIB</description>
-      <content:encoded><![CDATA[Pemkot Surabaya menempatkan Kampung Pancasila sebagai salah satu dasar pembangunan kota pada 2027. Wali Kota Eri Cahyadi mengatakan program itu diarahkan untuk memperkuat keterlibatan warga dari tingkat permukiman, dengan mengandalkan gotong royong bersama program pemerintah.<br/><br/>Sumber: detikJatim<br/>Waktu sumber: 1 Januari 2027, 19.00 WIB]]></content:encoded>
     </item>
     <item>
       <title>Pemerintah bentuk tim lintas lembaga untuk mendampingi anak terpapar ekstremisme</title>
@@ -65,7 +61,6 @@ Waktu sumber: 1 Januari 2027, 19.00 WIB</description>
 
 Sumber: detikINET
 Waktu sumber: 1 Januari 2027, 16.45 WIB</description>
-      <content:encoded><![CDATA[Pemerintah membentuk tim terpadu untuk menangani anak yang terpapar ekstremisme berbasis kekerasan, termasuk melalui ruang digital. Tim melibatkan Komdigi, BNPT, Densus 88, dan kementerian serta lembaga lain. Pembentukan tim itu menyusul pendampingan yang telah dilakukan di 34 provinsi.<br/><br/>Sumber: detikINET<br/>Waktu sumber: 1 Januari 2027, 16.45 WIB]]></content:encoded>
     </item>
     <item>
       <title>Arus dari Surabaya ke Kota Batu meningkat lewat Singosari</title>
@@ -77,7 +72,6 @@ Waktu sumber: 1 Januari 2027, 16.45 WIB</description>
 
 Sumber: detikJatim
 Waktu sumber: 1 Januari 2027, 17.28 WIB</description>
-      <content:encoded><![CDATA[Polres Batu mencatat arus kendaraan menuju Kota Batu meningkat sejak sekitar pukul 13.00 WIB pada Jumat (1/1). Arus tertinggi datang dari arah Surabaya melalui pintu keluar Tol Singosari dan Karangploso. Polisi menempatkan tim pengurai di titik rawan padat dan memperkirakan arus masuk tetap meningkat hingga Sabtu (2/1).<br/><br/>Sumber: detikJatim<br/>Waktu sumber: 1 Januari 2027, 17.28 WIB]]></content:encoded>
     </item>
     <item>
       <title>Dindik Jatim libatkan kejaksaan dalam pengawasan dana BOS dan BOP</title>
@@ -89,7 +83,6 @@ Waktu sumber: 1 Januari 2027, 17.28 WIB</description>
 
 Sumber: Suara Surabaya
 Waktu sumber: 1 Januari 2027, 16.36 WIB</description>
-      <content:encoded><![CDATA[Dinas Pendidikan Jawa Timur bekerja sama dengan kejaksaan untuk mendampingi sekolah mengelola dana BOS, BOP, serta anggaran revitalisasi dan rehabilitasi sekolah. Dinas Pendidikan menyebut tindak lanjutnya mencakup rapat koordinasi di tiap wilayah kejaksaan dan pelatihan aturan pengelolaan anggaran bagi satuan pendidikan.<br/><br/>Sumber: Suara Surabaya<br/>Waktu sumber: 1 Januari 2027, 16.36 WIB]]></content:encoded>
     </item>
     <item>
       <title>Proyek Merindo mulai pengadaan 1.322 km kabel serat optik bawah laut</title>
@@ -101,7 +94,6 @@ Waktu sumber: 1 Januari 2027, 16.36 WIB</description>
 
 Sumber: detikINET
 Waktu sumber: 1 Januari 2027, 15.48 WIB</description>
-      <content:encoded><![CDATA[Triasmitra dan Mora memulai pengadaan sekitar 1.322 kilometer kabel serat optik untuk Sistem Komunikasi Kabel Laut Merindo. Salah satu dari tiga jalur yang disiapkan menghubungkan Banyuwangi dan Makassar sepanjang 903 kilometer. Laporan ini membahas tahap pengadaan, belum pengoperasian jaringan.<br/><br/>Sumber: detikINET<br/>Waktu sumber: 1 Januari 2027, 15.48 WIB]]></content:encoded>
     </item>
     <item>
       <title>Kebun Binatang Surabaya catat 16 ribu pengunjung hingga pukul 14.00 WIB</title>
@@ -113,7 +105,6 @@ Waktu sumber: 1 Januari 2027, 15.48 WIB</description>
 
 Sumber: Suara Surabaya
 Waktu sumber: 1 Januari 2027, 15.21 WIB</description>
-      <content:encoded><![CDATA[Kebun Binatang Surabaya mencatat sekitar 16.000 pengunjung hingga pukul 14.00 WIB pada 1 Januari. Angka itu masih sementara karena kebun binatang beroperasi hingga pukul 16.00 WIB. Pengelola mencatat 75.538 kunjungan selama periode libur 24 hingga 31 Desember 2026.<br/><br/>Sumber: Suara Surabaya<br/>Waktu sumber: 1 Januari 2027, 15.21 WIB]]></content:encoded>
     </item>
     <item>
       <title>Pencurian motor di tempat ibadah Gresik: jemaah minta patroli</title>
@@ -125,10 +116,6 @@ Waktu sumber: 1 Januari 2027, 15.21 WIB</description>
 Sumber: detikJatim
 Waktu sumber: 1 Januari 2027, 15.00 WIB
 https://www.detik.com/jatim/berita/d-8823104/teror-curanmor-di-masjid-musala-gresik-bikin-warga-waswas-beribadah</description>
-      <content:encoded><![CDATA[detikJatim menghimpun sedikitnya tujuh kasus pencurian motor di masjid dan musala di Kebomas, Manyar, dan Menganti dalam sekitar tiga bulan terakhir. Pengurus masjid di Kebomas meminta polisi lebih rutin berpatroli saat salat berjemaah. Permintaan itu belum merupakan pengumuman penambahan patroli.<br/>
-Sumber: detikJatim<br/>
-Waktu sumber: 1 Januari 2027, 15.00 WIB<br/>
-https://www.detik.com/jatim/berita/d-8823104/teror-curanmor-di-masjid-musala-gresik-bikin-warga-waswas-beribadah]]></content:encoded>
     </item>
     <item>
       <title>Polisi ungkap dugaan penyebab kecelakaan di Tol Gempol–Pasuruan</title>
@@ -140,10 +127,6 @@ https://www.detik.com/jatim/berita/d-8823104/teror-curanmor-di-masjid-musala-gre
 Sumber: detikJatim
 Waktu sumber: 1 Januari 2027, 12.32 WIB
 https://www.detik.com/jatim/berita/d-8822958/ini-pemicu-xpander-kecelakaan-di-tol-gempas-hingga-tewaskan-3-orang</description>
-      <content:encoded><![CDATA[Satlantas Polres Pasuruan Kota menyebut pengemudi mobil diduga tertidur sesaat sebelum menabrak kendaraan di depannya, berdasarkan keterangan pengemudi. Kecelakaan terjadi sekitar pukul 06.00 WIB di Km 801,2 arah Surabaya. Jumlah korban meninggal tetap tiga orang, sesuai laporan sebelumnya.<br/>
-Sumber: detikJatim<br/>
-Waktu sumber: 1 Januari 2027, 12.32 WIB<br/>
-https://www.detik.com/jatim/berita/d-8822958/ini-pemicu-xpander-kecelakaan-di-tol-gempas-hingga-tewaskan-3-orang]]></content:encoded>
     </item>
     <item>
       <title>Jadwal PELNI Surabaya–Makassar: KM Tidar berangkat 2 Januari</title>
@@ -155,10 +138,6 @@ https://www.detik.com/jatim/berita/d-8822958/ini-pemicu-xpander-kecelakaan-di-to
 Sumber: detikJatim
 Waktu sumber: 1 Januari 2027, 13.45 WIB
 https://www.detik.com/jatim/berita/d-8822994/harga-tiket-kapal-pelni-surabaya-makassar-januari-2027-catat-jadwalnya</description>
-      <content:encoded><![CDATA[Menurut jadwal PELNI yang dirangkum detikJatim, KM Tidar dijadwalkan berangkat dari Surabaya pada Sabtu, 2 Januari, pukul 05.00 WIB, dengan tarif ekonomi Rp264.800. KM Sinabung menyusul pada Selasa, 5 Januari, pukul 07.00 WIB. Cek ulang jadwal dan ketersediaan tiket di kanal resmi PELNI sebelum membeli.<br/>
-Sumber: detikJatim<br/>
-Waktu sumber: 1 Januari 2027, 13.45 WIB<br/>
-https://www.detik.com/jatim/berita/d-8822994/harga-tiket-kapal-pelni-surabaya-makassar-januari-2027-catat-jadwalnya]]></content:encoded>
     </item>
     <item>
       <title>Polda Jatim catat 1,33 juta kendaraan selama delapan hari Operasi Lilin</title>
@@ -170,10 +149,6 @@ https://www.detik.com/jatim/berita/d-8822994/harga-tiket-kapal-pelni-surabaya-ma
 Sumber: detikJatim
 Waktu sumber: 1 Januari 2027, 13.30 WIB
 https://www.detik.com/jatim/berita/d-8822975/1-33-juta-kendaraan-melintas-di-jatim-selama-libur-nataru</description>
-      <content:encoded><![CDATA[Polda Jawa Timur mencatat 1,33 juta kendaraan melintas dalam delapan hari Operasi Lilin Semeru, naik 1,64 persen dari periode yang sama tahun sebelumnya. Lebih dari 1,11 juta kendaraan melintas di tol. Ruas tol Malang mencatat volume tertinggi, dengan hampir 700 ribu kendaraan dari kedua arah.<br/>
-Sumber: detikJatim<br/>
-Waktu sumber: 1 Januari 2027, 13.30 WIB<br/>
-https://www.detik.com/jatim/berita/d-8822975/1-33-juta-kendaraan-melintas-di-jatim-selama-libur-nataru]]></content:encoded>
     </item>
     <item>
       <title>Cara mengecek prakiraan cuaca di rute darat lewat portal BMKG</title>
@@ -185,10 +160,6 @@ https://www.detik.com/jatim/berita/d-8822975/1-33-juta-kendaraan-melintas-di-jat
 Sumber: detikJatim
 Waktu sumber: 1 Januari 2027, 09.30 WIB
 https://www.detik.com/jatim/berita/d-8822773/mau-liburan-tahun-baru-2027-cek-cuaca-rute-lewat-info-bmkg</description>
-      <content:encoded><![CDATA[Untuk mengecek prakiraan cuaca sepanjang perjalanan, buka portal Cuaca Transportasi BMKG, pilih layanan jalur darat, lalu masukkan titik keberangkatan dan tujuan. Layanan ini mencakup rute kendaraan pribadi dan kereta. Peringatan dini untuk wilayah yang akan dilalui juga bisa dicek di aplikasi Info BMKG.<br/>
-Sumber: detikJatim<br/>
-Waktu sumber: 1 Januari 2027, 09.30 WIB<br/>
-https://www.detik.com/jatim/berita/d-8822773/mau-liburan-tahun-baru-2027-cek-cuaca-rute-lewat-info-bmkg]]></content:encoded>
     </item>
     <item>
       <title>Relawan mahasiswa bantu layanan informasi penumpang di Terminal Purabaya</title>
@@ -200,10 +171,6 @@ https://www.detik.com/jatim/berita/d-8822773/mau-liburan-tahun-baru-2027-cek-cua
 Sumber: detikJatim
 Waktu sumber: 1 Januari 2027, 12.45 WIB
 https://www.detik.com/jatim/berita/d-8822966/30-mahasiswa-untag-surabaya-kkn-tematik-di-terminal-purabaya-selama-nataru</description>
-      <content:encoded><![CDATA[Sebanyak 30 mahasiswa Untag Surabaya mengikuti program relawan Natal dan Tahun Baru di Terminal Purabaya, Sidoarjo. Menurut pengelola terminal, para relawan membantu petugas di pos informasi, termasuk menjawab pertanyaan penumpang tentang jadwal dan tarif perjalanan.<br/>
-Sumber: detikJatim<br/>
-Waktu sumber: 1 Januari 2027, 12.45 WIB<br/>
-https://www.detik.com/jatim/berita/d-8822966/30-mahasiswa-untag-surabaya-kkn-tematik-di-terminal-purabaya-selama-nataru]]></content:encoded>
     </item>
     <item>
       <title>Polda Jatim arahkan wisatawan mengecek kondisi jalur di pos pelayanan libur Tahun Baru</title>
@@ -215,10 +182,6 @@ https://www.detik.com/jatim/berita/d-8822966/30-mahasiswa-untag-surabaya-kkn-tem
 Sumber: detikJatim
 Waktu sumber: 1 Januari 2027, 11.15 WIB
 https://www.detik.com/jatim/berita/d-8822871/wisatawan-jatim-bisa-jalur-rawan-bencana-di-posyan</description>
-      <content:encoded><![CDATA[Kapolda Jawa Timur menyarankan warga yang bepergian ke objek wisata selama libur Tahun Baru memanfaatkan pos pelayanan terpadu. Menurut kepolisian, pos tersebut menyediakan informasi kondisi cuaca dan jalan yang dapat dilalui, terutama bagi wisatawan yang menuju kawasan rawan banjir atau longsor.<br/>
-Sumber: detikJatim<br/>
-Waktu sumber: 1 Januari 2027, 11.15 WIB<br/>
-https://www.detik.com/jatim/berita/d-8822871/wisatawan-jatim-bisa-jalur-rawan-bencana-di-posyan]]></content:encoded>
     </item>
     <item>
       <title>iVerify laporkan kampanye pencurian data yang menyasar iPhone</title>
@@ -230,10 +193,6 @@ https://www.detik.com/jatim/berita/d-8822871/wisatawan-jatim-bisa-jalur-rawan-be
 Sumber: detikINET
 Waktu sumber: 1 Januari 2027, 07.30 WIB
 https://inet.detik.com/security/d-8822667/ngeri-ribuan-iphone-kena-malware-cuma-gara-gara-gambar-logo</description>
-      <content:encoded><![CDATA[Perusahaan keamanan iVerify melaporkan kampanye perangkat lunak berbahaya yang menyasar iPhone di lebih dari 90 negara dan wilayah. Pengguna dapat mengurangi risiko dengan memasang pembaruan iOS terbaru yang tersedia untuk perangkat mereka.<br/>
-Sumber: detikINET<br/>
-Waktu sumber: 1 Januari 2027, 07.30 WIB<br/>
-https://inet.detik.com/security/d-8822667/ngeri-ribuan-iphone-kena-malware-cuma-gara-gara-gambar-logo]]></content:encoded>
     </item>
     <item>
       <title>DLH Surabaya angkut enam ton sampah setelah perayaan Tahun Baru</title>
@@ -245,10 +204,6 @@ https://inet.detik.com/security/d-8822667/ngeri-ribuan-iphone-kena-malware-cuma-
 Sumber: Suara Surabaya
 Waktu sumber: 1 Januari 2027, 11.48 WIB
 https://www.suarasurabaya.net/kelanakota/2027/dlh-surabaya-catat-sampah-tahun-baru-capai-6-ton-120-petugas-dikerahkan-untuk-bersihkan/</description>
-      <content:encoded><![CDATA[Dinas Lingkungan Hidup Surabaya mengerahkan 120 petugas untuk membersihkan lebih dari 30 lokasi usai perayaan Tahun Baru. Pengangkutan berlangsung pukul 00.30 hingga 04.30 WIB, antara lain di Taman Bungkul, frontage Ahmad Yani, dan Jalan HR Muhammad.<br/>
-Sumber: Suara Surabaya<br/>
-Waktu sumber: 1 Januari 2027, 11.48 WIB<br/>
-https://www.suarasurabaya.net/kelanakota/2027/dlh-surabaya-catat-sampah-tahun-baru-capai-6-ton-120-petugas-dikerahkan-untuk-bersihkan/]]></content:encoded>
     </item>
     <item>
       <title>Polisi: Korban meninggal kecelakaan di Tol Gempol-Pasuruan bertambah jadi tiga</title>
@@ -260,10 +215,6 @@ https://www.suarasurabaya.net/kelanakota/2027/dlh-surabaya-catat-sampah-tahun-ba
 Sumber: detikJatim
 Waktu sumber: 1 Januari 2027, 11.21 WIB
 https://www.detik.com/jatim/berita/d-8822887/korban-tewas-kecelakaan-xpander-di-tol-gempas-jadi-3-orang</description>
-      <content:encoded><![CDATA[Satlantas Polres Pasuruan Kota mengonfirmasi satu korban kecelakaan di Km 801,2 Tol Gempol-Pasuruan meninggal saat dirawat. Jumlah korban meninggal bertambah dari dua menjadi tiga. Kecelakaan terjadi sekitar pukul 06.00 WIB; korban lain masih dirawat.<br/>
-Sumber: detikJatim<br/>
-Waktu sumber: 1 Januari 2027, 11.21 WIB<br/>
-https://www.detik.com/jatim/berita/d-8822887/korban-tewas-kecelakaan-xpander-di-tol-gempas-jadi-3-orang]]></content:encoded>
     </item>
     <item>
       <title>Dua titik di jalur Pantura Pasuruan kembali bisa dilalui usai banjir</title>
@@ -275,10 +226,6 @@ https://www.detik.com/jatim/berita/d-8822887/korban-tewas-kecelakaan-xpander-di-
 Sumber: detikJatim
 Waktu sumber: 1 Januari 2027, 10.50 WIB
 https://www.detik.com/jatim/berita/d-8822841/jalur-pantura-pasuruan-sudah-bisa-dilalui-setelah-banjir-di-dua-titik</description>
-      <content:encoded><![CDATA[Pengendara kembali bisa melewati Jalan Raya Ir Juanda di Kota Pasuruan dan Jalan Raya Tambakrejo di Kecamatan Kraton setelah banjir surut. Dishub Jawa Timur dan polisi mengonfirmasi jalur Pantura dapat dilalui lagi setelah sebelumnya arus kendaraan dialihkan.<br/>
-Sumber: detikJatim<br/>
-Waktu sumber: 1 Januari 2027, 10.50 WIB<br/>
-https://www.detik.com/jatim/berita/d-8822841/jalur-pantura-pasuruan-sudah-bisa-dilalui-setelah-banjir-di-dua-titik]]></content:encoded>
     </item>
     <item>
       <title>Mobil tercebur ke Sungai Pelayaran di Taman, Sidoarjo</title>
@@ -290,10 +237,6 @@ https://www.detik.com/jatim/berita/d-8822841/jalur-pantura-pasuruan-sudah-bisa-d
 Sumber: detikJatim
 Waktu sumber: 1 Januari 2027, 10.00 WIB
 https://www.detik.com/jatim/berita/d-8822783/sopir-ngantuk-toyota-yaris-tercebur-ke-sungai-pelayaran-sidoarjo</description>
-      <content:encoded><![CDATA[Sebuah mobil tercebur ke Sungai Pelayaran di Desa Tanjungsari, Kecamatan Taman, sekitar pukul 05.30 WIB. Warga membantu pengemudi keluar dari mobil. Polisi menyebut pengemudi mengalami luka ringan dan evakuasi kendaraan masih berlangsung saat laporan diterbitkan.<br/>
-Sumber: detikJatim<br/>
-Waktu sumber: 1 Januari 2027, 10.00 WIB<br/>
-https://www.detik.com/jatim/berita/d-8822783/sopir-ngantuk-toyota-yaris-tercebur-ke-sungai-pelayaran-sidoarjo]]></content:encoded>
     </item>
     <item>
       <title>Waspadai unduhan dan tautan palsu saat menonton film daring</title>
@@ -305,10 +248,6 @@ https://www.detik.com/jatim/berita/d-8822783/sopir-ngantuk-toyota-yaris-tercebur
 Sumber: detikINET
 Waktu sumber: 1 Januari 2027, 09.45 WIB
 https://inet.detik.com/cyberlife/d-8822758/libur-tahun-baru-awas-jebakan-nonton-film-gratis-di-indoxxi-dan-lk21</description>
-      <content:encoded><![CDATA[Situs tiruan yang menawarkan tontonan gratis dapat menampilkan tombol putar palsu atau meminta pengunjung memasang aplikasi dari sumber tidak resmi. Untuk mengurangi risiko pencurian data, gunakan layanan resmi dan jangan mengunduh pemutar video atau ekstensi dari iklan.<br/>
-Sumber: detikINET<br/>
-Waktu sumber: 1 Januari 2027, 09.45 WIB<br/>
-https://inet.detik.com/cyberlife/d-8822758/libur-tahun-baru-awas-jebakan-nonton-film-gratis-di-indoxxi-dan-lk21]]></content:encoded>
     </item>
     <item>
       <title>Polisi Sidoarjo selidiki dugaan peredaran narkotika di Tanggulangin</title>
@@ -320,10 +259,6 @@ https://inet.detik.com/cyberlife/d-8822758/libur-tahun-baru-awas-jebakan-nonton-
 Sumber: Suara Surabaya
 Waktu sumber: 1 Januari 2027, 09.43 WIB
 https://www.suarasurabaya.net/kelanakota/2027/polresta-sidoarjo-tangkap-dua-terduga-pengedar-sabu-sabu-di-tanggulangin/</description>
-      <content:encoded><![CDATA[Polresta Sidoarjo mengamankan dua orang dalam penyelidikan dugaan peredaran sabu di Kecamatan Tanggulangin. Kasatresnarkoba menyatakan keduanya dibawa ke Mapolresta untuk pemeriksaan lanjutan. Polisi juga mengimbau warga melaporkan dugaan aktivitas peredaran narkotika di lingkungannya.<br/>
-Sumber: Suara Surabaya<br/>
-Waktu sumber: 1 Januari 2027, 09.43 WIB<br/>
-https://www.suarasurabaya.net/kelanakota/2027/polresta-sidoarjo-tangkap-dua-terduga-pengedar-sabu-sabu-di-tanggulangin/]]></content:encoded>
     </item>
     <item>
       <title>Dua orang meninggal dalam kecelakaan di Tol Gempol–Pasuruan</title>
@@ -335,10 +270,6 @@ https://www.suarasurabaya.net/kelanakota/2027/polresta-sidoarjo-tangkap-dua-terd
 Sumber: Suara Surabaya
 Waktu sumber: 1 Januari 2027, 08.24 WIB
 https://www.suarasurabaya.net/kelanakota/2027/dua-meninggal-dalam-kecelakaan-mobil-di-tol-gempol-pasuruan-km-801/</description>
-      <content:encoded><![CDATA[Kecelakaan di KM 801 jalur B Tol Gempol–Pasuruan arah Surabaya pada Jumat pagi menewaskan dua orang. Petugas patroli jalan raya mengevakuasi korban. Suara Surabaya melaporkan arus di lokasi terpantau lancar sekitar pukul 06.33 WIB; laporan itu bukan pembaruan kondisi terkini.<br/>
-Sumber: Suara Surabaya<br/>
-Waktu sumber: 1 Januari 2027, 08.24 WIB<br/>
-https://www.suarasurabaya.net/kelanakota/2027/dua-meninggal-dalam-kecelakaan-mobil-di-tol-gempol-pasuruan-km-801/]]></content:encoded>
     </item>
     <item>
       <title>Layanan SIM Satpas Colombo Surabaya tutup pada 1 Januari</title>
@@ -350,10 +281,6 @@ https://www.suarasurabaya.net/kelanakota/2027/dua-meninggal-dalam-kecelakaan-mob
 Sumber: detikJatim
 Waktu sumber: 1 Januari 2027, 05.30 WIB
 https://www.detik.com/jatim/berita/d-8822492/sim-mati-saat-tahun-baru-2027-ini-jadwal-layanan-cak-bhabin-surabaya</description>
-      <content:encoded><![CDATA[Satpas Colombo Surabaya, SIM Keliling, dan gerai SIM Corner tidak melayani perpanjangan pada Jumat, 1 Januari 2027. Penutupan berlaku untuk layanan tatap muka tersebut. Pemohon dapat memeriksa pengumuman Satpas Colombo sebelum mendatangi lokasi pada hari berikutnya.<br/>
-Sumber: detikJatim<br/>
-Waktu sumber: 1 Januari 2027, 05.30 WIB<br/>
-https://www.detik.com/jatim/berita/d-8822492/sim-mati-saat-tahun-baru-2027-ini-jadwal-layanan-cak-bhabin-surabaya]]></content:encoded>
     </item>
     <item>
       <title>Wisata Perahu Kalimas dibuka kembali, atraksi cahaya hadir tiap akhir pekan</title>
@@ -365,10 +292,6 @@ https://www.detik.com/jatim/berita/d-8822492/sim-mati-saat-tahun-baru-2027-ini-j
 Sumber: detikJatim
 Waktu sumber: 1 Januari 2027, 00.10 WIB
 https://www.detik.com/jatim/wisata/d-8822524/ganti-tahun-wisata-perahu-kalimas-surabaya-punya-wajah-baru</description>
-      <content:encoded><![CDATA[Pemkot Surabaya resmi meluncurkan kembali Wisata Perahu Kalimas pada malam pergantian tahun. Enam atraksi cahaya melengkapi jalur susur sungai, bersama armada perahu baru dan dermaga apung. Wali Kota Surabaya mengatakan atraksi akan digelar rutin setiap Sabtu dan Minggu.<br/>
-Sumber: detikJatim<br/>
-Waktu sumber: 1 Januari 2027, 00.10 WIB<br/>
-https://www.detik.com/jatim/wisata/d-8822524/ganti-tahun-wisata-perahu-kalimas-surabaya-punya-wajah-baru]]></content:encoded>
     </item>
     <item>
       <title>Jadwal Sholat Surabaya, Jumat 1 Januari 2027</title>
@@ -387,17 +310,6 @@ Isya: 19:08 WIB
 Sumber: Kemenag melalui RSS Prayer Times Surabaya (CC BY-NC-SA 3.0).
 Waktu sumber: 31 Desember 2026, 05:49 WIB
 https://github.com/xilverkamui/rss-prayer-times#2027-01-01</description>
-      <content:encoded><![CDATA[Jadwal Sholat Surabaya, Jumat 1 Januari 2027<br/>
-23 Rajab 1448 H<br/>
-Imsak: 03:43 WIB<br/>
-Subuh: 03:53 WIB<br/>
-Zuhur: 11:36 WIB<br/>
-Asar: 15:02 WIB<br/>
-Magrib: 17:52 WIB<br/>
-Isya: 19:08 WIB<br/>
-Sumber: Kemenag melalui RSS Prayer Times Surabaya (CC BY-NC-SA 3.0).<br/>
-Waktu sumber: 31 Desember 2026, 05:49 WIB<br/>
-https://github.com/xilverkamui/rss-prayer-times#2027-01-01]]></content:encoded>
     </item>
     <item>
       <title>Astro laporkan insiden data pengguna dan minta pelanggan mengganti kata sandi</title>
@@ -409,10 +321,6 @@ https://github.com/xilverkamui/rss-prayer-times#2027-01-01]]></content:encoded>
 Sumber: detikINET, mengutip pemberitahuan Astro
 Waktu sumber: 31 Desember 2026, 11.37 WIB
 https://inet.detik.com/security/d-8821243/astro-alami-insiden-siber-data-pribadi-pengguna-bocor</description>
-      <content:encoded><![CDATA[Astro menyatakan mendeteksi akses tanpa izin ke sistem internalnya pada 28 Desember yang mengekspos data sejumlah pengguna. Dalam pemberitahuan di aplikasinya, perusahaan meminta pelanggan mengganti kata sandi dengan yang unik dan mewaspadai pesan atau telepon yang mengatasnamakan Astro. Jangan bagikan PIN atau kode OTP.<br/>
-Sumber: detikINET, mengutip pemberitahuan Astro<br/>
-Waktu sumber: 31 Desember 2026, 11.37 WIB<br/>
-https://inet.detik.com/security/d-8821243/astro-alami-insiden-siber-data-pribadi-pengguna-bocor]]></content:encoded>
     </item>
     <item>
       <title>BNPB laporkan kerusakan bangunan di Trenggalek setelah gempa</title>
@@ -424,10 +332,6 @@ https://inet.detik.com/security/d-8821243/astro-alami-insiden-siber-data-pribadi
 Sumber: Suara Surabaya dan BNPB
 Waktu sumber: 31 Desember 2026, 11.06 WIB
 https://www.suarasurabaya.net/kelanakota/2026/bnpb-belum-ada-laporan-korban-jiwa-akibat-gempa-m-64-trenggalek-tapi-sejumlah-bangunan-rusak/</description>
-      <content:encoded><![CDATA[BNPB melaporkan kerusakan pada bagian atap dua bangunan pemerintahan desa di Kabupaten Trenggalek setelah gempa pagi ini. Kerusakan tercatat di Kantor Desa Cakul, Kecamatan Dongko, dan Balai Desa Gading, Kecamatan Tugu. Dalam pembaruan awal itu BNPB belum menerima laporan korban jiwa.<br/>
-Sumber: Suara Surabaya dan BNPB<br/>
-Waktu sumber: 31 Desember 2026, 11.06 WIB<br/>
-https://www.suarasurabaya.net/kelanakota/2026/bnpb-belum-ada-laporan-korban-jiwa-akibat-gempa-m-64-trenggalek-tapi-sejumlah-bangunan-rusak/]]></content:encoded>
     </item>
     <item>
       <title>BMKG revisi magnitudo gempa Trenggalek dari 6,8 menjadi 6,4</title>
@@ -439,10 +343,6 @@ https://www.suarasurabaya.net/kelanakota/2026/bnpb-belum-ada-laporan-korban-jiwa
 Sumber: Suara Surabaya dan BMKG
 Waktu sumber: 31 Desember 2026, 10.49 WIB
 https://www.suarasurabaya.net/kelanakota/2026/bmkg-update-gempa-trenggalek-magnitudo-64-masyarakat-diminta-tetap-tenang/</description>
-      <content:encoded><![CDATA[BMKG memperbarui hasil analisis gempa yang terjadi pukul 09.16 WIB di laut tenggara Trenggalek. Magnitudo direvisi dari 6,8 menjadi 6,4, dengan kedalaman terbaru 71 kilometer. BMKG menyatakan gempa ini tidak berpotensi tsunami dan mengimbau warga menghindari bangunan yang retak atau rusak.<br/>
-Sumber: Suara Surabaya dan BMKG<br/>
-Waktu sumber: 31 Desember 2026, 10.49 WIB<br/>
-https://www.suarasurabaya.net/kelanakota/2026/bmkg-update-gempa-trenggalek-magnitudo-64-masyarakat-diminta-tetap-tenang/]]></content:encoded>
     </item>
     <item>
       <title>Polrestabes Surabaya masih menerima aduan dugaan penyalahgunaan data untuk pinjaman</title>
@@ -454,10 +354,6 @@ https://www.suarasurabaya.net/kelanakota/2026/bmkg-update-gempa-trenggalek-magni
 Sumber: detikJatim
 Waktu sumber: 31 Desember 2026, 08.15 WIB
 https://www.detik.com/jatim/hukum-dan-kriminal/d-8820923/siasat-guru-sd-surabaya-pakai-data-wali-murid-untuk-pinjol-hingga-rp-2-m</description>
-      <content:encoded><![CDATA[Polrestabes Surabaya masih membuka pengaduan bagi warga yang merasa dirugikan dalam perkara dugaan penyalahgunaan data pribadi untuk pinjaman. Kapolrestabes, dikutip detikJatim, mengatakan polisi sudah menerima laporan dari 37 korban. Warga lain yang merasa terdampak dapat melapor ke Polrestabes Surabaya.<br/>
-Sumber: detikJatim<br/>
-Waktu sumber: 31 Desember 2026, 08.15 WIB<br/>
-https://www.detik.com/jatim/hukum-dan-kriminal/d-8820923/siasat-guru-sd-surabaya-pakai-data-wali-murid-untuk-pinjol-hingga-rp-2-m]]></content:encoded>
     </item>
     <item>
       <title>Wisata Perahu Kalimas siapkan enam atraksi cahaya untuk malam tahun baru</title>
@@ -469,10 +365,6 @@ https://www.detik.com/jatim/hukum-dan-kriminal/d-8820923/siasat-guru-sd-surabaya
 Sumber: detikJatim
 Waktu sumber: 31 Desember 2026, 06.28 WIB
 https://www.detik.com/jatim/wisata/d-8820852/wisata-kalimas-surabaya-disulap-jadi-city-of-light-di-malam-tahun-baru</description>
-      <content:encoded><![CDATA[Pemkot Surabaya berencana memperkenalkan hasil revitalisasi Wisata Perahu Kalimas malam ini. Enam atraksi pencahayaan baru disiapkan di koridor sungai, antara lain di Jembatan Gubeng, Taman Ekspresi dan Jembatan Undaan. Wahana jetski belum dibuka karena masih menunggu perizinan.<br/>
-Sumber: detikJatim<br/>
-Waktu sumber: 31 Desember 2026, 06.28 WIB<br/>
-https://www.detik.com/jatim/wisata/d-8820852/wisata-kalimas-surabaya-disulap-jadi-city-of-light-di-malam-tahun-baru]]></content:encoded>
     </item>
     <item>
       <title>Gangguan air Patra Raya Gresik: warga keluarkan biaya tambahan</title>
@@ -484,10 +376,6 @@ https://www.detik.com/jatim/wisata/d-8820852/wisata-kalimas-surabaya-disulap-jad
 Sumber: detikJatim
 Waktu sumber: 31 Desember 2026, 06.45 WIB
 https://www.detik.com/jatim/berita/d-8820854/warga-patra-raya-gresik-terbebani-biaya-beli-air-gegara-pdam-mampet</description>
-      <content:encoded><![CDATA[Warga Perumahan Patra Raya di Ngabetan, Cerme, Gresik, dilaporkan masih kesulitan air setelah gangguan hampir sebulan. Ketua DPRD menyebut bantuan tangki belum menjangkau semua rumah dan dua tong air dijual sekitar Rp50–55 ribu. Perumda Giri Tirta menyatakan solusi jangka panjang membutuhkan reservoir.<br/>
-Sumber: detikJatim<br/>
-Waktu sumber: 31 Desember 2026, 06.45 WIB<br/>
-https://www.detik.com/jatim/berita/d-8820854/warga-patra-raya-gresik-terbebani-biaya-beli-air-gegara-pdam-mampet]]></content:encoded>
     </item>
     <item>
       <title>Pemerintah bantah ekspor ulang chip AI Nvidia ke China</title>
@@ -499,25 +387,6 @@ https://www.detik.com/jatim/berita/d-8820854/warga-patra-raya-gresik-terbebani-b
 Sumber: detikINET
 Waktu sumber: 31 Desember 2026, 07.15 WIB
 https://inet.detik.com/business/d-8820886/indonesia-bantah-ekspor-ulang-chip-nvidia-ke-china-ini-penjelasannya</description>
-      <content:encoded><![CDATA[Menko Perekonomian Airlangga Hartarto menyatakan chip Nvidia yang diimpor Indonesia digunakan untuk kebutuhan pusat data domestik, bukan dijual kembali ke negara lain. Pemerintah juga menyiapkan aturan tata kelola perangkat komputasi berkinerja tinggi di pusat data, di tengah pengetatan pengawasan ekspor chip oleh AS.<br/>
-Sumber: detikINET<br/>
-Waktu sumber: 31 Desember 2026, 07.15 WIB<br/>
-https://inet.detik.com/business/d-8820886/indonesia-bantah-ekspor-ulang-chip-nvidia-ke-china-ini-penjelasannya]]></content:encoded>
-    </item>
-    <item>
-      <title>Polres Mojokerto Kota catat penurunan kriminalitas, kecelakaan meningkat</title>
-      <link>https://www.detik.com/jatim/berita/d-8819140/kriminalitas-di-wilkum-polres-mojokerto-kota-turun-kecelakaan-naik-15</link>
-      <guid isPermaLink="false">urn:surabaya-news:detikjatim:8819140</guid>
-      <pubDate>Wed, 30 Dec 2026 04:51:33 +0700</pubDate>
-      <category>P2</category>
-      <description>Dalam evaluasi akhir tahun, Polres Mojokerto Kota melaporkan 170 kejadian kriminal sepanjang 2026, turun dibandingkan 232 kasus tahun sebelumnya. Sebaliknya, jumlah kecelakaan lalu lintas meningkat. Data ini merupakan rekap tahunan, bukan laporan gangguan lalu lintas yang sedang berlangsung.
-Sumber: detikJatim
-Waktu sumber: 29 Desember 2026, 23.15 WIB
-https://www.detik.com/jatim/berita/d-8819140/kriminalitas-di-wilkum-polres-mojokerto-kota-turun-kecelakaan-naik-15</description>
-      <content:encoded><![CDATA[Dalam evaluasi akhir tahun, Polres Mojokerto Kota melaporkan 170 kejadian kriminal sepanjang 2026, turun dibandingkan 232 kasus tahun sebelumnya. Sebaliknya, jumlah kecelakaan lalu lintas meningkat. Data ini merupakan rekap tahunan, bukan laporan gangguan lalu lintas yang sedang berlangsung.<br/>
-Sumber: detikJatim<br/>
-Waktu sumber: 29 Desember 2026, 23.15 WIB<br/>
-https://www.detik.com/jatim/berita/d-8819140/kriminalitas-di-wilkum-polres-mojokerto-kota-turun-kecelakaan-naik-15]]></content:encoded>
     </item>
   </channel>
 </rss>
