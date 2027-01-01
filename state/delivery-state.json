@@ -4,26 +4,26 @@
   "publisher_import_verified": false,
   "publisher_publication_verified": false,
   "last_run": {
-    "started_at": "2027-01-01T11:12:17+07:00",
-    "at_wib": "2027-01-01T11:16:57+07:00",
+    "started_at": "2027-01-01T12:12:17+07:00",
+    "at_wib": "2027-01-01T12:16:06+07:00",
     "trigger": "schedule",
-    "slot_wib": "11:00",
+    "slot_wib": "12:00",
     "mode": "live_rss",
     "result": "prepared_for_github_verification",
-    "added": 1,
+    "added": 2,
     "removed_expired": 0,
-    "removed_superseded": 1,
+    "removed_superseded": 0,
     "removed_non_news": 0,
-    "retained": 30,
-    "total_items": 31,
+    "retained": 31,
+    "total_items": 33,
     "categories": {
       "P1": 0,
-      "P2": 30,
+      "P2": 32,
       "P4": 1
     },
     "added_categories": {
       "P1": 0,
-      "P2": 1,
+      "P2": 2,
       "P4": 0
     },
     "coverage_complete": false,
@@ -35,54 +35,74 @@
       },
       "SRC-002": {
         "status": "partial",
-        "reason": "Dua halaman belum menutup P1 24 jam; Tanggulangin dan Gempas duplikat.",
-        "examples": [
-          "https://www.suarasurabaya.net/kelanakota/page/2/"
-        ],
+        "reason": "Dua halaman tidak memastikan cakupan P1 24 jam; pembersihan DLH terverifikasi; Gempas awal dan Tanggulangin duplikat.",
         "discovered": null,
-        "original_opened": 1,
-        "eligible": 0,
-        "added": 0,
+        "original_opened": 4,
+        "eligible": 1,
+        "added": 1,
         "duplicate": 2,
         "rejected": null,
-        "deferred_unverified": null
+        "deferred_unverified": null,
+        "examples": [
+          "https://www.suarasurabaya.net/kelanakota/page/2/",
+          "https://www.suarasurabaya.net/kelanakota/2027/dlh-surabaya-catat-sampah-tahun-baru-capai-6-ton-120-petugas-dikerahkan-untuk-bersihkan/"
+        ]
       },
       "SRC-003": {
-        "status": "not_due",
-        "reason": "Bukan slot prakiraan."
-      },
-      "SRC-004": {
         "status": "partial",
-        "reason": "Halaman utama tidak menampilkan nowcast aktif; jalur kedua tidak dapat diakses.",
-        "examples": [
-          "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/35"
-        ],
+        "reason": "Data Jambangan pukul 07.00 WIB tidak menampilkan kondisi per jam yang dapat dicocokkan dengan suhu; observasi tidak dipakai.",
         "discovered": null,
         "original_opened": 0,
         "eligible": 0,
         "added": 0,
         "duplicate": 0,
-        "rejected": 0,
-        "deferred_unverified": null
-      },
-      "SRC-005": {
-        "status": "not_due",
-        "reason": "Bukan slot empat jam."
-      },
-      "SRC-006": {
-        "status": "partial",
-        "reason": "BPBD/Pusdalops arsip lama; indeks Pemkot tanpa daftar bertanggal. Imbauan 28 Desember di luar batas usia.",
+        "rejected": null,
+        "deferred_unverified": null,
         "examples": [
-          "https://bpbd.surabaya.go.id/view/pusdalops",
-          "https://www.surabaya.go.id/id/berita/26111/bpbd-surabaya-minta-warga-waspada-cuaca-ekstrem-hingga-4-januari-2027"
-        ],
-        "discovered": 1,
-        "original_opened": 1,
+          "https://www.bmkg.go.id/cuaca/prakiraan-cuaca/35.78.23.1001"
+        ]
+      },
+      "SRC-004": {
+        "status": "partial",
+        "reason": "Halaman utama tidak menampilkan nowcast aktif; jalur alternatif tidak dapat diakses melalui ekstraksi web.",
+        "discovered": null,
+        "original_opened": 0,
         "eligible": 0,
         "added": 0,
         "duplicate": 0,
-        "rejected": 1,
-        "deferred_unverified": null
+        "rejected": null,
+        "deferred_unverified": null,
+        "examples": [
+          "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/35"
+        ]
+      },
+      "SRC-005": {
+        "status": "partial",
+        "reason": "Beranda dan kategori dibuka, belum memastikan cakupan gangguan aktif atau pengumuman baru.",
+        "discovered": null,
+        "original_opened": 0,
+        "eligible": 0,
+        "added": 0,
+        "duplicate": 0,
+        "rejected": null,
+        "deferred_unverified": null,
+        "examples": [
+          "https://www.pdam-sby.go.id/category"
+        ]
+      },
+      "SRC-006": {
+        "status": "partial",
+        "reason": "BPBD dan Pusdalops dibuka; indeks Pemkot tanpa daftar bertanggal dan hasil fallback di luar jendela.",
+        "discovered": null,
+        "original_opened": 0,
+        "eligible": 0,
+        "added": 0,
+        "duplicate": 0,
+        "rejected": null,
+        "deferred_unverified": null,
+        "examples": [
+          "https://bpbd.surabaya.go.id/view/pusdalops"
+        ]
       },
       "SRC-007": {
         "status": "inactive",
@@ -90,33 +110,31 @@
       },
       "SRC-008": {
         "status": "partial",
-        "reason": "Indeks tanpa cap waktu; tiga artikel di luar jendela, satu ulasan personal, satu laporan malware tanpa konfirmasi primer.",
-        "examples": [
-          "https://inet.detik.com/indeks",
-          "https://inet.detik.com/security/d-8822667/ngeri-ribuan-iphone-kena-malware-cuma-gara-gara-gambar-logo"
-        ],
+        "reason": "Indeks belum menutup jendela waktu; panduan streaming sudah di RSS.",
         "discovered": null,
-        "original_opened": 5,
+        "original_opened": 4,
         "eligible": 0,
         "added": 0,
         "duplicate": 1,
-        "rejected": 4,
-        "deferred_unverified": 1
+        "rejected": null,
+        "deferred_unverified": null,
+        "examples": [
+          "https://inet.detik.com/indeks"
+        ]
       },
       "SRC-009": {
         "status": "partial",
-        "reason": "Dua titik Pantura dapat dilalui lagi. Banjir permukiman Pasuruan tanpa dampak langsung terverifikasi ke area prioritas; Sungai Pelayaran dan Gempas duplikat. Cakupan waktu indeks belum lengkap.",
-        "examples": [
-          "https://www.detik.com/jatim/berita/indeks",
-          "https://www.detik.com/jatim/berita/d-8822841/jalur-pantura-pasuruan-sudah-bisa-dilalui-setelah-banjir-di-dua-titik"
-        ],
+        "reason": "Polisi mengonfirmasi pembaruan jumlah korban Gempas; laporan awal dan layanan SIM sudah tercatat, indeks belum lengkap.",
         "discovered": null,
-        "original_opened": 2,
+        "original_opened": 7,
         "eligible": 1,
         "added": 1,
         "duplicate": 2,
-        "rejected": 1,
-        "deferred_unverified": null
+        "rejected": null,
+        "deferred_unverified": null,
+        "examples": [
+          "https://www.detik.com/jatim/berita/d-8822887/korban-tewas-kecelakaan-xpander-di-tol-gempas-jadi-3-orang"
+        ]
       },
       "SRC-010": {
         "status": "merged",
@@ -127,29 +145,49 @@
         "reason": "Tidak aktif."
       },
       "SRC-012": {
-        "status": "not_due",
-        "reason": "Bukan slot diagnostik."
-      },
-      "SRC-013": {
-        "status": "not_due",
-        "reason": "Bukan slot diagnostik."
-      },
-      "local_discovery": {
         "status": "partial",
-        "reason": "Cakupan mobilitas, utilitas, keselamatan dan layanan belum lengkap. Keterangan KAI mengakhiri peringatan lama, bukan rilis baru.",
-        "examples": [
-          "https://www.liputan6.com/bisnis/read/8362706/sempat-setop-akibat-gempa-trenggalek-perjalanan-kereta-api-kembali-normal"
-        ],
+        "reason": "Indeks dan artikel riset dibuka; sampel bukan berita ekonomi praktis segar; diagnostik belum konklusif.",
         "discovered": null,
         "original_opened": 1,
         "eligible": 0,
         "added": 0,
         "duplicate": 0,
         "rejected": null,
-        "deferred_unverified": null
+        "deferred_unverified": null,
+        "examples": [
+          "https://www.cnbcindonesia.com/indeks"
+        ]
+      },
+      "SRC-013": {
+        "status": "partial",
+        "reason": "Kanal dan artikel bertanggal dibuka; cakupan indeks belum dipastikan, tidak untuk rilis.",
+        "discovered": null,
+        "original_opened": 1,
+        "eligible": 0,
+        "added": 0,
+        "duplicate": 0,
+        "rejected": null,
+        "deferred_unverified": null,
+        "examples": [
+          "https://www.cnbcindonesia.com/tech"
+        ]
+      },
+      "local_discovery": {
+        "status": "partial",
+        "reason": "Hasil mayoritas lama; sumber kedua mendukung pembaruan Gempas yang dihitung pada SRC-009; cakupan belum lengkap.",
+        "discovered": null,
+        "original_opened": 0,
+        "eligible": 0,
+        "added": 0,
+        "duplicate": 0,
+        "rejected": null,
+        "deferred_unverified": null,
+        "examples": [
+          "https://www.wartabromo.com/2027/01/01/korban-meninggal-laka-xpander-di-tol-gempas-bertambah-jadi-3-orang-rombongan-keluarga-jember-makassar/"
+        ]
       }
     },
-    "note": "Cakupan parsial; checkpoint dan kolom distribusi eksternal tidak diubah."
+    "note": "Cakupan parsial. Checkpoint dan status distribusi tidak berubah."
   },
   "recent_delivery_metadata": [
     {
@@ -613,6 +651,26 @@
       "source_time": "2027-01-01T10:50:00+07:00",
       "canonical_url": "https://www.detik.com/jatim/berita/d-8822841/jalur-pantura-pasuruan-sudah-bisa-dilalui-setelah-banjir-di-dua-titik",
       "added_at": "2027-01-01T11:16:57+07:00",
+      "status": "in_rss_not_verified_imported"
+    },
+    {
+      "guid": "urn:surabaya-news:ss:2027-01-01:dlh-sampah-tahun-baru",
+      "category": "P2",
+      "source_id": "SRC-002",
+      "event_key": "surabaya-dlh-sampah-tahun-baru-2027-01-01",
+      "source_time": "2027-01-01T11:48:00+07:00",
+      "canonical_url": "https://www.suarasurabaya.net/kelanakota/2027/dlh-surabaya-catat-sampah-tahun-baru-capai-6-ton-120-petugas-dikerahkan-untuk-bersihkan/",
+      "added_at": "2027-01-01T12:16:06+07:00",
+      "status": "in_rss_not_verified_imported"
+    },
+    {
+      "guid": "urn:surabaya-news:detikjatim:8822887",
+      "category": "P2",
+      "source_id": "SRC-009",
+      "event_key": "gempas-km801-kecelakaan-2027-01-01-revisi-korban-3",
+      "source_time": "2027-01-01T11:21:00+07:00",
+      "canonical_url": "https://www.detik.com/jatim/berita/d-8822887/korban-tewas-kecelakaan-xpander-di-tol-gempas-jadi-3-orang",
+      "added_at": "2027-01-01T12:16:06+07:00",
       "status": "in_rss_not_verified_imported"
     }
   ],

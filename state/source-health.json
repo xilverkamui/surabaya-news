@@ -12,36 +12,36 @@
     {
       "id": "SRC-002",
       "status": "limited",
-      "last_checked_wib": "2027-01-01T11:16:57+07:00",
-      "note": "Dua halaman belum menutup P1 24 jam; Tanggulangin dan Gempas duplikat.",
+      "last_checked_wib": "2027-01-01T12:16:06+07:00",
+      "note": "Dua halaman tidak memastikan cakupan P1 24 jam; pembersihan DLH terverifikasi; Gempas awal dan Tanggulangin duplikat.",
       "origin": "Newsroom_current_run"
     },
     {
       "id": "SRC-003",
       "status": "limited",
-      "last_checked_wib": "2027-01-01T08:15:19+07:00",
-      "note": "Prakiraan Jambangan diperbarui 07.00 WIB, tetapi ekstraksi tidak menunjukkan kondisi cuaca per jam yang dapat dicocokkan dengan suhu; observasi tidak dipakai.",
+      "last_checked_wib": "2027-01-01T12:16:06+07:00",
+      "note": "Data Jambangan pukul 07.00 WIB tidak menampilkan kondisi per jam yang dapat dicocokkan dengan suhu; observasi tidak dipakai.",
       "origin": "Newsroom_current_run"
     },
     {
       "id": "SRC-004",
       "status": "limited",
-      "last_checked_wib": "2027-01-01T11:16:57+07:00",
-      "note": "Halaman utama tidak menampilkan nowcast aktif; jalur kedua tidak dapat diakses.",
+      "last_checked_wib": "2027-01-01T12:16:06+07:00",
+      "note": "Halaman utama tidak menampilkan nowcast aktif; jalur alternatif tidak dapat diakses melalui ekstraksi web.",
       "origin": "Newsroom_current_run"
     },
     {
       "id": "SRC-005",
       "status": "limited",
-      "last_checked_wib": "2027-01-01T08:15:19+07:00",
-      "note": "Beranda dan fallback belum menutup cakupan pengumuman bertanggal.",
+      "last_checked_wib": "2027-01-01T12:16:06+07:00",
+      "note": "Beranda dan kategori dibuka, belum memastikan cakupan gangguan aktif atau pengumuman baru.",
       "origin": "Newsroom_current_run"
     },
     {
       "id": "SRC-006",
       "status": "limited",
-      "last_checked_wib": "2027-01-01T11:16:57+07:00",
-      "note": "BPBD/Pusdalops arsip lama; indeks Pemkot tanpa daftar bertanggal. Imbauan 28 Desember di luar batas usia.",
+      "last_checked_wib": "2027-01-01T12:16:06+07:00",
+      "note": "BPBD dan Pusdalops dibuka; indeks Pemkot tanpa daftar bertanggal dan hasil fallback di luar jendela.",
       "origin": "Newsroom_current_run"
     },
     {
@@ -54,15 +54,15 @@
     {
       "id": "SRC-008",
       "status": "limited",
-      "last_checked_wib": "2027-01-01T11:16:57+07:00",
-      "note": "Indeks tanpa cap waktu; tiga artikel di luar jendela, satu ulasan personal, satu laporan malware tanpa konfirmasi primer.",
+      "last_checked_wib": "2027-01-01T12:16:06+07:00",
+      "note": "Indeks belum menutup jendela waktu; panduan streaming sudah di RSS.",
       "origin": "Newsroom_current_run"
     },
     {
       "id": "SRC-009",
       "status": "limited",
-      "last_checked_wib": "2027-01-01T11:16:57+07:00",
-      "note": "Dua titik Pantura dapat dilalui lagi. Banjir permukiman Pasuruan tanpa dampak langsung terverifikasi ke area prioritas; Sungai Pelayaran dan Gempas duplikat. Cakupan waktu indeks belum lengkap.",
+      "last_checked_wib": "2027-01-01T12:16:06+07:00",
+      "note": "Polisi mengonfirmasi pembaruan jumlah korban Gempas; laporan awal dan layanan SIM sudah tercatat, indeks belum lengkap.",
       "origin": "Newsroom_current_run"
     },
     {
@@ -82,22 +82,22 @@
     {
       "id": "SRC-012",
       "status": "limited",
-      "last_checked_wib": "2027-01-01T08:15:19+07:00",
-      "note": "Indeks dan satu artikel asli dibuka; diagnostik belum konklusif, tidak untuk rilis.",
+      "last_checked_wib": "2027-01-01T12:16:06+07:00",
+      "note": "Indeks dan artikel riset dibuka; sampel bukan berita ekonomi praktis segar; diagnostik belum konklusif.",
       "origin": "Newsroom_current_run"
     },
     {
       "id": "SRC-013",
       "status": "limited",
-      "last_checked_wib": "2027-01-01T08:15:19+07:00",
-      "note": "Indeks dan satu artikel asli dibuka; diagnostik belum konklusif, tidak untuk rilis.",
+      "last_checked_wib": "2027-01-01T12:16:06+07:00",
+      "note": "Kanal dan artikel bertanggal dibuka; cakupan indeks belum dipastikan, tidak untuk rilis.",
       "origin": "Newsroom_current_run"
     }
   ],
   "local_discovery": {
     "status": "limited",
-    "last_checked_wib": "2027-01-01T11:16:57+07:00",
+    "last_checked_wib": "2027-01-01T12:16:06+07:00",
     "origin": "Newsroom_current_run",
-    "note": "Cakupan mobilitas, utilitas, keselamatan dan layanan belum lengkap. Keterangan KAI mengakhiri peringatan lama, bukan rilis baru."
+    "note": "Hasil mayoritas lama; sumber kedua mendukung pembaruan Gempas yang dihitung pada SRC-009; cakupan belum lengkap."
   }
 }
