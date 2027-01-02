@@ -5,8 +5,52 @@
     <link>https://github.com/xilverkamui/surabaya-news</link>
     <description>Berita riil terkurasi Surabaya Raya, layanan publik, dan teknologi nasional.</description>
     <language>id-ID</language>
-    <lastBuildDate>Sat, 02 Jan 2027 04:48:08 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 05:49:43 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/xilverkamui/surabaya-news/main/output/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>BMKG: Hujan lebat berpotensi meluas ke Surabaya, Sidoarjo, dan Mojokerto hingga 15.00 WIB</title>
+      <link>https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/35</link>
+      <guid isPermaLink="false">urn:surabaya-news:bmkg:nowcast:35:2027-01-02T11:30+07:00</guid>
+      <pubDate>Sat, 02 Jan 2027 05:49:43 +0000</pubDate>
+      <category>P1</category>
+      <description>BMKG memperkirakan hujan sedang hingga lebat yang dapat disertai petir dan angin kencang meluas ke Rungkut, Sukolilo, dan Gunung Anyar di Surabaya; Sidoarjo, Buduran, Gedangan, Sedati, dan Waru di Sidoarjo; serta Jatirejo, Gondang, Pacet, Trawas, dan Trowulan di Mojokerto. Peringatan berlaku hingga 15.00 WIB.
+
+Sumber: BMKG Jawa Timur
+Waktu sumber: 2 Januari 2027, 11.30 WIB</description>
+    </item>
+    <item>
+      <title>Check-in Terminal 1 Juanda pulih setelah gangguan jaringan</title>
+      <link>https://www.suarasurabaya.net/kelanakota/2027/gangguan-jaringan-sempat-sebabkan-antrean-panjang-layanan-check-in-bandara-juanda-kembali-normal/</link>
+      <guid isPermaLink="false">urn:surabaya-news:ss:2027-01-02:juanda-check-in-pulih</guid>
+      <pubDate>Sat, 02 Jan 2027 05:49:43 +0000</pubDate>
+      <category>P2</category>
+      <description>Gangguan jaringan memicu antrean di Terminal 1 Bandara Juanda pada Sabtu pagi (2/1). Pengelola bandara menyatakan gangguan mulai pukul 08.40 WIB dan layanan kembali normal pada 09.15 WIB. Selama gangguan, maskapai memproses check-in secara manual agar penumpang tetap terlayani.
+
+Sumber: Suara Surabaya
+Waktu sumber: 2 Januari 2027, 11.56 WIB</description>
+    </item>
+    <item>
+      <title>Snapchat akan membatasi durasi penggunaan akun remaja</title>
+      <link>https://inet.detik.com/cyberlife/d-8823664/kena-gugat-rp-6-4-triliun-snapchat-kini-batasi-screen-time-untuk-remaja</link>
+      <guid isPermaLink="false">urn:surabaya-news:detikinet:8823664</guid>
+      <pubDate>Sat, 02 Jan 2027 05:49:43 +0000</pubDate>
+      <category>P2</category>
+      <description>Snapchat akan membatasi waktu penggunaan akun remaja, memperketat penggunaan pada malam hari, serta mengurangi putar otomatis dan rekomendasi video. Perubahan itu merupakan bagian dari kesepakatan Snap dengan 39 jaksa agung di Amerika Serikat. Kesepakatan tersebut bukan pengumuman jadwal penerapan di Indonesia.
+
+Sumber: detikINET
+Waktu sumber: 2 Januari 2027, 08.16 WIB</description>
+    </item>
+    <item>
+      <title>BSSN imbau warga memeriksa tautan dan identitas pengirim pesan</title>
+      <link>https://www.cnbcindonesia.com/tech/20270101113333-37-799060/waspada-serangan-siber-di-mana-mana-ini-pesan-bssn-buat-warga-ri</link>
+      <guid isPermaLink="false">urn:surabaya-news:cnbc:799060</guid>
+      <pubDate>Sat, 02 Jan 2027 05:49:43 +0000</pubDate>
+      <category>P2</category>
+      <description>BSSN mengimbau warga agar tidak langsung membuka tautan dan memeriksa identitas pengirim pesan, termasuk bila pengirim mengaku anggota keluarga. Salah satu cara yang disarankan ialah menyepakati kata sandi antaranggota keluarga untuk memeriksa identitas saat menerima pesan yang mencurigakan.
+
+Sumber: CNBC Indonesia
+Waktu sumber: 1 Januari 2027, 13.00 WIB</description>
+    </item>
     <item>
       <title>Jadwal Sholat Surabaya, Sabtu 2 Januari 2027</title>
       <link>https://github.com/xilverkamui/rss-prayer-times#2027-01-02</link>

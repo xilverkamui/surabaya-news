@@ -25,9 +25,9 @@
     },
     {
       "id": "SRC-004",
-      "status": "limited",
-      "last_checked_wib": "2027-01-01T23:15:06+07:00",
-      "note": "Wilayah dan masa berlaku cocok dengan RSS; jam pembaruan tidak terverifikasi, kanal cadangan tidak dapat dibuka.",
+      "status": "ok",
+      "last_checked_wib": "2027-01-02T12:49:43+07:00",
+      "note": "Halaman resmi memuat waktu rilis, wilayah terdampak, dan masa berlaku peringatan.",
       "origin": "Newsroom_current_run"
     },
     {

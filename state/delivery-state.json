@@ -2,92 +2,76 @@
   "schema_version": 1,
   "mode": "live_rss",
   "last_run": {
-    "started_at": "2027-01-02T11:45:25+07:00",
-    "at_wib": "2027-01-02T11:48:08+07:00",
+    "started_at": "2027-01-02T12:45:25+07:00",
+    "at_wib": "2027-01-02T12:49:43+07:00",
     "trigger": "schedule",
-    "slot_wib": "12:00",
+    "slot_wib": "13:00",
     "mode": "live_rss",
     "result": "prepared_for_github_verification",
-    "added": 0,
-    "removed_expired": 1,
+    "added": 4,
+    "removed_expired": 0,
     "removed_superseded": 0,
     "removed_non_news": 0,
     "retained": 29,
-    "total_items": 29,
+    "total_items": 33,
     "categories": {
-      "P1": 1,
-      "P2": 27,
+      "P1": 2,
+      "P2": 30,
       "P4": 1
     },
     "added_categories": {
-      "P1": 0,
-      "P2": 0,
+      "P1": 1,
+      "P2": 3,
       "P4": 0
     },
     "coverage_complete": false,
-    "editorial_outcome": "INSUFFICIENT_COVERAGE",
+    "editorial_outcome": "NEWS_ADDED",
     "curation_audit": {
       "SRC-004": {
-        "status": "partial",
-        "discovered": null,
+        "status": "complete",
+        "discovered": 1,
         "original_opened": 0,
-        "eligible": 0,
-        "added": 0,
-        "duplicate": null,
-        "rejected": null,
-        "deferred_unverified": null,
-        "reason": "Ekstraksi halaman Jawa Timur tidak memperlihatkan masa berlaku peringatan; kanal cadangan tidak dapat dibuka.",
+        "eligible": 1,
+        "added": 1,
+        "duplicate": 0,
+        "rejected": 0,
+        "deferred_unverified": 0,
+        "reason": "Peringatan resmi 11.30 WIB mencantumkan wilayah dan berlaku hingga 15.00 WIB; kanal cadangan tidak dapat dibuka.",
         "examples": [
           "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/35",
           "https://www.bmkg.go.id/alerts/nowcast/id"
         ]
       },
-      "SRC-003": {
-        "status": "partial",
-        "discovered": null,
-        "original_opened": 0,
-        "eligible": 0,
-        "added": 0,
-        "duplicate": null,
-        "rejected": null,
-        "deferred_unverified": null,
-        "reason": "Tabel kota memuat kondisi dan suhu tanpa tanggal kolom pada cuplikan; kedua cuplikan kecamatan hanya menampilkan menu.",
-        "examples": [
-          "https://www.bmkg.go.id/cuaca/prakiraan-cuaca/35.78",
-          "https://www.bmkg.go.id/cuaca/prakiraan-cuaca/35.78.23",
-          "https://www.bmkg.go.id/cuaca/prakiraan-cuaca/35.78.04"
-        ]
-      },
       "SRC-002": {
         "status": "partial",
         "discovered": null,
-        "original_opened": 1,
-        "eligible": 0,
-        "added": 0,
-        "duplicate": null,
+        "original_opened": 2,
+        "eligible": 1,
+        "added": 1,
+        "duplicate": 3,
         "rejected": null,
         "deferred_unverified": 1,
-        "reason": "Indeks dua halaman belum mencapai batas 24 jam; artikel arus balik tidak menampilkan isi atau jam.",
+        "reason": "Juanda terverifikasi; dua halaman tidak mencapai 24 jam, dan halaman arus balik tidak memperlihatkan isi.",
         "examples": [
           "https://www.suarasurabaya.net/kelanakota/",
           "https://www.suarasurabaya.net/kelanakota/page/2/",
+          "https://www.suarasurabaya.net/kelanakota/2027/gangguan-jaringan-sempat-sebabkan-antrean-panjang-layanan-check-in-bandara-juanda-kembali-normal/",
           "https://www.suarasurabaya.net/kelanakota/2027/korlantas-polri-prediksi-puncak-arus-balik-libur-tahun-baru-terjadi-minggu-besok/"
         ]
       },
       "SRC-009": {
         "status": "partial",
         "discovered": null,
-        "original_opened": 1,
+        "original_opened": 2,
         "eligible": 0,
         "added": 0,
-        "duplicate": 2,
+        "duplicate": 1,
         "rejected": null,
-        "deferred_unverified": 1,
-        "reason": "Indeks memakai waktu relatif; Driyorejo dan Gempol tercakup, artikel wisata belum menunjukkan isi dan jam.",
+        "deferred_unverified": null,
+        "reason": "Indeks menampilkan waktu relatif; Driyorejo sudah tercakup, sementara dua tautan membuka artikel berjudul berbeda.",
         "examples": [
           "https://www.detik.com/jatim/berita/indeks",
-          "https://www.detik.com/jatim/indeks",
-          "https://www.detik.com/jatim/berita/d-8823452/tak-perlu-ke-luar-kota-walkot-eri-ajak-warga-liburan-di-surabaya"
+          "https://www.detik.com/jatim/indeks"
         ]
       },
       "local_discovery": {
@@ -96,28 +80,13 @@
         "original_opened": 0,
         "eligible": 0,
         "added": 0,
-        "duplicate": null,
+        "duplicate": 2,
         "rejected": null,
         "deferred_unverified": null,
-        "reason": "Pencarian mobilitas, utilitas, keselamatan dan layanan menemukan laporan lama atau kejadian yang sudah tercakup.",
+        "reason": "Pencarian topik lokal menemukan laporan lama atau duplikat; tidak cukup untuk memastikan cakupan lengkap.",
         "examples": [
           "https://www.detik.com/tag/surabaya",
           "https://www.detik.com/tag/sidoarjo/"
-        ]
-      },
-      "SRC-005": {
-        "status": "partial",
-        "discovered": null,
-        "original_opened": 0,
-        "eligible": 0,
-        "added": 0,
-        "duplicate": null,
-        "rejected": null,
-        "deferred_unverified": null,
-        "reason": "Beranda menampilkan pengumuman Desember; pencarian tidak menemukan gangguan terkini dengan wilayah dan periode terverifikasi.",
-        "examples": [
-          "https://pdam-sby.go.id/",
-          "https://pdam-sby.go.id/read/air-pam-di-tambak-asri-sempat-keruh-dan-menghitam-pam-surya-sembada-terjunkan-tim-perbaikan"
         ]
       },
       "SRC-012": {
@@ -129,7 +98,7 @@
         "duplicate": null,
         "rejected": null,
         "deferred_unverified": null,
-        "reason": "Indeks memakai waktu relatif; sebagian cuplikan berisi pasar atau luar negeri, cakupan 24 jam belum lengkap.",
+        "reason": "Indeks yang terbaca didominasi pasar dan luar negeri; tidak membuka artikel ekonomi yang memenuhi kriteria.",
         "examples": [
           "https://www.cnbcindonesia.com/indeks"
         ]
@@ -137,45 +106,47 @@
       "SRC-013": {
         "status": "partial",
         "discovered": null,
-        "original_opened": 1,
-        "eligible": 0,
-        "added": 0,
+        "original_opened": 2,
+        "eligible": 1,
+        "added": 1,
         "duplicate": null,
         "rejected": null,
-        "deferred_unverified": 2,
-        "reason": "Kanal memakai waktu relatif; stok ponsel hanya judul pada ekstraksi, rilis BSSN belum dibuka langsung.",
+        "deferred_unverified": 1,
+        "reason": "Artikel BSSN terverifikasi; artikel stok ponsel tidak menampilkan jam terbit pada bagian yang terbaca.",
         "examples": [
           "https://www.cnbcindonesia.com/tech",
-          "https://www.cnbcindonesia.com/tech/20270101205049-37-799128/jualan-hp-makin-susah-pedagang-itc-sebut-stok-kosong-di-mana-mana",
-          "https://www.cnbcindonesia.com/tech/20270101113333-37-799060/waspada-serangan-siber-di-mana-mana-ini-pesan-bssn-buat-warga-ri"
+          "https://www.cnbcindonesia.com/tech/20270101113333-37-799060/waspada-serangan-siber-di-mana-mana-ini-pesan-bssn-buat-warga-ri",
+          "https://www.cnbcindonesia.com/tech/20270101205049-37-799128/jualan-hp-makin-susah-pedagang-itc-sebut-stok-kosong-di-mana-mana"
         ]
       },
       "SRC-008": {
         "status": "partial",
         "discovered": null,
-        "original_opened": 4,
-        "eligible": 0,
-        "added": 0,
-        "duplicate": 2,
+        "original_opened": 2,
+        "eligible": 1,
+        "added": 1,
+        "duplicate": 3,
         "rejected": null,
-        "deferred_unverified": 3,
-        "reason": "Indeks tanpa jam; Akamai dan Sony sudah di RSS, ekstraksi artikel lain tidak memuat isi atau jam.",
+        "deferred_unverified": 1,
+        "reason": "Snapchat terverifikasi; halaman erafone hanya menunjukkan judul, jam, dan daftar isi; indeks tanpa jam.",
         "examples": [
           "https://inet.detik.com/indeks",
-          "https://inet.detik.com/business/d-8823566/apa-admin-erafone-pernah-minta-transfer-ke-rekening-pribadi-lewat-whatsapp",
-          "https://inet.detik.com/cyberlife/d-8823664/kena-gugat-rp-6-4-triliun-snapchat-kini-batasi-screen-time-untuk-remaja"
+          "https://inet.detik.com/cyberlife/d-8823664/kena-gugat-rp-6-4-triliun-snapchat-kini-batasi-screen-time-untuk-remaja",
+          "https://inet.detik.com/business/d-8823566/apa-admin-erafone-pernah-minta-transfer-ke-rekening-pribadi-lewat-whatsapp"
         ]
       }
     },
     "not_checked": [
       "SRC-001",
+      "SRC-003",
+      "SRC-005",
       "SRC-007",
       "SRC-010",
       "SRC-011"
     ],
     "source_checkpoints": {
       "SRC-004": {
-        "last_complete_successful_poll_at": "2027-01-01T22:14:35+07:00"
+        "last_complete_successful_poll_at": "2027-01-02T12:49:43+07:00"
       },
       "SRC-001": {
         "last_complete_successful_poll_at": "2027-01-02T02:14:20+07:00"
@@ -183,34 +154,34 @@
     },
     "source_streaks": {
       "SRC-004": {
-        "count": 4,
-        "since_slot": "2027-01-02T09:00:00+07:00"
+        "count": 0,
+        "since_slot": null
       },
       "SRC-002": {
-        "count": 1,
-        "since_slot": "2027-01-02T12:00:00+07:00",
-        "latest_index_time": "2027-01-02T09:17:00+07:00",
-        "unchanged_runs": 2
+        "count": 0,
+        "since_slot": null,
+        "latest_index_time": "2027-01-02T11:57:00+07:00",
+        "unchanged_runs": 0
       },
       "SRC-009": {
-        "count": 1,
+        "count": 2,
         "since_slot": "2027-01-02T12:00:00+07:00"
       },
       "local_discovery": {
-        "count": 4,
+        "count": 5,
         "since_slot": "2027-01-02T09:00:00+07:00"
       },
       "SRC-012": {
-        "count": 3,
+        "count": 4,
         "since_slot": "2027-01-02T10:00:00+07:00"
       },
       "SRC-013": {
-        "count": 3,
-        "since_slot": "2027-01-02T10:00:00+07:00"
+        "count": 0,
+        "since_slot": null
       },
       "SRC-008": {
-        "count": 2,
-        "since_slot": "2027-01-02T11:00:00+07:00"
+        "count": 0,
+        "since_slot": null
       },
       "SRC-003": {
         "count": 1,
@@ -223,47 +194,35 @@
     },
     "event_synthesis": {
       "multi_source_items": 0,
-      "single_source_items": 0,
+      "single_source_items": 1,
       "ugc_details_used": 0,
-      "skipped_for_budget": 0
+      "skipped_for_budget": null
     },
     "ai_insight": {
       "status": "skipped",
-      "reason": "Tidak ada dasar baru yang masih terverifikasi berlaku hingga 14.00 WIB."
+      "reason": "Bukan slot Insight AI."
     },
     "withheld": [
-      {
-        "title": "Prakiraan Surabaya Selatan",
-        "url": "https://www.bmkg.go.id/cuaca/prakiraan-cuaca/35.78",
-        "age_hours": null,
-        "reason": "Tabel kota menunjukkan hujan ringan dan suhu Jambangan, tetapi tanggal kolom tidak terbaca; halaman kecamatan hanya menampilkan menu."
-      },
       {
         "title": "Prakiraan puncak arus balik",
         "url": "https://www.suarasurabaya.net/kelanakota/2027/korlantas-polri-prediksi-puncak-arus-balik-libur-tahun-baru-terjadi-minggu-besok/",
         "age_hours": null,
-        "reason": "Halaman asli terbuka, tetapi ekstraksi tidak memperlihatkan jam terbit dan dampak lokal."
+        "reason": "Halaman asli terbuka, tetapi isi, jam terbit, dan dampak pada koridor Surabaya Raya tidak terbaca."
       },
       {
-        "title": "Imbauan keamanan siber BSSN",
-        "url": "https://www.cnbcindonesia.com/tech/20270101113333-37-799060/waspada-serangan-siber-di-mana-mana-ini-pesan-bssn-buat-warga-ri",
-        "age_hours": 22.8,
-        "reason": "Hasil pencarian menampilkan jam dan isi; batas putaran tercapai sebelum artikel dibuka langsung."
+        "title": "Permintaan transfer atas nama erafone",
+        "url": "https://inet.detik.com/business/d-8823566/apa-admin-erafone-pernah-minta-transfer-ke-rekening-pribadi-lewat-whatsapp",
+        "age_hours": 14.8,
+        "reason": "Judul, jam terbit, dan daftar isi terbaca; isi dan atribusi aturan pembayaran tidak terbaca."
       },
       {
         "title": "Stok ponsel di ITC",
         "url": "https://www.cnbcindonesia.com/tech/20270101205049-37-799128/jualan-hp-makin-susah-pedagang-itc-sebut-stok-kosong-di-mana-mana",
         "age_hours": null,
-        "reason": "Ekstraksi halaman asli tidak memperlihatkan isi dan jam terbit."
-      },
-      {
-        "title": "Verifikasi permintaan transfer atas nama erafone",
-        "url": "https://inet.detik.com/business/d-8823566/apa-admin-erafone-pernah-minta-transfer-ke-rekening-pribadi-lewat-whatsapp",
-        "age_hours": null,
-        "reason": "Halaman asli terbuka, tetapi ekstraksi tidak memperlihatkan isi dan jam terbit."
+        "reason": "Bagian artikel tentang pengiriman ponsel global terbaca; tanggal dan jam terbit tidak terlihat."
       }
     ],
-    "note": "Jadwal sholat sudah ada. Pemeriksaan prakiraan belum bisa memastikan tanggal kolom. Checkpoint tetap."
+    "note": "Cakupan parsial; checkpoint hanya maju untuk peringatan BMKG. Jadwal sholat tanggal slot sudah ada."
   },
   "recent_delivery_metadata": [
     {
@@ -754,15 +713,80 @@
           "source_time_wib": "2027-01-01T22:05:00+07:00"
         }
       ]
+    },
+    {
+      "guid": "urn:surabaya-news:bmkg:nowcast:35:2027-01-02T11:30+07:00",
+      "category": "P1",
+      "source_id": "SRC-004",
+      "event_key": "jatim-nowcast-2027-01-02-1130",
+      "canonical_url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/35",
+      "source_time": "2027-01-02T11:30:00+07:00",
+      "added_at": "2027-01-02T12:49:43+07:00",
+      "status": "in_feed",
+      "expires_at": "2027-01-02T15:00:00+07:00",
+      "sources": [
+        {
+          "name": "BMKG Jawa Timur",
+          "role": "lead",
+          "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/35",
+          "source_time_wib": "2027-01-02T11:30:00+07:00"
+        }
+      ]
+    },
+    {
+      "guid": "urn:surabaya-news:ss:2027-01-02:juanda-check-in-pulih",
+      "category": "P2",
+      "source_id": "SRC-002",
+      "event_key": "juanda-terminal-1-gangguan-check-in-2027-01-02",
+      "canonical_url": "https://www.suarasurabaya.net/kelanakota/2027/gangguan-jaringan-sempat-sebabkan-antrean-panjang-layanan-check-in-bandara-juanda-kembali-normal/",
+      "source_time": "2027-01-02T11:56:00+07:00",
+      "added_at": "2027-01-02T12:49:43+07:00",
+      "status": "in_feed",
+      "sources": [
+        {
+          "name": "Suara Surabaya",
+          "role": "lead",
+          "url": "https://www.suarasurabaya.net/kelanakota/2027/gangguan-jaringan-sempat-sebabkan-antrean-panjang-layanan-check-in-bandara-juanda-kembali-normal/",
+          "source_time_wib": "2027-01-02T11:56:00+07:00"
+        }
+      ]
+    },
+    {
+      "guid": "urn:surabaya-news:detikinet:8823664",
+      "category": "P2",
+      "source_id": "SRC-008",
+      "event_key": "snapchat-batas-penggunaan-remaja-2027-01-02",
+      "canonical_url": "https://inet.detik.com/cyberlife/d-8823664/kena-gugat-rp-6-4-triliun-snapchat-kini-batasi-screen-time-untuk-remaja",
+      "source_time": "2027-01-02T08:16:00+07:00",
+      "added_at": "2027-01-02T12:49:43+07:00",
+      "status": "in_feed",
+      "sources": [
+        {
+          "name": "detikINET",
+          "role": "lead",
+          "url": "https://inet.detik.com/cyberlife/d-8823664/kena-gugat-rp-6-4-triliun-snapchat-kini-batasi-screen-time-untuk-remaja",
+          "source_time_wib": "2027-01-02T08:16:00+07:00"
+        }
+      ]
+    },
+    {
+      "guid": "urn:surabaya-news:cnbc:799060",
+      "category": "P2",
+      "source_id": "SRC-013",
+      "event_key": "bssn-imbauan-keamanan-siber-nataru-2027-01-01",
+      "canonical_url": "https://www.cnbcindonesia.com/tech/20270101113333-37-799060/waspada-serangan-siber-di-mana-mana-ini-pesan-bssn-buat-warga-ri",
+      "source_time": "2027-01-01T13:00:00+07:00",
+      "added_at": "2027-01-02T12:49:43+07:00",
+      "status": "in_feed",
+      "sources": [
+        {
+          "name": "CNBC Indonesia",
+          "role": "lead",
+          "url": "https://www.cnbcindonesia.com/tech/20270101113333-37-799060/waspada-serangan-siber-di-mana-mana-ini-pesan-bssn-buat-warga-ri",
+          "source_time_wib": "2027-01-01T13:00:00+07:00"
+        }
+      ]
     }
   ],
-  "deferred_queue": [
-    {
-      "url": "https://www.cnbcindonesia.com/tech/20270101113333-37-799060/waspada-serangan-siber-di-mana-mana-ini-pesan-bssn-buat-warga-ri",
-      "title": "Waspada Serangan Siber di Mana-Mana, Ini Pesan BSSN Buat Warga RI",
-      "source_id": "SRC-013",
-      "published_at": "2027-01-01T13:00:00+07:00",
-      "first_seen_at": "2027-01-02T11:48:08+07:00"
-    }
-  ]
+  "deferred_queue": []
 }
