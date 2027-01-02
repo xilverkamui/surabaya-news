@@ -2,21 +2,21 @@
   "schema_version": 1,
   "mode": "live_rss",
   "last_run": {
-    "started_at": "2027-01-02T22:45:25+07:00",
-    "at_wib": "2027-01-02T22:48:24+07:00",
+    "started_at": "2027-01-02T23:45:25+07:00",
+    "at_wib": "2027-01-02T23:48:00+07:00",
     "trigger": "schedule",
-    "slot_wib": "23:00",
+    "slot_wib": "00:00",
     "mode": "live_rss",
     "result": "prepared_for_github_verification",
     "added": 1,
     "removed_expired": 0,
     "removed_superseded": 0,
     "removed_non_news": 0,
-    "retained": 33,
-    "total_items": 34,
+    "retained": 34,
+    "total_items": 35,
     "categories": {
       "P1": 1,
-      "P2": 31,
+      "P2": 32,
       "P4": 2
     },
     "added_categories": {
@@ -35,12 +35,25 @@
         "added": 0,
         "duplicate": null,
         "rejected": null,
-        "deferred_unverified": null,
-        "reason": "Halaman Jawa Timur tidak menampilkan masa berlaku; endpoint alternatif tidak dapat diakses.",
+        "deferred_unverified": 1,
+        "reason": "Jam akhir 00.40 terlihat, waktu terbit dan tanggal tidak terlihat; jalur alternatif tidak dapat dibuka.",
         "examples": [
           "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/35",
-          "https://www.bmkg.go.id/alerts/nowcast/id",
-          "https://stamet-tolitoli.bmkg.go.id/cuaca/peringatan-dini/detail?wilayah=CJT"
+          "https://www.bmkg.go.id/alerts/nowcast/id"
+        ]
+      },
+      "SRC-005": {
+        "status": "partial",
+        "discovered": null,
+        "original_opened": 0,
+        "eligible": 0,
+        "added": 0,
+        "duplicate": null,
+        "rejected": null,
+        "deferred_unverified": null,
+        "reason": "Beranda memuat materi lama; pencarian tidak menemukan pengumuman baru dengan wilayah dan periode yang dapat diperiksa.",
+        "examples": [
+          "https://pdam-sby.go.id/"
         ]
       },
       "SRC-002": {
@@ -49,12 +62,13 @@
         "original_opened": 2,
         "eligible": 0,
         "added": 0,
-        "duplicate": 1,
-        "rejected": null,
-        "deferred_unverified": 2,
-        "reason": "Dua halaman bertanggal belum mencakup 24 jam; ekstraksi artikel tidak menunjukkan rincian yang dapat diverifikasi.",
+        "duplicate": null,
+        "rejected": 2,
+        "deferred_unverified": null,
+        "reason": "Dua indeks belum mencakup 24 jam; laporan kehilangan terpisah dan imbauan Sumatera–Jawa tidak memenuhi fokus.",
         "examples": [
           "https://www.suarasurabaya.net/kelanakota/",
+          "https://www.suarasurabaya.net/kelanakota/page/2/",
           "https://www.suarasurabaya.net/kelanakota/2027/radio-suara-surabaya-terima-tiga-laporan-motor-hilang-berikut-rinciannya/",
           "https://www.suarasurabaya.net/kelanakota/2027/arus-balik-nataru-diprediksi-pada-3-4-januari-asdp-ingatkan-pengguna-mobil-listrik/"
         ]
@@ -62,31 +76,31 @@
       "SRC-009": {
         "status": "partial",
         "discovered": null,
-        "original_opened": 1,
-        "eligible": 1,
-        "added": 1,
-        "duplicate": null,
-        "rejected": null,
-        "deferred_unverified": null,
-        "reason": "Artikel PJJ memuat jam, tanggal dan cakupan; indeks relatif tidak memastikan jendela 24 jam.",
-        "examples": [
-          "https://www.detik.com/jatim/berita/indeks",
-          "https://www.detik.com/jatim/berita/d-8824203/siswa-smp-se-surabaya-akan-wfh-saat-sidang-vonis-kasus-silva"
-        ]
-      },
-      "local_discovery": {
-        "status": "partial",
-        "discovered": null,
-        "original_opened": 1,
+        "original_opened": 0,
         "eligible": 0,
         "added": 0,
         "duplicate": 1,
         "rejected": null,
         "deferred_unverified": null,
-        "reason": "Pencarian empat topik menemukan PJJ yang sama; tidak ada konfirmasi independen tambahan dalam hasil.",
+        "reason": "Dua indeks dibaca; PJJ sudah ada. Temuan barang tertinggal dan panduan CCTV belum dibuka saat batas riset.",
         "examples": [
-          "https://dispendik.surabaya.go.id/",
-          "https://www.detik.com/jatim/berita/d-8824203/siswa-smp-se-surabaya-akan-wfh-saat-sidang-vonis-kasus-silva"
+          "https://www.detik.com/jatim/berita/indeks",
+          "https://www.detik.com/jatim/berita/indeks?page=2"
+        ]
+      },
+      "local_discovery": {
+        "status": "partial",
+        "discovered": null,
+        "original_opened": 0,
+        "eligible": 0,
+        "added": 0,
+        "duplicate": null,
+        "rejected": null,
+        "deferred_unverified": null,
+        "reason": "Pencarian mobilitas, layanan, listrik dan keselamatan didominasi hasil lama; cakupan belum lengkap.",
+        "examples": [
+          "https://www.bnpb.go.id/berita/perkembangan-situasi-dan-penanganan-bencana-di-tanah-air-1-januari-2027",
+          "https://www.surabaya.go.id/id/berita/26111/bpbd-surabaya-minta-warga-waspada-cuaca-ekstrem-hingga-4-januari-2027"
         ]
       },
       "SRC-008": {
@@ -98,7 +112,7 @@
         "duplicate": 2,
         "rejected": null,
         "deferred_unverified": null,
-        "reason": "Indeks tidak memperlihatkan waktu absolut; Snapchat dan Sony sudah masuk RSS.",
+        "reason": "Indeks tanpa waktu absolut; Snapchat dan Sony sudah tercatat. Panduan roaming belum dibuka saat batas riset.",
         "examples": [
           "https://inet.detik.com/indeks"
         ]
@@ -107,12 +121,12 @@
         "status": "partial",
         "discovered": null,
         "original_opened": 1,
-        "eligible": 0,
-        "added": 0,
+        "eligible": 1,
+        "added": 1,
         "duplicate": null,
         "rejected": null,
-        "deferred_unverified": 2,
-        "reason": "Indeks berwaktu relatif; jam terbit BSU tidak terbaca dan artikel MRT-LRT tidak dapat diakses.",
+        "deferred_unverified": 1,
+        "reason": "BSU terverifikasi dari artikel asli; halaman MRT-LRT tidak dapat dibuka dan indeks berwaktu relatif.",
         "examples": [
           "https://www.cnbcindonesia.com/indeks",
           "https://www.cnbcindonesia.com/news/20270102173155-4-799222/pemerintah-bahas-kelanjutan-bsu-2027-ini-bocoran-airlangga",
@@ -122,23 +136,21 @@
       "SRC-013": {
         "status": "partial",
         "discovered": null,
-        "original_opened": 1,
+        "original_opened": 0,
         "eligible": 0,
         "added": 0,
         "duplicate": 1,
-        "rejected": 1,
+        "rejected": null,
         "deferred_unverified": null,
-        "reason": "Kanal menunjukkan BSSN duplikat; artikel Google tidak menunjukkan tindakan praktis bagi pembaca Indonesia.",
+        "reason": "Kanal berwaktu relatif; imbauan BSSN sudah tercatat; daftar berita terbatas.",
         "examples": [
-          "https://www.cnbcindonesia.com/tech",
-          "https://www.cnbcindonesia.com/tech/20270102134333-37-799192/hacker-serang-google-dunia-di-ambang-kiamat-internet"
+          "https://www.cnbcindonesia.com/tech"
         ]
       }
     },
     "not_checked": [
       "SRC-001",
       "SRC-003",
-      "SRC-005",
       "SRC-007",
       "SRC-010",
       "SRC-011"
@@ -156,33 +168,33 @@
     },
     "source_streaks": {
       "SRC-004": {
-        "count": 2,
+        "count": 3,
         "since_slot": "2027-01-02T22:00:00+07:00"
       },
       "SRC-002": {
-        "count": 3,
+        "count": 4,
         "since_slot": "2027-01-02T21:00:00+07:00",
         "latest_index_time": "2027-01-02T21:40:00+07:00",
-        "unchanged_runs": 0
+        "unchanged_runs": 1
       },
       "SRC-009": {
-        "count": 0,
-        "since_slot": null
+        "count": 1,
+        "since_slot": "2027-01-03T00:00:00+07:00"
       },
       "local_discovery": {
+        "count": 1,
+        "since_slot": "2027-01-03T00:00:00+07:00"
+      },
+      "SRC-012": {
         "count": 0,
         "since_slot": null
       },
-      "SRC-012": {
-        "count": 14,
-        "since_slot": "2027-01-02T10:00:00+07:00"
-      },
       "SRC-013": {
-        "count": 10,
+        "count": 11,
         "since_slot": "2027-01-02T14:00:00+07:00"
       },
       "SRC-008": {
-        "count": 8,
+        "count": 9,
         "since_slot": "2027-01-02T16:00:00+07:00"
       },
       "SRC-003": {
@@ -190,7 +202,7 @@
         "since_slot": null
       },
       "SRC-005": {
-        "count": 3,
+        "count": 4,
         "since_slot": "2027-01-02T12:00:00+07:00"
       }
     },
@@ -206,41 +218,21 @@
     },
     "withheld": [
       {
-        "title": "Laporan tiga motor hilang",
-        "url": "https://www.suarasurabaya.net/kelanakota/2027/radio-suara-surabaya-terima-tiga-laporan-motor-hilang-berikut-rinciannya/",
-        "age_hours": 1.1,
-        "reason": "Indeks memuat jam; ekstraksi artikel asli tidak menampilkan lokasi dan verifikasi laporan."
-      },
-      {
-        "title": "Imbauan ASDP untuk pengguna mobil listrik",
-        "url": "https://www.suarasurabaya.net/kelanakota/2027/arus-balik-nataru-diprediksi-pada-3-4-januari-asdp-ingatkan-pengguna-mobil-listrik/",
-        "age_hours": 4.3,
-        "reason": "Indeks memuat jam; ekstraksi artikel asli tidak menunjukkan dampak bagi rute Surabaya Raya."
-      },
-      {
-        "title": "Pembahasan BSU 2027",
-        "url": "https://www.cnbcindonesia.com/news/20270102173155-4-799222/pemerintah-bahas-kelanjutan-bsu-2027-ini-bocoran-airlangga",
+        "title": "Peringatan cuaca Jawa Timur",
+        "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/35",
         "age_hours": null,
-        "reason": "Indeks menunjukkan waktu relatif; jam terbit WIB tidak ditemukan pada halaman asli."
+        "reason": "Jam akhir 00.40 terlihat, tetapi tanggal dan waktu terbit belum terlihat; jalur alternatif tidak dapat dibuka."
       },
       {
         "title": "Akses MRT-LRT bagi pencari kerja",
         "url": "https://www.cnbcindonesia.com/news/20270102125015-4-799185/pencari-kerja-bisa-naik-mrt-lrt-gratis-ini-caranya",
         "age_hours": null,
-        "reason": "Halaman asli tidak dapat dibuka; waktu terbit dan syarat tidak dapat diperiksa."
+        "reason": "Halaman asli tidak dapat dibuka; jam terbit dan syarat belum dapat diperiksa."
       }
     ],
-    "note": "Tiga putaran; sholat tanggal ini sudah ada. Kandidat yang tersisa di indeks tidak memiliki URL asli yang terbaca untuk antrean."
+    "note": "Tiga putaran. Jadwal sholat belum jatuh tempo. Kandidat tambahan muncul sebagai ID tautan indeks tanpa URL asli yang terbaca."
   },
   "recent_delivery_metadata": [
-    {
-      "guid": "urn:surabaya-news:detikjatim:8819140",
-      "category": "P2",
-      "canonical_url": "https://www.detik.com/jatim/berita/d-8819140/kriminalitas-di-wilkum-polres-mojokerto-kota-turun-kecelakaan-naik-15",
-      "added_at": "2026-12-30T04:51:33+07:00",
-      "status": "removed",
-      "removed_at": "2027-01-01T23:15:06+07:00"
-    },
     {
       "guid": "urn:surabaya-news:detikjatim:8820852",
       "category": "P2",
@@ -868,6 +860,24 @@
           "role": "lead",
           "url": "https://www.detik.com/jatim/berita/d-8824203/siswa-smp-se-surabaya-akan-wfh-saat-sidang-vonis-kasus-silva",
           "source_time_wib": "2027-01-02T19:00:00+07:00"
+        }
+      ]
+    },
+    {
+      "guid": "urn:surabaya-news:cnbc:799222",
+      "category": "P2",
+      "source_id": "SRC-012",
+      "event_key": "pembahasan-bsu-januari-2027",
+      "canonical_url": "https://www.cnbcindonesia.com/news/20270102173155-4-799222/pemerintah-bahas-kelanjutan-bsu-2027-ini-bocoran-airlangga",
+      "source_time": "2027-01-02T21:38:00+07:00",
+      "added_at": "2027-01-02T23:48:00+07:00",
+      "status": "in_feed",
+      "sources": [
+        {
+          "name": "CNBC Indonesia",
+          "role": "lead",
+          "url": "https://www.cnbcindonesia.com/news/20270102173155-4-799222/pemerintah-bahas-kelanjutan-bsu-2027-ini-bocoran-airlangga",
+          "source_time_wib": "2027-01-02T21:38:00+07:00"
         }
       ]
     }

@@ -5,8 +5,19 @@
     <link>https://github.com/xilverkamui/surabaya-news</link>
     <description>Berita riil terkurasi Surabaya Raya, layanan publik, dan teknologi nasional.</description>
     <language>id-ID</language>
-    <lastBuildDate>Sat, 02 Jan 2027 22:48:24 +0700</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 23:48:00 +0700</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/xilverkamui/surabaya-news/main/output/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Kelanjutan subsidi upah Januari 2027 masih dibahas</title>
+      <link>https://www.cnbcindonesia.com/news/20270102173155-4-799222/pemerintah-bahas-kelanjutan-bsu-2027-ini-bocoran-airlangga</link>
+      <guid isPermaLink="false">urn:surabaya-news:cnbc:799222</guid>
+      <pubDate>Sat, 02 Jan 2027 23:48:00 +0700</pubDate>
+      <category>P2</category>
+      <description>Menteri Koordinator Bidang Perekonomian Airlangga Hartarto mengatakan kelanjutan Bantuan Subsidi Upah (BSU) untuk Januari 2027 masih dibahas bersama Menteri Keuangan. Pernyataan itu belum mengonfirmasi pencairan bantuan Januari maupun jadwal penyalurannya bagi pekerja.
+
+Sumber: CNBC Indonesia
+Waktu sumber: 2 Januari 2027, 21.38 WIB</description>
+    </item>
     <item>
       <title>Siswa SMP di Surabaya belajar dari rumah pada 4 dan 7 Januari</title>
       <link>https://www.detik.com/jatim/berita/d-8824203/siswa-smp-se-surabaya-akan-wfh-saat-sidang-vonis-kasus-silva</link>
