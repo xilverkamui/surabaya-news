@@ -5,7 +5,7 @@
     <link>https://github.com/xilverkamui/surabaya-news</link>
     <description>Berita riil terkurasi Surabaya Raya, layanan publik, dan teknologi nasional.</description>
     <language>id-ID</language>
-    <lastBuildDate>Sat, 02 Jan 2027 03:48:05 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 04:48:08 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/xilverkamui/surabaya-news/main/output/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>Jadwal Sholat Surabaya, Sabtu 2 Januari 2027</title>
@@ -333,17 +333,6 @@ https://inet.detik.com/security/d-8821243/astro-alami-insiden-siber-data-pribadi
 Sumber: Suara Surabaya dan BNPB
 Waktu sumber: 31 Desember 2026, 11.06 WIB
 https://www.suarasurabaya.net/kelanakota/2026/bnpb-belum-ada-laporan-korban-jiwa-akibat-gempa-m-64-trenggalek-tapi-sejumlah-bangunan-rusak/</description>
-    </item>
-    <item>
-      <title>BMKG revisi magnitudo gempa Trenggalek dari 6,8 menjadi 6,4</title>
-      <link>https://www.suarasurabaya.net/kelanakota/2026/bmkg-update-gempa-trenggalek-magnitudo-64-masyarakat-diminta-tetap-tenang/</link>
-      <guid isPermaLink="false">urn:surabaya-news:ss:2026-12-31:gempa-trenggalek-revisi-m64</guid>
-      <pubDate>Thu, 31 Dec 2026 11:15:14 +0700</pubDate>
-      <category>P2</category>
-      <description>BMKG memperbarui hasil analisis gempa yang terjadi pukul 09.16 WIB di laut tenggara Trenggalek. Magnitudo direvisi dari 6,8 menjadi 6,4, dengan kedalaman terbaru 71 kilometer. BMKG menyatakan gempa ini tidak berpotensi tsunami dan mengimbau warga menghindari bangunan yang retak atau rusak.
-Sumber: Suara Surabaya dan BMKG
-Waktu sumber: 31 Desember 2026, 10.49 WIB
-https://www.suarasurabaya.net/kelanakota/2026/bmkg-update-gempa-trenggalek-magnitudo-64-masyarakat-diminta-tetap-tenang/</description>
     </item>
   </channel>
 </rss>
