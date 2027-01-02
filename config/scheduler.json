@@ -10,7 +10,7 @@
     "require_active_if_alert": true
   },
   "p2": {
-    "window": "new_since_last_successful_eligible_poll_with_24h_max_age",
+    "window": "published_within_last_24h_and_not_in_feed_or_metadata",
     "max_items": null,
     "max_total_words": null,
     "summary_words": [
@@ -18,8 +18,7 @@
       60
     ],
     "release": "immediately_after_verification_on_due_poll",
-    "max_age_hours": 24,
-    "initial_or_unverified_poll_lookback_hours": 6
+    "max_age_hours": 24
   },
   "p4": {
     "prayer_prepare": "01:00",
@@ -32,7 +31,18 @@
       "16:00",
       "20:00"
     ],
-    "forecast_max_copy_age_hours": 24
+    "forecast_max_copy_age_hours": 24,
+    "forecast_basis": "daily",
+    "forecast_target_date": {
+      "04:00": "today",
+      "08:00": "today",
+      "12:00": "today",
+      "16:00": "today",
+      "20:00": "tomorrow"
+    },
+    "forecast_items_per_date": 1,
+    "forecast_repeat": "only_if_weather_condition_changes",
+    "forecast_guid_pattern": "urn:surabaya-news:bmkg:forecast:surabaya-selatan:YYYY-MM-DD"
   },
   "monitor_groups": {
     "hourly": "every hour",
@@ -236,6 +246,16 @@
     "metadata_basis": "items_in_feed",
     "removed_item_metadata_retention_hours": 24,
     "audit_only_attempted_sources": true,
-    "source_health_write": "only_when_status_changes"
+    "source_health_write": "only_when_status_changes",
+    "source_streaks": "consecutive unsuccessful due checks per source"
+  },
+  "report": {
+    "verdict": [
+      "OK",
+      "SEPI",
+      "PERLU DICEK"
+    ],
+    "repeated_failure_threshold_runs": 3,
+    "max_withheld_items_listed": 5
   }
 }

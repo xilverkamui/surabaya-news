@@ -6,7 +6,7 @@ Bahasa Indonesia profesional, natural, ringkas. P1 urgent dan P2 Regular News ma
 ## Format teks
 - P1 Urgent: judul spesifik; ringkasan fakta, area terdampak, waktu/perkembangan dan tindakan yang relevan bila terverifikasi; nama dan waktu sumber. URL asli di `<link>`.
 - P2 Regular News: satu item per berita, judul spesifik, ringkasan singkat dan nama sumber, dengan URL artikel asli di `<link>`; terbitkan semua berita baru yang lolos kurasi dan deduplikasi, tanpa kuota minimum/maksimum atau batas total kata per run. Tidak diperlukan satu cover/digest gabungan. Panjang ringkasan per item sekitar 30–60 kata, fleksibel sesuai informasi penting; item gabungan beberapa sumber sekitar 40–90 kata.
-- P4 Daily Essentials: jadwal sholat menampilkan kota, tanggal Masehi dan Hijriah sesuai feed, Imsak, Subuh, Zuhur, Asar, Magrib, Isya, dan atribusi; pastikan kedua tanggal serta angka cocok dengan sumber; jangan menghitung sendiri tanggal Hijriah bila tidak tersedia. Untuk prakiraan cuaca BMKG, gunakan slot P4 04/08/12/16/20 WIB, tuliskan hanya periode mendatang hingga slot berikutnya (termasuk lintas hari), wilayah, jam/rentang waktu, kondisi dan suhu sesuai sumber resmi, serta waktu pemutakhiran; URL di `<link>`. Data yang tidak lengkap tetap terbit sesuai Format prakiraan BMKG tidak lengkap; skip hanya bila syarat minimum di publishing-rules tidak terpenuhi. Jangan gunakan observasi lampau. Format P4 sholat wajib dapat dibaca langsung di Telegram tanpa membuka tautan: judul dan kota, tanggal Masehi, tanggal Hijriah, Imsak, Subuh, Zuhur, Asar, Magrib, Isya masing-masing di baris tersendiri dengan HH:MM WIB, dan atribusi sesuai lisensi. Link/preview GitHub bukan konten pengganti. Jika data sholat tidak lengkap, tahan posting.
+- P4 Daily Essentials: jadwal sholat menampilkan kota, tanggal Masehi dan Hijriah sesuai feed, Imsak, Subuh, Zuhur, Asar, Magrib, Isya, dan atribusi; pastikan kedua tanggal serta angka cocok dengan sumber; jangan menghitung sendiri tanggal Hijriah bila tidak tersedia. Untuk prakiraan cuaca BMKG, tulis prakiraan harian sesuai Format prakiraan BMKG; URL di `<link>`. Data yang tidak lengkap tetap terbit; skip hanya bila syarat minimum di publishing-rules tidak terpenuhi. Jangan gunakan observasi lampau. Format P4 sholat wajib dapat dibaca langsung di Telegram tanpa membuka tautan: judul dan kota, tanggal Masehi, tanggal Hijriah, Imsak, Subuh, Zuhur, Asar, Magrib, Isya masing-masing di baris tersendiri dengan HH:MM WIB, dan atribusi sesuai lisensi. Link/preview GitHub bukan konten pengganti. Jika data sholat tidak lengkap, tahan posting.
 ## Sistem visual
 Gunakan model Hybrid: satu visual utama berbentuk 1:1 per posting. Untuk P1/P2, prioritaskan foto relevan dari artikel asli hanya jika hak penggunaan jelas dan boleh dipublikasikan ulang; jika tidak, gunakan template kategori orisinal atau link preview yang tersedia. Untuk jadwal sholat, kartu informasi dengan tanggal Masehi dan Hijriah serta waktu identik dengan caption, hanya bila dapat diverifikasi tepat. Untuk layanan publik, grafik/ikon kategori, bukan foto kejadian palsu. Hindari crop yang mengubah konteks foto.
 ## Aturan gambar
@@ -36,16 +36,18 @@ Waktu sumber: 1 Januari 2027, 15.35 WIB
 
 Kalimat "Belum terkonfirmasi:" dihilangkan bila tidak ada info warga; bila ada, label dan jamnya wajib.
 
-## Format prakiraan BMKG tidak lengkap
-Tampilkan data yang terbaca dan sebutkan dalam satu kalimat apa yang belum tersedia. Jangan mengisi kekosongan dengan dugaan. Judul memuat wilayah dan periode; sebut kondisi cuaca hanya bila terbaca. Prakiraan harian ditulis sebagai prakiraan untuk tanggal itu, bukan untuk jam tertentu.
+## Format prakiraan BMKG
+Prakiraan harian untuk satu tanggal. Judul memuat wilayah dan tanggal. Tulis kondisi dan rentang suhu dari semua kecamatan yang terbaca. Jika salah satunya tidak terbaca, hilangkan dan sebutkan dalam satu kalimat. Jangan menulis jam tertentu dan jangan menebak.
 
 Contoh format (isi rekaan, bukan prakiraan):
 
 ```
-BMKG memperkirakan hujan ringan di Surabaya Selatan pada Sabtu (2/1). Suhu pukul 04.00–08.00 WIB sekitar 25–26°C. Kondisi cuaca per jam belum tersedia.
+Prakiraan cuaca Surabaya Selatan, Sabtu 2 Januari
+
+BMKG memperkirakan hujan ringan di Surabaya Selatan pada Sabtu (2/1), dengan suhu sekitar 24–32°C.
 
 Sumber: BMKG
-Waktu sumber: prakiraan per jam 1 Januari 2027, 19.00 WIB; prakiraan harian jam tidak tercantum
+Waktu sumber: jam tidak tercantum
 ```
 
 ## Format Insight AI
