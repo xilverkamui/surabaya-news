@@ -5,7 +5,7 @@
     <link>https://github.com/xilverkamui/surabaya-news</link>
     <description>Berita riil terkurasi Surabaya Raya, layanan publik, dan teknologi nasional.</description>
     <language>id-ID</language>
-    <lastBuildDate>Sat, 02 Jan 2027 23:48:00 +0700</lastBuildDate>
+    <lastBuildDate>Sun, 03 Jan 2027 00:48:44 +0700</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/xilverkamui/surabaya-news/main/output/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>Kelanjutan subsidi upah Januari 2027 masih dibahas</title>
@@ -94,25 +94,6 @@ Waktu sumber: 2 Januari 2027, 08.16 WIB</description>
 
 Sumber: CNBC Indonesia
 Waktu sumber: 1 Januari 2027, 13.00 WIB</description>
-    </item>
-    <item>
-      <title>Jadwal Sholat Surabaya, Sabtu 2 Januari 2027</title>
-      <link>https://github.com/xilverkamui/rss-prayer-times#2027-01-02</link>
-      <guid isPermaLink="false">jadwal-sholat-surabaya-2027-01-02</guid>
-      <pubDate>Fri, 01 Jan 2027 19:14:20 +0000</pubDate>
-      <category>P4</category>
-      <description>Jadwal Sholat Surabaya
-Sabtu, 2 Januari 2027
-24 Rajab 1448 H
-Imsak: 03:44 WIB
-Subuh: 03:54 WIB
-Zuhur: 11:36 WIB
-Asar: 15:02 WIB
-Magrib: 17:52 WIB
-Isya: 19:08 WIB
-
-Sumber: Kemenag melalui RSS Prayer Times Surabaya (CC BY-NC-SA 3.0).
-Waktu sumber: 1 Januari 2027, 05.43 WIB</description>
     </item>
     <item>
       <title>KAI batasi kecepatan kereta di Benowo, Surabaya</title>
