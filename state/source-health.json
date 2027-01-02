@@ -18,16 +18,16 @@
     },
     {
       "id": "SRC-003",
-      "status": "limited",
-      "last_checked_wib": "2027-01-01T20:15:33+07:00",
-      "note": "Pemutakhiran Jambangan 19.00 WIB terbaca; kondisi per jam tidak terbaca, sehingga tidak dapat dicocokkan dengan suhu dan jam.",
+      "status": "ok",
+      "last_checked_wib": "2027-01-02T19:48:32+07:00",
+      "note": "Kolom 3 Januari mengonfirmasi hujan ringan dan suhu di Jambangan serta Wonokromo.",
       "origin": "Newsroom_current_run"
     },
     {
       "id": "SRC-004",
-      "status": "ok",
-      "last_checked_wib": "2027-01-02T18:48:57+07:00",
-      "note": "Rilis 17.30 WIB berlaku hingga 21.00 WIB menurut laman pembanding resmi BMKG.",
+      "status": "limited",
+      "last_checked_wib": "2027-01-02T19:48:32+07:00",
+      "note": "Pembaruan 17.30 sudah ada; cuplikan halaman pembanding tidak menampilkan ulang waktu akhir.",
       "origin": "Newsroom_current_run"
     },
     {

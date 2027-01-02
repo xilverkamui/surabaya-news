@@ -2,44 +2,60 @@
   "schema_version": 1,
   "mode": "live_rss",
   "last_run": {
-    "started_at": "2027-01-02T18:45:25+07:00",
-    "at_wib": "2027-01-02T18:48:57+07:00",
+    "started_at": "2027-01-02T19:45:25+07:00",
+    "at_wib": "2027-01-02T19:48:32+07:00",
     "trigger": "schedule",
-    "slot_wib": "19:00",
+    "slot_wib": "20:00",
     "mode": "live_rss",
     "result": "prepared_for_github_verification",
-    "added": 1,
+    "added": 2,
     "removed_expired": 0,
     "removed_superseded": 0,
     "removed_non_news": 0,
-    "retained": 32,
-    "total_items": 33,
+    "retained": 33,
+    "total_items": 35,
     "categories": {
       "P1": 2,
       "P2": 30,
-      "P4": 1
+      "P4": 3
     },
     "added_categories": {
-      "P1": 1,
+      "P1": 0,
       "P2": 0,
-      "P4": 0
+      "P4": 2
     },
     "coverage_complete": false,
     "editorial_outcome": "NEWS_ADDED",
     "curation_audit": {
       "SRC-004": {
-        "status": "complete",
+        "status": "partial",
         "discovered": 1,
         "original_opened": 2,
+        "eligible": 0,
+        "added": 0,
+        "duplicate": 1,
+        "rejected": null,
+        "deferred_unverified": null,
+        "reason": "Pembaruan 17.30 sudah ada; cuplikan halaman pembanding tidak menampilkan ulang waktu akhir.",
+        "examples": [
+          "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/35",
+          "https://stamet-tolitoli.bmkg.go.id/cuaca/peringatan-dini/detail?wilayah=CJT"
+        ]
+      },
+      "SRC-003": {
+        "status": "complete",
+        "discovered": 1,
+        "original_opened": 3,
         "eligible": 1,
         "added": 1,
         "duplicate": 0,
         "rejected": 0,
         "deferred_unverified": 0,
-        "reason": "Rilis resmi pukul 17.30; laman BMKG pembanding memperlihatkan akhir berlaku pukul 21.00.",
+        "reason": "Kolom 3 Januari mengonfirmasi hujan ringan dan suhu di Jambangan serta Wonokromo.",
         "examples": [
-          "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/35",
-          "https://stamet-tolitoli.bmkg.go.id/cuaca/peringatan-dini/detail?wilayah=CJT"
+          "https://www.bmkg.go.id/cuaca/prakiraan-cuaca/35.78",
+          "https://www.bmkg.go.id/cuaca/prakiraan-cuaca/35.78.23",
+          "https://www.bmkg.go.id/cuaca/prakiraan-cuaca/35.78.04"
         ]
       },
       "SRC-002": {
@@ -50,26 +66,39 @@
         "added": 0,
         "duplicate": 2,
         "rejected": null,
-        "deferred_unverified": 1,
-        "reason": "Indeks sampai 13.33; halaman Gubeng yang terbuka tidak memperlihatkan dampak lalu lintas.",
+        "deferred_unverified": null,
+        "reason": "Halaman kedua terbuka; cakupan 24 jam belum dipastikan. Umrah dan kasus pinjol sudah tercatat.",
         "examples": [
           "https://www.suarasurabaya.net/kelanakota/",
-          "https://www.suarasurabaya.net/kelanakota/2027/mobil-diduga-bawa-rokok-ilegal-diamankan-usai-kejar-kejaran-hingga-terbalik-di-surabaya/"
+          "https://www.suarasurabaya.net/kelanakota/page/2/"
         ]
       },
       "SRC-009": {
         "status": "partial",
         "discovered": null,
-        "original_opened": 2,
+        "original_opened": 0,
         "eligible": 0,
         "added": 0,
         "duplicate": null,
         "rejected": null,
         "deferred_unverified": 1,
-        "reason": "Indeks berwaktu relatif; dua halaman tol terbuka tanpa informasi cukup untuk menilai dampak perjalanan.",
+        "reason": "Indeks berwaktu relatif; perubahan jadwal belajar SMP belum diperiksa di artikel asli.",
         "examples": [
-          "https://www.detik.com/jatim/berita/indeks",
-          "https://www.detik.com/jatim/berita/d-8823785/xpander-maut-3-korban-tewas-di-tol-gempol-pasuruan-di-hari-pertama-2027"
+          "https://www.detik.com/jatim/berita/indeks"
+        ]
+      },
+      "SRC-005": {
+        "status": "partial",
+        "discovered": null,
+        "original_opened": 0,
+        "eligible": 0,
+        "added": 0,
+        "duplicate": null,
+        "rejected": null,
+        "deferred_unverified": null,
+        "reason": "Beranda dan pencarian menampilkan pengumuman lama; belum ada gangguan terkini dengan area dan periode terverifikasi.",
+        "examples": [
+          "https://pdam-sby.go.id/"
         ]
       },
       "local_discovery": {
@@ -80,10 +109,11 @@
         "added": 0,
         "duplicate": null,
         "rejected": null,
-        "deferred_unverified": 1,
-        "reason": "Hasil arus balik Gubeng berupa cuplikan video; sumber asli dan dampak layanan belum diperiksa.",
+        "deferred_unverified": null,
+        "reason": "Pencarian mobilitas, keselamatan dan layanan menghasilkan laporan lama serta estimasi, bukan status gangguan baru terverifikasi.",
         "examples": [
-          "https://www.youtube.com/watch?v=3VDREOWxY48"
+          "https://www.bnpb.go.id/berita/perkembangan-situasi-dan-penanganan-bencana-di-tanah-air-1-januari-2027",
+          "https://pantaumacet.id/macet/surabaya"
         ]
       },
       "SRC-012": {
@@ -94,25 +124,27 @@
         "added": 0,
         "duplicate": null,
         "rejected": null,
-        "deferred_unverified": null,
-        "reason": "Indeks berwaktu relatif; halaman kampus tidak memperlihatkan perubahan biaya atau kebijakan.",
+        "deferred_unverified": 1,
+        "reason": "Indeks dan halaman MRT-LRT terbuka; jam terbit dan cakupan program tidak tampil dalam cuplikan.",
         "examples": [
-          "https://www.cnbcindonesia.com/indeks"
+          "https://www.cnbcindonesia.com/indeks",
+          "https://www.cnbcindonesia.com/news/20270102125015-4-799185/pencari-kerja-bisa-naik-mrt-lrt-gratis-ini-caranya"
         ]
       },
       "SRC-013": {
         "status": "partial",
         "discovered": null,
-        "original_opened": 1,
+        "original_opened": 2,
         "eligible": 0,
         "added": 0,
         "duplicate": null,
         "rejected": null,
         "deferred_unverified": 1,
-        "reason": "Isi perihelion tidak cukup terbaca; kandidat keamanan Google belum dibuka dalam batas putaran.",
+        "reason": "Artikel Google terbuka; klaim material belum dikonfirmasi independen. Artikel gangguan tidak menampilkan isi dalam cuplikan.",
         "examples": [
           "https://www.cnbcindonesia.com/tech",
-          "https://www.cnbcindonesia.com/tech/20270102134333-37-799192/hacker-serang-google-dunia-di-ambang-kiamat-internet"
+          "https://www.cnbcindonesia.com/tech/20270102134333-37-799192/hacker-serang-google-dunia-di-ambang-kiamat-internet",
+          "https://www.cnbcindonesia.com/tech/20270101211537-37-799131/dunia-lumpuh-microsoft-meta-mekari-hingga-biznet-gantian-down"
         ]
       },
       "SRC-008": {
@@ -121,10 +153,10 @@
         "original_opened": 0,
         "eligible": 0,
         "added": 0,
-        "duplicate": 2,
+        "duplicate": null,
         "rejected": null,
         "deferred_unverified": null,
-        "reason": "Indeks tanpa jam absolut; Snapchat dan Erafone sudah tercatat; artikel lainnya belum dibuka.",
+        "reason": "Indeks terbuka; daftar kandidat tidak terbaca sebelum batas putaran.",
         "examples": [
           "https://inet.detik.com/indeks"
         ]
@@ -132,8 +164,6 @@
     },
     "not_checked": [
       "SRC-001",
-      "SRC-003",
-      "SRC-005",
       "SRC-007",
       "SRC-010",
       "SRC-011"
@@ -144,6 +174,9 @@
       },
       "SRC-001": {
         "last_complete_successful_poll_at": "2027-01-02T02:14:20+07:00"
+      },
+      "SRC-003": {
+        "last_complete_successful_poll_at": "2027-01-02T19:48:32+07:00"
       }
     },
     "source_streaks": {
@@ -158,31 +191,31 @@
         "unchanged_runs": 0
       },
       "SRC-009": {
-        "count": 2,
+        "count": 3,
         "since_slot": "2027-01-02T18:00:00+07:00"
       },
       "local_discovery": {
-        "count": 11,
+        "count": 12,
         "since_slot": "2027-01-02T09:00:00+07:00"
       },
       "SRC-012": {
-        "count": 10,
+        "count": 11,
         "since_slot": "2027-01-02T10:00:00+07:00"
       },
       "SRC-013": {
-        "count": 6,
+        "count": 7,
         "since_slot": "2027-01-02T14:00:00+07:00"
       },
       "SRC-008": {
-        "count": 4,
+        "count": 5,
         "since_slot": "2027-01-02T16:00:00+07:00"
       },
       "SRC-003": {
-        "count": 2,
-        "since_slot": "2027-01-02T12:00:00+07:00"
+        "count": 0,
+        "since_slot": null
       },
       "SRC-005": {
-        "count": 2,
+        "count": 3,
         "since_slot": "2027-01-02T12:00:00+07:00"
       }
     },
@@ -193,36 +226,30 @@
       "skipped_for_budget": null
     },
     "ai_insight": {
-      "status": "skipped",
-      "reason": "Di luar slot Insight AI."
+      "status": "added",
+      "reason": "Prakiraan baru 3 Januari menjadi dasar persiapan kegiatan besok."
     },
     "withheld": [
       {
-        "title": "Mobil terbalik di depan Stasiun Gubeng",
-        "url": "https://www.suarasurabaya.net/kelanakota/2027/mobil-diduga-bawa-rokok-ilegal-diamankan-usai-kejar-kejaran-hingga-terbalik-di-surabaya/",
-        "age_hours": 6,
-        "reason": "Judul, lokasi dan jam terbit terbaca; dampak lalu lintas tidak terlihat."
-      },
-      {
-        "title": "Kecelakaan Tol Gempol–Pasuruan",
-        "url": "https://www.detik.com/jatim/berita/d-8823785/xpander-maut-3-korban-tewas-di-tol-gempol-pasuruan-di-hari-pertama-2027",
+        "title": "Perubahan jadwal belajar SMP Surabaya",
+        "url": "https://www.detik.com/jatim/berita/indeks",
         "age_hours": null,
-        "reason": "Halaman asli ditemukan; jam terbit dan dampak perjalanan belum dapat dibaca."
-      },
-      {
-        "title": "Kepadatan penumpang Stasiun Gubeng",
-        "url": "https://www.youtube.com/watch?v=3VDREOWxY48",
-        "age_hours": null,
-        "reason": "Hanya cuplikan video; dampak layanan belum diperiksa di sumber asli."
+        "reason": "Judul indeks dan waktu relatif terbaca; artikel asli belum dibuka untuk memastikan tanggal dan cakupan."
       },
       {
         "title": "Laporan keamanan Google",
         "url": "https://www.cnbcindonesia.com/tech/20270102134333-37-799192/hacker-serang-google-dunia-di-ambang-kiamat-internet",
         "age_hours": null,
-        "reason": "Judul kanal terbaca; isi dan jam terbit belum diperiksa sebelum batas putaran."
+        "reason": "Isi artikel terbaca sebagian, tetapi klaim material tidak terkonfirmasi dari sumber primer atau sumber independen."
+      },
+      {
+        "title": "Akses MRT-LRT bagi pencari kerja",
+        "url": "https://www.cnbcindonesia.com/news/20270102125015-4-799185/pencari-kerja-bisa-naik-mrt-lrt-gratis-ini-caranya",
+        "age_hours": null,
+        "reason": "Judul dan alamat artikel asli terlihat, tetapi jam terbit, lokasi program, dan syarat tidak tampil dalam cuplikan."
       }
     ],
-    "note": "Batas tiga putaran tercapai. Jadwal sholat hari ini sudah ada; prakiraan tidak jatuh tempo."
+    "note": "Tiga putaran; jadwal sholat hari ini sudah ada; kandidat SMP belum memiliki URL asli dalam ekstraksi indeks."
   },
   "recent_delivery_metadata": [
     {
@@ -513,18 +540,6 @@
       "canonical_url": "https://www.suarasurabaya.net/kelanakota/2027/16-ribu-orang-kunjungi-kbs-di-tahun-baru-2027-turun-separuh-dari-tahun-lalu/",
       "added_at": "2027-01-01T16:15:39+07:00",
       "status": "in_feed"
-    },
-    {
-      "guid": "urn:surabaya-news:bmkg:nowcast:35:2027-01-01T16:35+07:00",
-      "category": "P1",
-      "source_id": "SRC-004",
-      "event_key": "jatim-nowcast-2027-01-01-1635",
-      "source_time": "2027-01-01T16:35:00+07:00",
-      "canonical_url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/35",
-      "added_at": "2027-01-01T17:15:18+07:00",
-      "status": "removed",
-      "expires_at": "2027-01-01T18:30:00+07:00",
-      "removed_at": "2027-01-01T19:16:10+07:00"
     },
     {
       "guid": "urn:surabaya-news:ss:2027-01-01:dindik-kejaksaan-bos-bop",
@@ -822,15 +837,47 @@
           "source_time_wib": "2027-01-02T17:30:00+07:00"
         }
       ]
+    },
+    {
+      "guid": "urn:surabaya-news:bmkg:forecast:surabaya-selatan:2027-01-03",
+      "category": "P4",
+      "source_id": "SRC-003",
+      "event_key": "urn:surabaya-news:bmkg:forecast:surabaya-selatan:2027-01-03",
+      "source_time": null,
+      "canonical_url": "https://www.bmkg.go.id/cuaca/prakiraan-cuaca/35.78.23",
+      "added_at": "2027-01-02T19:48:32+07:00",
+      "expires_at": "2027-01-04T00:00:00+07:00",
+      "status": "in_feed",
+      "sources": [
+        {
+          "name": "BMKG",
+          "role": "lead",
+          "url": "https://www.bmkg.go.id/cuaca/prakiraan-cuaca/35.78.23",
+          "source_time_wib": null
+        },
+        {
+          "name": "BMKG",
+          "role": "supporting",
+          "url": "https://www.bmkg.go.id/cuaca/prakiraan-cuaca/35.78.04",
+          "source_time_wib": null
+        }
+      ]
+    },
+    {
+      "guid": "urn:surabaya-news:insight:2027-01-02:20",
+      "category": "P4",
+      "source_id": "ai_insight",
+      "event_key": "urn:surabaya-news:insight:2027-01-02:20",
+      "source_time": null,
+      "canonical_url": "https://github.com/xilverkamui/surabaya-news#insight-ai",
+      "added_at": "2027-01-02T19:48:32+07:00",
+      "expires_at": "2027-01-02T21:00:00+07:00",
+      "status": "in_feed",
+      "sources": [],
+      "basis_guids": [
+        "urn:surabaya-news:bmkg:forecast:surabaya-selatan:2027-01-03"
+      ]
     }
   ],
-  "deferred_queue": [
-    {
-      "url": "https://www.cnbcindonesia.com/tech/20270102134333-37-799192/hacker-serang-google-dunia-di-ambang-kiamat-internet",
-      "title": "Laporan keamanan Google",
-      "source_id": "SRC-013",
-      "published_at": null,
-      "first_seen_at": "2027-01-02T18:48:57+07:00"
-    }
-  ]
+  "deferred_queue": []
 }
