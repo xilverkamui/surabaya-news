@@ -2,14 +2,14 @@
   "schema_version": 1,
   "mode": "live_rss",
   "last_run": {
-    "started_at": "2027-01-02T08:12:17+07:00",
-    "at_wib": "2027-01-02T08:14:54+07:00",
+    "started_at": "2027-01-02T08:45:25+07:00",
+    "at_wib": "2027-01-02T08:47:57+07:00",
     "trigger": "schedule",
-    "slot_wib": "08:00",
+    "slot_wib": "09:00",
     "mode": "live_rss",
     "result": "prepared_for_github_verification",
     "added": 0,
-    "removed_expired": 4,
+    "removed_expired": 0,
     "removed_superseded": 0,
     "removed_non_news": 0,
     "retained": 29,
@@ -29,7 +29,7 @@
     "curation_audit": {
       "SRC-004": {
         "status": "partial",
-        "reason": "Laman utama nihil tanpa jam pembaruan; kanal cadangan tidak dapat dibuka.",
+        "reason": "Halaman utama nihil tanpa waktu pembaruan; kanal cadangan tidak dapat dibuka.",
         "discovered": null,
         "original_opened": 0,
         "eligible": 0,
@@ -44,53 +44,22 @@
       },
       "SRC-002": {
         "status": "partial",
-        "reason": "Indeks terakhir 21.57 WIB; kandidat arus balik tidak lolos jendela; Benowo sudah tercakup.",
+        "reason": "Indeks terbaru 08.37 WIB; pembukaan kandidat cuaca mengarah ke artikel lain. Belum ada pembaruan Benowo terverifikasi.",
         "discovered": null,
         "original_opened": 1,
-        "eligible": 0,
-        "added": 0,
-        "duplicate": null,
-        "rejected": 1,
-        "deferred_unverified": null,
-        "examples": [
-          "https://www.suarasurabaya.net/kelanakota/",
-          "https://www.suarasurabaya.net/kelanakota/2027/korlantas-polri-prediksi-puncak-arus-balik-libur-tahun-baru-terjadi-minggu-besok/"
-        ]
-      },
-      "SRC-003": {
-        "status": "partial",
-        "reason": "Pemutakhiran per jam 07.00 WIB terbaca; kolom tanggal dan data untuk periode slot belum dapat dicocokkan.",
-        "discovered": 1,
-        "original_opened": 0,
         "eligible": 0,
         "added": 0,
         "duplicate": null,
         "rejected": null,
         "deferred_unverified": 1,
         "examples": [
-          "https://www.bmkg.go.id/cuaca/prakiraan-cuaca/35.78",
-          "https://www.bmkg.go.id/cuaca/prakiraan-cuaca/35.78.23.1001"
+          "https://www.suarasurabaya.net/kelanakota/",
+          "https://www.suarasurabaya.net/kelanakota/2027/khofifah-pastikan-banjir-di-kota-batu-sudah-surut-total/"
         ]
       },
       "SRC-006": {
         "status": "partial",
-        "reason": "Beranda usang, indeks Pemkot kosong, Pusdalops tanpa daftar baru; imbauan 28 Desember di luar jendela.",
-        "discovered": null,
-        "original_opened": 1,
-        "eligible": 0,
-        "added": 0,
-        "duplicate": null,
-        "rejected": 1,
-        "deferred_unverified": null,
-        "examples": [
-          "https://bpbd.surabaya.go.id/",
-          "https://www.surabaya.go.id/id/berita",
-          "https://www.surabaya.go.id/id/berita/26111/bpbd-surabaya-minta-warga-waspada-cuaca-ekstrem-hingga-4-januari-2027"
-        ]
-      },
-      "SRC-005": {
-        "status": "partial",
-        "reason": "URL www tidak terbuka; beranda resmi tanpa www menampilkan daftar Desember, bukan pengumuman segar.",
+        "reason": "Indeks Pemkot tidak menampilkan berita; Pusdalops memuat profil layanan; pencarian resmi belum memberi pembaruan segar.",
         "discovered": null,
         "original_opened": 0,
         "eligible": 0,
@@ -99,13 +68,14 @@
         "rejected": null,
         "deferred_unverified": null,
         "examples": [
-          "https://www.pdam-sby.go.id/",
-          "https://pdam-sby.go.id/"
+          "https://www.surabaya.go.id/id/berita",
+          "https://bpbd.surabaya.go.id/",
+          "https://bpbd.surabaya.go.id/view/pusdalops"
         ]
       },
       "SRC-009": {
         "status": "partial",
-        "reason": "Indeks memakai waktu relatif; Driyorejo di luar jendela P2 dan status pagi ini belum terverifikasi.",
+        "reason": "Indeks berwaktu relatif; laporan awal Driyorejo melewati jendela P2 dan status banjir pagi ini belum terverifikasi.",
         "discovered": null,
         "original_opened": 1,
         "eligible": 0,
@@ -120,70 +90,44 @@
       },
       "SRC-008": {
         "status": "partial",
-        "reason": "Indeks dan pencarian belum menghasilkan kandidat dalam jendela yang dapat diverifikasi pada halaman asli.",
+        "reason": "Indeks tanpa jam; ekstraksi lima halaman asli tidak menampilkan waktu terbit dan isi untuk verifikasi.",
         "discovered": null,
-        "original_opened": 0,
+        "original_opened": 5,
         "eligible": 0,
         "added": 0,
         "duplicate": null,
         "rejected": null,
-        "deferred_unverified": null,
+        "deferred_unverified": 5,
         "examples": [
-          "https://inet.detik.com/indeks"
-        ]
-      },
-      "SRC-012": {
-        "status": "partial",
-        "reason": "Indeks tersedia; sampel beranda bukan ekonomi praktis segar. Diagnostik belum konklusif.",
-        "discovered": null,
-        "original_opened": 1,
-        "eligible": 0,
-        "added": 0,
-        "duplicate": null,
-        "rejected": null,
-        "deferred_unverified": null,
-        "examples": [
-          "https://www.cnbcindonesia.com/",
-          "https://www.cnbcindonesia.com/indeks",
-          "https://www.cnbcindonesia.com/tech/20270101205049-37-799128/jualan-hp-makin-susah-pedagang-itc-sebut-stok-kosong-di-mana-mana"
-        ]
-      },
-      "SRC-013": {
-        "status": "partial",
-        "reason": "Kanal dan artikel asli terbuka; waktu WIB dan kelengkapan sampel belum terverifikasi. Diagnostik saja.",
-        "discovered": null,
-        "original_opened": 1,
-        "eligible": 0,
-        "added": 0,
-        "duplicate": null,
-        "rejected": null,
-        "deferred_unverified": null,
-        "examples": [
-          "https://www.cnbcindonesia.com/tech",
-          "https://www.cnbcindonesia.com/tech/20270102064735-37-799134/uang-nasabah-terancam-bank-pusing-dunia-cemas"
+          "https://inet.detik.com/indeks",
+          "https://inet.detik.com/games-news/d-8823663/sony-diam-diam-pakai-data-pengguna-playstation-untuk-latih-ai"
         ]
       },
       "local_discovery": {
         "status": "partial",
-        "reason": "Sumber resmi yang dibuka di luar jendela; aktivitas banjir dan gangguan pagi ini belum terkonfirmasi.",
+        "reason": "Pencarian mobilitas, utilitas, keselamatan dan layanan belum memberi pembaruan terverifikasi; laporan warga bukan sumber tunggal.",
         "discovered": null,
         "original_opened": 1,
         "eligible": 0,
         "added": 0,
         "duplicate": null,
-        "rejected": 1,
+        "rejected": null,
         "deferred_unverified": null,
         "examples": [
-          "https://tribratanews.jatim.polri.go.id/jelang-nataru-2026-2027-satlantas-sidoarjo-perketat-penyekatan-dan-batasi-truk-besar",
-          "https://www.surabaya.go.id/id/berita/26111/bpbd-surabaya-minta-warga-waspada-cuaca-ekstrem-hingga-4-januari-2027"
+          "https://www.detik.com/jatim/berita/d-8823573/kali-avour-meluap-jalan-desa-di-driyorejo-gresik-terendam-banjir",
+          "https://tribratanews.jatim.polri.go.id/jelang-nataru-2026-2027-satlantas-sidoarjo-perketat-penyekatan-dan-batasi-truk-besar"
         ]
       }
     },
     "not_checked": [
       "SRC-001",
+      "SRC-003",
+      "SRC-005",
       "SRC-007",
       "SRC-010",
-      "SRC-011"
+      "SRC-011",
+      "SRC-012",
+      "SRC-013"
     ],
     "source_checkpoints": {
       "SRC-004": {
@@ -201,9 +145,9 @@
     },
     "ai_insight": {
       "status": "skipped",
-      "reason": "Tidak ada dasar lokal baru yang terverifikasi masih berlaku hingga 10.00 WIB."
+      "reason": "Bukan slot Insight AI."
     },
-    "note": "Jadwal sholat hari ini sudah ada. Prakiraan ditahan karena periode slot belum terverifikasi. Checkpoint tetap."
+    "note": "Jadwal sholat hari ini sudah ada. Tiga putaran riset; tidak ada item baru terverifikasi. Feed dan checkpoint tetap."
   },
   "recent_delivery_metadata": [
     {
@@ -311,17 +255,6 @@
     },
     {
       "source_id": "SRC-002",
-      "guid": "urn:surabaya-news:ss:2026-12-31:lokasi-perayaan-tahun-baru-surabaya",
-      "event_key": "surabaya-lokasi-perayaan-malam-tahun-baru-2026-12-31",
-      "source_time": "2026-12-31T09:29:00+07:00",
-      "canonical_url": "https://www.suarasurabaya.net/kelanakota/2026/5-tempat-gratis-rayakan-malam-tahun-baru-2027-di-surabaya-ada-pesta-kembang-api/",
-      "category": "P2",
-      "added_at": "2026-12-31T10:16:19+07:00",
-      "status": "removed",
-      "removed_at": "2027-01-01T08:15:19+07:00"
-    },
-    {
-      "source_id": "SRC-002",
       "guid": "urn:surabaya-news:ss:2026-12-31:gempa-trenggalek-revisi-m64",
       "event_key": "gempa-trenggalek-2026-12-31-091657-revisi-m64",
       "source_time": "2026-12-31T10:49:00+07:00",
@@ -349,17 +282,6 @@
       "category": "P2",
       "added_at": "2026-12-31T13:15:31+07:00",
       "status": "in_feed"
-    },
-    {
-      "source_id": "SRC-002",
-      "guid": "urn:surabaya-news:ss:2026-12-31:purabaya-puncak-penumpang-nataru",
-      "event_key": "purabaya-puncak-gelombang-kedua-nataru-2026-12-31",
-      "source_time": "2026-12-31T13:40:00+07:00",
-      "canonical_url": "https://www.suarasurabaya.net/kelanakota/2026/puncak-gelombang-ii-nataru-terminal-purabaya-perkirakan-penumpang-tembus-55-ribu-orang/",
-      "category": "P2",
-      "added_at": "2026-12-31T14:15:21+07:00",
-      "status": "removed",
-      "removed_at": "2027-01-01T08:15:19+07:00"
     },
     {
       "guid": "jadwal-sholat-surabaya-2027-01-01",
