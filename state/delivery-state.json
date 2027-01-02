@@ -2,10 +2,10 @@
   "schema_version": 1,
   "mode": "live_rss",
   "last_run": {
-    "started_at": "2027-01-02T06:12:17+07:00",
-    "at_wib": "2027-01-02T06:14:36+07:00",
+    "started_at": "2027-01-02T07:12:17+07:00",
+    "at_wib": "2027-01-02T07:15:51+07:00",
     "trigger": "schedule",
-    "slot_wib": "06:00",
+    "slot_wib": "07:00",
     "mode": "live_rss",
     "result": "prepared_for_github_verification",
     "added": 0,
@@ -29,9 +29,9 @@
     "curation_audit": {
       "SRC-004": {
         "status": "partial",
-        "reason": "Laman utama menyatakan nihil tanpa jam pembaruan; cadangan tidak terbuka, alternatif tidak memberi waktu berlaku.",
+        "reason": "Laman utama nihil tanpa jam pembaruan; kanal cadangan tidak dapat dibuka.",
         "discovered": null,
-        "original_opened": 2,
+        "original_opened": 0,
         "eligible": 0,
         "added": 0,
         "duplicate": null,
@@ -44,7 +44,7 @@
       },
       "SRC-002": {
         "status": "partial",
-        "reason": "Indeks berhenti 21.57 WIB; arus balik di luar jendela; tidak ada perkembangan terverifikasi Benowo.",
+        "reason": "Indeks berhenti 21.57 WIB; artikel arus balik di luar jendela; belum ada perkembangan Benowo yang terverifikasi.",
         "discovered": null,
         "original_opened": 1,
         "eligible": 0,
@@ -59,53 +59,7 @@
       },
       "SRC-006": {
         "status": "partial",
-        "reason": "Beranda BPBD menampilkan berita lama; indeks Pemkot kosong; Pusdalops tidak menunjukkan daftar kejadian segar.",
-        "discovered": null,
-        "original_opened": 0,
-        "eligible": 0,
-        "added": 0,
-        "duplicate": null,
-        "rejected": null,
-        "deferred_unverified": null,
-        "examples": [
-          "https://bpbd.surabaya.go.id/",
-          "https://www.surabaya.go.id/id/berita",
-          "https://bpbd.surabaya.go.id/view/pusdalops"
-        ]
-      },
-      "SRC-009": {
-        "status": "partial",
-        "reason": "Indeks berwaktu relatif; status aktif genangan Driyorejo belum terverifikasi; artikel wisata di luar jendela.",
-        "discovered": null,
-        "original_opened": 2,
-        "eligible": 0,
-        "added": 0,
-        "duplicate": null,
-        "rejected": 1,
-        "deferred_unverified": 1,
-        "examples": [
-          "https://www.detik.com/jatim/berita/indeks",
-          "https://www.detik.com/jatim/berita/d-8823573/kali-avour-meluap-jalan-desa-di-driyorejo-gresik-terendam-banjir"
-        ]
-      },
-      "SRC-008": {
-        "status": "partial",
-        "reason": "Indeks tanpa jam; waktu terbit tiga artikel tidak terbaca; satu video tidak dapat dibuka.",
-        "discovered": null,
-        "original_opened": 3,
-        "eligible": 0,
-        "added": 0,
-        "duplicate": null,
-        "rejected": null,
-        "deferred_unverified": null,
-        "examples": [
-          "https://inet.detik.com/indeks",
-          "https://inet.detik.com/business/d-8823566/apa-admin-erafone-pernah-minta-transfer-ke-rekening-pribadi-lewat-whatsapp"
-        ]
-      },
-      "local_discovery": {
-        "status": "partial",
-        "reason": "Laporan BNPB membahas kejadian lama Mojokerto; dampak lokal terkini belum terkonfirmasi.",
+        "reason": "Indeks BPBD usang dan Pemkot kosong; Pusdalops tanpa daftar baru; imbauan 28 Desember di luar jendela.",
         "discovered": null,
         "original_opened": 1,
         "eligible": 0,
@@ -114,7 +68,54 @@
         "rejected": 1,
         "deferred_unverified": null,
         "examples": [
-          "https://www.bnpb.go.id/berita/perkembangan-situasi-dan-penanganan-bencana-di-tanah-air-1-januari-2027"
+          "https://bpbd.surabaya.go.id/",
+          "https://bpbd.surabaya.go.id/view/pusdalops",
+          "https://www.surabaya.go.id/id/berita/26111/bpbd-surabaya-minta-warga-waspada-cuaca-ekstrem-hingga-4-januari-2027"
+        ]
+      },
+      "SRC-009": {
+        "status": "partial",
+        "reason": "Indeks berwaktu relatif; Driyorejo di luar jendela P2 dan status aktif pagi ini belum terverifikasi.",
+        "discovered": null,
+        "original_opened": 1,
+        "eligible": 0,
+        "added": 0,
+        "duplicate": null,
+        "rejected": null,
+        "deferred_unverified": 1,
+        "examples": [
+          "https://www.detik.com/jatim/berita/indeks",
+          "https://www.detik.com/jatim/berita/d-8823573/kali-avour-meluap-jalan-desa-di-driyorejo-gresik-terendam-banjir"
+        ]
+      },
+      "SRC-008": {
+        "status": "partial",
+        "reason": "Indeks tanpa jam; Akamai duplikat, tiga kandidat lain belum terverifikasi waktu terbitnya.",
+        "discovered": null,
+        "original_opened": 4,
+        "eligible": 0,
+        "added": 0,
+        "duplicate": 1,
+        "rejected": null,
+        "deferred_unverified": 3,
+        "examples": [
+          "https://inet.detik.com/indeks",
+          "https://inet.detik.com/business/d-8823566/apa-admin-erafone-pernah-minta-transfer-ke-rekening-pribadi-lewat-whatsapp"
+        ]
+      },
+      "local_discovery": {
+        "status": "partial",
+        "reason": "Temuan resmi membahas kejadian lama; status dampak lokal terkini belum terkonfirmasi.",
+        "discovered": null,
+        "original_opened": 2,
+        "eligible": 0,
+        "added": 0,
+        "duplicate": null,
+        "rejected": 2,
+        "deferred_unverified": null,
+        "examples": [
+          "https://www.bnpb.go.id/berita/perkembangan-situasi-dan-penanganan-bencana-di-tanah-air-1-januari-2027",
+          "https://www.surabaya.go.id/id/berita/26111/bpbd-surabaya-minta-warga-waspada-cuaca-ekstrem-hingga-4-januari-2027"
         ]
       }
     },
@@ -146,7 +147,7 @@
       "status": "skipped",
       "reason": "Bukan slot Insight AI."
     },
-    "note": "Jadwal sholat hari ini sudah ada. Tiga putaran riset selesai; feed dan checkpoint parsial tidak berubah."
+    "note": "Jadwal sholat hari ini sudah ada. Tiga putaran riset selesai; feed dan checkpoint parsial tetap."
   },
   "recent_delivery_metadata": [
     {
@@ -292,17 +293,6 @@
     },
     {
       "source_id": "SRC-002",
-      "guid": "urn:surabaya-news:ss:2026-12-31:penyekatan-tanjung-perak-tahun-baru",
-      "event_key": "tanjung-perak-penyekatan-suramadu-margomulyo-2026-12-31",
-      "source_time": "2026-12-31T13:26:00+07:00",
-      "canonical_url": "https://www.suarasurabaya.net/kelanakota/2026/polres-pelabuhan-tanjung-perak-terapkan-penyekatan-2-titik-jelang-tahun-baru-2027-ini-rekayasanya/",
-      "category": "P1",
-      "added_at": "2026-12-31T14:15:21+07:00",
-      "status": "removed",
-      "removed_at": "2027-01-01T07:15:04+07:00"
-    },
-    {
-      "source_id": "SRC-002",
       "guid": "urn:surabaya-news:ss:2026-12-31:purabaya-puncak-penumpang-nataru",
       "event_key": "purabaya-puncak-gelombang-kedua-nataru-2026-12-31",
       "source_time": "2026-12-31T13:40:00+07:00",
@@ -311,17 +301,6 @@
       "added_at": "2026-12-31T14:15:21+07:00",
       "status": "removed",
       "removed_at": "2027-01-01T08:15:19+07:00"
-    },
-    {
-      "source_id": "SRC-002",
-      "event_key": "sidoarjo-penyekatan-waru-sepanjang-tanggulangin-2026-12-31",
-      "source_time": "2026-12-31T14:36:00+07:00",
-      "guid": "urn:surabaya-news:ss:2026-12-31:penyekatan-sidoarjo-tahun-baru",
-      "canonical_url": "https://www.suarasurabaya.net/kelanakota/2026/polresta-sidoarjo-siapkan-penyekatan-dan-tilang-manual-konvoi-sound-horeg-hingga-knalpot-brong-di-malam-tahun-baru/",
-      "category": "P2",
-      "added_at": "2026-12-31T18:15:39+07:00",
-      "status": "removed",
-      "removed_at": "2027-01-01T07:15:04+07:00"
     },
     {
       "guid": "jadwal-sholat-surabaya-2027-01-01",
