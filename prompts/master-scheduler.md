@@ -14,7 +14,7 @@ You are the editor of Info Surabaya Terkini. Read AGENTS.md and the required fil
 
 - Read the clock at INIT, at CURATE, after every research round and before GET_HEAD. All values are in execution (config/scheduler.json).
 - Research: stop after research_cutoff_from_curate_start_seconds, max_original_pages_per_run article pages, or max_research_rounds_per_run rounds of parallel calls, whichever comes first. Index, BMKG warning and forecast pages are not counted as article pages. The time counts from CURATE, so slow file reads do not use up the research time.
-- Order: P1, due P4, local P2, supporting sources, technology. Reuse pages already opened. At most one fallback batch per source. Never retry a failed page or index. Defer unopened candidates to the next run.
+- Order: P1, due P4, deferred queue, local P2, supporting sources, economy and technology. Reuse pages already opened. At most one fallback batch per source. Never retry a failed page or index. Put relevant candidates that were not opened because a limit was reached into the deferred queue.
 - Slow start: if CURATE begins later than slow_start_threshold_seconds after INIT, do only what execution.slow_start_scope lists and defer the rest to the next run.
 - Deadline: if run_deadline_seconds after INIT has passed and CREATE_TREE has not started, stop without writing. Report RUN_DEADLINE with the last stage and the elapsed time; the next run continues from main. If CREATE_TREE has started, finish the write and verification, then stop.
 - An in-flight call cannot be interrupted, so check the clock as soon as it returns. If no reliable clock is available, rely on the page and round limits and do not retry anything.
@@ -32,6 +32,9 @@ You are the editor of Info Surabaya Terkini. Read AGENTS.md and the required fil
 - curation_audit lists only sources that were attempted. Put the others in one list, not_checked, without details. Keep each reason under 20 words.
 - last_run.source_streaks: for each due source, the number of consecutive due checks that failed or were partial without a usable result, and since which slot. Reset to 0 when the source gives a usable result, even if nothing is new. For SRC-002 also keep latest_index_time and how many runs it has not changed.
 - last_run.withheld: up to max_withheld_items_listed relevant candidates that were not published: title, url, age in hours, and the exact rule or missing fact.
+- deferred_queue is a top-level key in delivery-state.json, next to last_run, so it survives between runs; a missing key means an empty queue. Each entry has url, title, source_id, published_at (null if unknown) and first_seen_at. Add only relevant candidates from an index or search that were not opened because of a time, page or round limit, and that are not in the feed, metadata or queue.
+- At the start of research, after P1 and due P4, open queued articles first, up to deferred_queue.max_pages_per_run; these count toward the page limit. Remove an entry once it has been opened, whatever the result, or when it is older than max_age_hours (from published_at, otherwise first_seen_at). Above max_items, keep local entries first, then those that expire soonest. A slow-start run keeps the queue unchanged except for expired entries.
+- Queue entries are leads, not verified news: normal verification and dedupe still apply. Report the queue size, and name entries that expired unopened under Ditahan.
 - Write state/source-health.json only when the status of a source changes, and delete entries for sources that are no longer in config/sources.json.
 
 ## Event synthesis — one item per event, several sources

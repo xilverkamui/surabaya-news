@@ -247,5 +247,16 @@
     ],
     "repeated_failure_threshold_runs": 3,
     "max_withheld_items_listed": 5
+  },
+  "deferred_queue": {
+    "state_key": "deferred_queue",
+    "max_items": 10,
+    "max_age_hours": 24,
+    "max_pages_per_run": 6,
+    "order": [
+      "local",
+      "economy",
+      "technology"
+    ]
   }
 }
