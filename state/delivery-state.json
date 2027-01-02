@@ -2,30 +2,30 @@
   "schema_version": 1,
   "mode": "live_rss",
   "last_run": {
-    "started_at": "2027-01-03T00:45:25+07:00",
-    "at_wib": "2027-01-03T00:48:44+07:00",
+    "started_at": "2027-01-03T01:45:25+07:00",
+    "at_wib": "2027-01-03T01:48:56+07:00",
     "trigger": "schedule",
-    "slot_wib": "01:00",
+    "slot_wib": "02:00",
     "mode": "live_rss",
     "result": "prepared_for_github_verification",
-    "added": 0,
-    "removed_expired": 1,
+    "added": 1,
+    "removed_expired": 0,
     "removed_superseded": 0,
     "removed_non_news": 0,
     "retained": 34,
-    "total_items": 34,
+    "total_items": 35,
     "categories": {
       "P1": 1,
       "P2": 32,
-      "P4": 1
+      "P4": 2
     },
     "added_categories": {
       "P1": 0,
       "P2": 0,
-      "P4": 0
+      "P4": 1
     },
     "coverage_complete": false,
-    "editorial_outcome": "INSUFFICIENT_COVERAGE",
+    "editorial_outcome": "NEWS_ADDED",
     "curation_audit": {
       "SRC-004": {
         "status": "partial",
@@ -36,23 +36,23 @@
         "duplicate": null,
         "rejected": 1,
         "deferred_unverified": null,
-        "reason": "Buletin resmi berakhir 00.40 WIB; endpoint alternatif tidak terbuka dan cakupan pembaruan belum lengkap.",
+        "reason": "Halaman Jawa Timur terbuka; buletin terindeks berakhir 00.40 WIB, dan endpoint alternatif tidak terbuka.",
         "examples": [
           "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/35",
-          "https://stamet-tolitoli.bmkg.go.id/cuaca/peringatan-dini/detail?wilayah=CJT",
-          "https://www.bmkg.go.id/alerts/nowcast/id"
+          "https://www.bmkg.go.id/alerts/nowcast/id",
+          "https://www.bmkg.go.id/"
         ]
       },
       "SRC-001": {
         "status": "complete",
-        "discovered": null,
+        "discovered": 1,
         "original_opened": 1,
-        "eligible": 0,
-        "added": 0,
+        "eligible": 1,
+        "added": 1,
         "duplicate": null,
         "rejected": null,
         "deferred_unverified": null,
-        "reason": "Data Surabaya 3 Januari lengkap; persiapan 01.00, rilis baru pada slot 02.00.",
+        "reason": "Feed Kemenag memuat tanggal Masehi, Hijriah, dan enam waktu Surabaya untuk 3 Januari.",
         "examples": [
           "https://raw.githubusercontent.com/xilverkamui/rss-prayer-times/main/output/prayer_times_surabaya.xml"
         ]
@@ -60,13 +60,13 @@
       "SRC-002": {
         "status": "partial",
         "discovered": null,
-        "original_opened": 2,
+        "original_opened": 3,
         "eligible": 0,
         "added": 0,
         "duplicate": null,
-        "rejected": null,
-        "deferred_unverified": 2,
-        "reason": "Dua indeks belum mencakup 24 jam; jam terbit dua artikel asli tidak terlihat.",
+        "rejected": 2,
+        "deferred_unverified": 1,
+        "reason": "Dua indeks belum mencakup 24 jam; dugaan penyalahgunaan data belum dikonfirmasi sumber primer atau independen.",
         "examples": [
           "https://www.suarasurabaya.net/kelanakota/",
           "https://www.suarasurabaya.net/kelanakota/page/2/",
@@ -80,10 +80,10 @@
         "original_opened": 1,
         "eligible": 0,
         "added": 0,
-        "duplicate": 2,
+        "duplicate": null,
         "rejected": null,
         "deferred_unverified": 1,
-        "reason": "Indeks berwaktu relatif; artikel KAI hanya menampilkan judul, tanpa jam atau prosedur pengambilan.",
+        "reason": "Dua indeks memakai waktu relatif; ekstraksi artikel KAI menampilkan judul dan navigasi.",
         "examples": [
           "https://www.detik.com/jatim/berita/indeks",
           "https://www.detik.com/jatim/berita/indeks?page=2",
@@ -93,44 +93,46 @@
       "local_discovery": {
         "status": "partial",
         "discovered": null,
-        "original_opened": 0,
+        "original_opened": 1,
         "eligible": 0,
         "added": 0,
         "duplicate": null,
         "rejected": null,
-        "deferred_unverified": null,
-        "reason": "Pencarian lintas topik didominasi laporan lama; cakupan area dan topik masih parsial.",
+        "deferred_unverified": 1,
+        "reason": "Artikel jadwal kereta terbaca; sumber di luar registry belum dikonfirmasi secara independen.",
         "examples": [
-          "https://www.surabaya.go.id/id/berita/26111/bpbd-surabaya-minta-warga-waspada-cuaca-ekstrem-hingga-4-januari-2027"
-        ]
-      },
-      "SRC-008": {
-        "status": "partial",
-        "discovered": null,
-        "original_opened": 0,
-        "eligible": 0,
-        "added": 0,
-        "duplicate": 2,
-        "rejected": null,
-        "deferred_unverified": null,
-        "reason": "Indeks tanpa jam absolut; Snapchat dan Sony duplikat, panduan roaming belum dibuka.",
-        "examples": [
-          "https://inet.detik.com/indeks"
+          "https://news.detik.com/berita/d-8823651/13-ka-tambahan-beroperasi-lebih-lama-demi-tampung-arus-balik-tahun-baru"
         ]
       },
       "SRC-012": {
         "status": "partial",
         "discovered": null,
-        "original_opened": 1,
+        "original_opened": 0,
         "eligible": 0,
         "added": 0,
         "duplicate": null,
-        "rejected": 1,
+        "rejected": null,
         "deferred_unverified": 1,
-        "reason": "Indeks berwaktu relatif; halaman MRT-LRT tidak terbuka. Artikel film bukan pilar ekonomi.",
+        "reason": "Indeks memakai waktu relatif; halaman asli MRT/LRT tidak dapat dibuka.",
         "examples": [
           "https://www.cnbcindonesia.com/indeks",
           "https://www.cnbcindonesia.com/news/20270102125015-4-799185/pencari-kerja-bisa-naik-mrt-lrt-gratis-ini-caranya"
+        ]
+      },
+      "SRC-008": {
+        "status": "partial",
+        "discovered": null,
+        "original_opened": 2,
+        "eligible": 0,
+        "added": 0,
+        "duplicate": 2,
+        "rejected": null,
+        "deferred_unverified": 1,
+        "reason": "Dua indeks memakai waktu relatif; ekstraksi panduan roaming tidak menampilkan isi atau jam terbit.",
+        "examples": [
+          "https://inet.detik.com/indeks",
+          "https://inet.detik.com/indeks?page=2",
+          "https://inet.detik.com/tips-dan-trik/d-8823869/cara-mengaktifkan-roaming-data-di-hp-sebelum-ke-luar-negeri"
         ]
       },
       "SRC-013": {
@@ -142,7 +144,7 @@
         "duplicate": 1,
         "rejected": null,
         "deferred_unverified": null,
-        "reason": "Kanal berwaktu relatif; imbauan BSSN duplikat, cakupan 24 jam tidak terverifikasi.",
+        "reason": "Kanal memakai waktu relatif; artikel BSSN sudah tercatat dan jendela 24 jam belum tercakup.",
         "examples": [
           "https://www.cnbcindonesia.com/tech"
         ]
@@ -160,7 +162,7 @@
         "last_complete_successful_poll_at": "2027-01-02T20:48:34+07:00"
       },
       "SRC-001": {
-        "last_complete_successful_poll_at": "2027-01-03T00:48:44+07:00"
+        "last_complete_successful_poll_at": "2027-01-03T01:48:56+07:00"
       },
       "SRC-003": {
         "last_complete_successful_poll_at": "2027-01-02T19:48:32+07:00"
@@ -168,33 +170,33 @@
     },
     "source_streaks": {
       "SRC-004": {
-        "count": 4,
+        "count": 5,
         "since_slot": "2027-01-02T22:00:00+07:00"
       },
       "SRC-002": {
-        "count": 5,
+        "count": 6,
         "since_slot": "2027-01-02T21:00:00+07:00",
         "latest_index_time": "2027-01-02T21:40:00+07:00",
-        "unchanged_runs": 1
+        "unchanged_runs": 2
       },
       "SRC-009": {
-        "count": 2,
+        "count": 3,
         "since_slot": "2027-01-03T00:00:00+07:00"
       },
       "local_discovery": {
-        "count": 2,
+        "count": 3,
         "since_slot": "2027-01-03T00:00:00+07:00"
       },
       "SRC-012": {
-        "count": 1,
+        "count": 2,
         "since_slot": "2027-01-03T01:00:00+07:00"
       },
       "SRC-013": {
-        "count": 12,
+        "count": 13,
         "since_slot": "2027-01-02T14:00:00+07:00"
       },
       "SRC-008": {
-        "count": 10,
+        "count": 11,
         "since_slot": "2027-01-02T16:00:00+07:00"
       },
       "SRC-003": {
@@ -225,28 +227,34 @@
         "title": "Barang tertinggal di KAI Surabaya",
         "url": "https://www.detik.com/jatim/berita/d-8824197/hp-hingga-tumbler-518-barang-rp-112-juta-tertinggal-di-kai-surabaya",
         "age_hours": null,
-        "reason": "Ekstraksi artikel asli hanya menampilkan judul, tanpa jam terbit atau prosedur pengambilan."
+        "reason": "Halaman asli menampilkan judul dan navigasi; jam terbit dan prosedur pengambilan tidak terlihat."
       },
       {
         "title": "Penyidikan dugaan penyalahgunaan data wali murid",
         "url": "https://www.suarasurabaya.net/kelanakota/2027/kronologi-oknum-guru-di-surabaya-gunakan-data-wali-murid-untuk-pinjol-kerugian-capai-rp2-miliar/",
-        "age_hours": null,
-        "reason": "Isi artikel memuat keterangan polisi, tetapi jam yang terlihat milik artikel terkait."
-      },
-      {
-        "title": "Mobil terbalik di depan Stasiun Gubeng",
-        "url": "https://www.suarasurabaya.net/kelanakota/2027/mobil-diduga-bawa-rokok-ilegal-diamankan-usai-kejar-kejaran-hingga-terbalik-di-surabaya/",
-        "age_hours": null,
-        "reason": "Artikel mengutip polisi; jam terbit dan dampak lalu lintas tidak terlihat."
+        "age_hours": 10.8,
+        "reason": "Judul dan jam 15.00 terbaca; klaim sensitif belum dikonfirmasi sumber primer atau independen."
       },
       {
         "title": "Akses MRT-LRT bagi pencari kerja",
         "url": "https://www.cnbcindonesia.com/news/20270102125015-4-799185/pencari-kerja-bisa-naik-mrt-lrt-gratis-ini-caranya",
         "age_hours": null,
-        "reason": "Artikel asli tidak dapat dibuka; jam terbit dan persyaratan layanan tidak dapat dibaca."
+        "reason": "Halaman asli tidak dapat diakses; jam terbit dan persyaratan tidak terbaca."
+      },
+      {
+        "title": "Panduan aktivasi roaming data",
+        "url": "https://inet.detik.com/tips-dan-trik/d-8823869/cara-mengaktifkan-roaming-data-di-hp-sebelum-ke-luar-negeri",
+        "age_hours": null,
+        "reason": "Ekstraksi halaman asli hanya menampilkan navigasi; isi dan waktu terbit tidak terbaca."
+      },
+      {
+        "title": "Perpanjangan kereta tambahan menuju Surabaya",
+        "url": "https://news.detik.com/berita/d-8823651/13-ka-tambahan-beroperasi-lebih-lama-demi-tampung-arus-balik-tahun-baru",
+        "age_hours": 20.3,
+        "reason": "Artikel detikNews memuat jam dan jadwal; sumber di luar registry belum dikonfirmasi secara independen."
       }
     ],
-    "note": "Tiga putaran. Jadwal Surabaya 3 Januari (25 Rajab 1448 H) lengkap; persiapan saja hingga slot 02.00."
+    "note": "Tiga putaran riset; cakupan sumber berita parsial. Jadwal sholat diverifikasi dari feed sumber."
   },
   "recent_delivery_metadata": [
     {
@@ -859,6 +867,25 @@
           "role": "lead",
           "url": "https://www.cnbcindonesia.com/news/20270102173155-4-799222/pemerintah-bahas-kelanjutan-bsu-2027-ini-bocoran-airlangga",
           "source_time_wib": "2027-01-02T21:38:00+07:00"
+        }
+      ]
+    },
+    {
+      "source_id": "SRC-001",
+      "category": "P4",
+      "guid": "jadwal-sholat-surabaya-2027-01-03",
+      "event_key": "prayer-surabaya-2027-01-03",
+      "canonical_url": "https://github.com/xilverkamui/rss-prayer-times#2027-01-03",
+      "source_time": "2027-01-02T05:49:06+07:00",
+      "added_at": "2027-01-03T01:48:56+07:00",
+      "status": "in_feed",
+      "expires_at": "2027-01-04T00:00:00+07:00",
+      "sources": [
+        {
+          "name": "Kemenag melalui RSS Prayer Times Surabaya",
+          "role": "lead",
+          "url": "https://github.com/xilverkamui/rss-prayer-times#2027-01-03",
+          "source_time_wib": "2027-01-02T05:49:06+07:00"
         }
       ]
     }
