@@ -32,9 +32,9 @@
     },
     {
       "id": "SRC-005",
-      "status": "unavailable",
-      "last_checked_wib": "2027-01-01T20:15:33+07:00",
-      "note": "Situs tidak dapat diakses melalui pembaca web; pencarian tidak menemukan pengumuman segar yang dapat dibuka.",
+      "status": "limited",
+      "last_checked_wib": "2027-01-02T08:14:54+07:00",
+      "note": "Beranda resmi tanpa www terbuka, tetapi pengumuman yang terlihat bertanggal Desember; tidak ada pengumuman terkini yang terverifikasi.",
       "origin": "Newsroom_current_run"
     },
     {

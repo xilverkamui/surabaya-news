@@ -5,18 +5,8 @@
     <link>https://github.com/xilverkamui/surabaya-news</link>
     <description>Berita riil terkurasi Surabaya Raya, layanan publik, dan teknologi nasional.</description>
     <language>id-ID</language>
-    <lastBuildDate>Fri, 01 Jan 2027 21:16:43 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 01:14:54 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/xilverkamui/surabaya-news/main/output/feed.xml" rel="self" type="application/rss+xml"/>
-    <item>
-      <title>Insight AI: cek ulang jadwal kapal Surabaya–Makassar</title>
-      <link>https://github.com/xilverkamui/surabaya-news#insight-ai</link>
-      <guid isPermaLink="false">urn:surabaya-news:insight:2027-01-02:04</guid>
-      <pubDate>Fri, 01 Jan 2027 21:16:43 +0000</pubDate>
-      <category>P4</category>
-      <description>Sebelum berangkat ke pelabuhan, cek ulang jadwal KM Tidar di kanal resmi PELNI. Berita di feed ini mencatat rencana keberangkatan dari Surabaya pukul 05.00 WIB, tetapi jadwal bisa berubah.
-
-Dibuat otomatis oleh AI dari berita di kanal ini. Cek informasi resmi sebelum mengambil keputusan.</description>
-    </item>
     <item>
       <title>Jadwal Sholat Surabaya, Sabtu 2 Januari 2027</title>
       <link>https://github.com/xilverkamui/rss-prayer-times#2027-01-02</link>
@@ -343,39 +333,6 @@ https://www.suarasurabaya.net/kelanakota/2026/bmkg-update-gempa-trenggalek-magni
 Sumber: detikJatim
 Waktu sumber: 31 Desember 2026, 08.15 WIB
 https://www.detik.com/jatim/hukum-dan-kriminal/d-8820923/siasat-guru-sd-surabaya-pakai-data-wali-murid-untuk-pinjol-hingga-rp-2-m</description>
-    </item>
-    <item>
-      <title>Wisata Perahu Kalimas siapkan enam atraksi cahaya untuk malam tahun baru</title>
-      <link>https://www.detik.com/jatim/wisata/d-8820852/wisata-kalimas-surabaya-disulap-jadi-city-of-light-di-malam-tahun-baru</link>
-      <guid isPermaLink="false">urn:surabaya-news:detikjatim:8820852</guid>
-      <pubDate>Thu, 31 Dec 2026 07:49:36 +0700</pubDate>
-      <category>P2</category>
-      <description>Pemkot Surabaya berencana memperkenalkan hasil revitalisasi Wisata Perahu Kalimas malam ini. Enam atraksi pencahayaan baru disiapkan di koridor sungai, antara lain di Jembatan Gubeng, Taman Ekspresi dan Jembatan Undaan. Wahana jetski belum dibuka karena masih menunggu perizinan.
-Sumber: detikJatim
-Waktu sumber: 31 Desember 2026, 06.28 WIB
-https://www.detik.com/jatim/wisata/d-8820852/wisata-kalimas-surabaya-disulap-jadi-city-of-light-di-malam-tahun-baru</description>
-    </item>
-    <item>
-      <title>Gangguan air Patra Raya Gresik: warga keluarkan biaya tambahan</title>
-      <link>https://www.detik.com/jatim/berita/d-8820854/warga-patra-raya-gresik-terbebani-biaya-beli-air-gegara-pdam-mampet</link>
-      <guid isPermaLink="false">urn:surabaya-news:detikjatim:8820854</guid>
-      <pubDate>Thu, 31 Dec 2026 07:49:36 +0700</pubDate>
-      <category>P2</category>
-      <description>Warga Perumahan Patra Raya di Ngabetan, Cerme, Gresik, dilaporkan masih kesulitan air setelah gangguan hampir sebulan. Ketua DPRD menyebut bantuan tangki belum menjangkau semua rumah dan dua tong air dijual sekitar Rp50–55 ribu. Perumda Giri Tirta menyatakan solusi jangka panjang membutuhkan reservoir.
-Sumber: detikJatim
-Waktu sumber: 31 Desember 2026, 06.45 WIB
-https://www.detik.com/jatim/berita/d-8820854/warga-patra-raya-gresik-terbebani-biaya-beli-air-gegara-pdam-mampet</description>
-    </item>
-    <item>
-      <title>Pemerintah bantah ekspor ulang chip AI Nvidia ke China</title>
-      <link>https://inet.detik.com/business/d-8820886/indonesia-bantah-ekspor-ulang-chip-nvidia-ke-china-ini-penjelasannya</link>
-      <guid isPermaLink="false">urn:surabaya-news:detikinet:8820886</guid>
-      <pubDate>Thu, 31 Dec 2026 07:49:36 +0700</pubDate>
-      <category>P2</category>
-      <description>Menko Perekonomian Airlangga Hartarto menyatakan chip Nvidia yang diimpor Indonesia digunakan untuk kebutuhan pusat data domestik, bukan dijual kembali ke negara lain. Pemerintah juga menyiapkan aturan tata kelola perangkat komputasi berkinerja tinggi di pusat data, di tengah pengetatan pengawasan ekspor chip oleh AS.
-Sumber: detikINET
-Waktu sumber: 31 Desember 2026, 07.15 WIB
-https://inet.detik.com/business/d-8820886/indonesia-bantah-ekspor-ulang-chip-nvidia-ke-china-ini-penjelasannya</description>
     </item>
   </channel>
 </rss>

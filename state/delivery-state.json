@@ -2,22 +2,22 @@
   "schema_version": 1,
   "mode": "live_rss",
   "last_run": {
-    "started_at": "2027-01-02T07:12:17+07:00",
-    "at_wib": "2027-01-02T07:15:51+07:00",
+    "started_at": "2027-01-02T08:12:17+07:00",
+    "at_wib": "2027-01-02T08:14:54+07:00",
     "trigger": "schedule",
-    "slot_wib": "07:00",
+    "slot_wib": "08:00",
     "mode": "live_rss",
     "result": "prepared_for_github_verification",
     "added": 0,
-    "removed_expired": 0,
+    "removed_expired": 4,
     "removed_superseded": 0,
     "removed_non_news": 0,
-    "retained": 33,
-    "total_items": 33,
+    "retained": 29,
+    "total_items": 29,
     "categories": {
       "P1": 1,
-      "P2": 30,
-      "P4": 2
+      "P2": 27,
+      "P4": 1
     },
     "added_categories": {
       "P1": 0,
@@ -44,7 +44,7 @@
       },
       "SRC-002": {
         "status": "partial",
-        "reason": "Indeks berhenti 21.57 WIB; artikel arus balik di luar jendela; belum ada perkembangan Benowo yang terverifikasi.",
+        "reason": "Indeks terakhir 21.57 WIB; kandidat arus balik tidak lolos jendela; Benowo sudah tercakup.",
         "discovered": null,
         "original_opened": 1,
         "eligible": 0,
@@ -57,9 +57,24 @@
           "https://www.suarasurabaya.net/kelanakota/2027/korlantas-polri-prediksi-puncak-arus-balik-libur-tahun-baru-terjadi-minggu-besok/"
         ]
       },
+      "SRC-003": {
+        "status": "partial",
+        "reason": "Pemutakhiran per jam 07.00 WIB terbaca; kolom tanggal dan data untuk periode slot belum dapat dicocokkan.",
+        "discovered": 1,
+        "original_opened": 0,
+        "eligible": 0,
+        "added": 0,
+        "duplicate": null,
+        "rejected": null,
+        "deferred_unverified": 1,
+        "examples": [
+          "https://www.bmkg.go.id/cuaca/prakiraan-cuaca/35.78",
+          "https://www.bmkg.go.id/cuaca/prakiraan-cuaca/35.78.23.1001"
+        ]
+      },
       "SRC-006": {
         "status": "partial",
-        "reason": "Indeks BPBD usang dan Pemkot kosong; Pusdalops tanpa daftar baru; imbauan 28 Desember di luar jendela.",
+        "reason": "Beranda usang, indeks Pemkot kosong, Pusdalops tanpa daftar baru; imbauan 28 Desember di luar jendela.",
         "discovered": null,
         "original_opened": 1,
         "eligible": 0,
@@ -69,13 +84,28 @@
         "deferred_unverified": null,
         "examples": [
           "https://bpbd.surabaya.go.id/",
-          "https://bpbd.surabaya.go.id/view/pusdalops",
+          "https://www.surabaya.go.id/id/berita",
           "https://www.surabaya.go.id/id/berita/26111/bpbd-surabaya-minta-warga-waspada-cuaca-ekstrem-hingga-4-januari-2027"
+        ]
+      },
+      "SRC-005": {
+        "status": "partial",
+        "reason": "URL www tidak terbuka; beranda resmi tanpa www menampilkan daftar Desember, bukan pengumuman segar.",
+        "discovered": null,
+        "original_opened": 0,
+        "eligible": 0,
+        "added": 0,
+        "duplicate": null,
+        "rejected": null,
+        "deferred_unverified": null,
+        "examples": [
+          "https://www.pdam-sby.go.id/",
+          "https://pdam-sby.go.id/"
         ]
       },
       "SRC-009": {
         "status": "partial",
-        "reason": "Indeks berwaktu relatif; Driyorejo di luar jendela P2 dan status aktif pagi ini belum terverifikasi.",
+        "reason": "Indeks memakai waktu relatif; Driyorejo di luar jendela P2 dan status pagi ini belum terverifikasi.",
         "discovered": null,
         "original_opened": 1,
         "eligible": 0,
@@ -90,44 +120,70 @@
       },
       "SRC-008": {
         "status": "partial",
-        "reason": "Indeks tanpa jam; Akamai duplikat, tiga kandidat lain belum terverifikasi waktu terbitnya.",
+        "reason": "Indeks dan pencarian belum menghasilkan kandidat dalam jendela yang dapat diverifikasi pada halaman asli.",
         "discovered": null,
-        "original_opened": 4,
+        "original_opened": 0,
         "eligible": 0,
         "added": 0,
-        "duplicate": 1,
+        "duplicate": null,
         "rejected": null,
-        "deferred_unverified": 3,
+        "deferred_unverified": null,
         "examples": [
-          "https://inet.detik.com/indeks",
-          "https://inet.detik.com/business/d-8823566/apa-admin-erafone-pernah-minta-transfer-ke-rekening-pribadi-lewat-whatsapp"
+          "https://inet.detik.com/indeks"
+        ]
+      },
+      "SRC-012": {
+        "status": "partial",
+        "reason": "Indeks tersedia; sampel beranda bukan ekonomi praktis segar. Diagnostik belum konklusif.",
+        "discovered": null,
+        "original_opened": 1,
+        "eligible": 0,
+        "added": 0,
+        "duplicate": null,
+        "rejected": null,
+        "deferred_unverified": null,
+        "examples": [
+          "https://www.cnbcindonesia.com/",
+          "https://www.cnbcindonesia.com/indeks",
+          "https://www.cnbcindonesia.com/tech/20270101205049-37-799128/jualan-hp-makin-susah-pedagang-itc-sebut-stok-kosong-di-mana-mana"
+        ]
+      },
+      "SRC-013": {
+        "status": "partial",
+        "reason": "Kanal dan artikel asli terbuka; waktu WIB dan kelengkapan sampel belum terverifikasi. Diagnostik saja.",
+        "discovered": null,
+        "original_opened": 1,
+        "eligible": 0,
+        "added": 0,
+        "duplicate": null,
+        "rejected": null,
+        "deferred_unverified": null,
+        "examples": [
+          "https://www.cnbcindonesia.com/tech",
+          "https://www.cnbcindonesia.com/tech/20270102064735-37-799134/uang-nasabah-terancam-bank-pusing-dunia-cemas"
         ]
       },
       "local_discovery": {
         "status": "partial",
-        "reason": "Temuan resmi membahas kejadian lama; status dampak lokal terkini belum terkonfirmasi.",
+        "reason": "Sumber resmi yang dibuka di luar jendela; aktivitas banjir dan gangguan pagi ini belum terkonfirmasi.",
         "discovered": null,
-        "original_opened": 2,
+        "original_opened": 1,
         "eligible": 0,
         "added": 0,
         "duplicate": null,
-        "rejected": 2,
+        "rejected": 1,
         "deferred_unverified": null,
         "examples": [
-          "https://www.bnpb.go.id/berita/perkembangan-situasi-dan-penanganan-bencana-di-tanah-air-1-januari-2027",
+          "https://tribratanews.jatim.polri.go.id/jelang-nataru-2026-2027-satlantas-sidoarjo-perketat-penyekatan-dan-batasi-truk-besar",
           "https://www.surabaya.go.id/id/berita/26111/bpbd-surabaya-minta-warga-waspada-cuaca-ekstrem-hingga-4-januari-2027"
         ]
       }
     },
     "not_checked": [
       "SRC-001",
-      "SRC-003",
-      "SRC-005",
       "SRC-007",
       "SRC-010",
-      "SRC-011",
-      "SRC-012",
-      "SRC-013"
+      "SRC-011"
     ],
     "source_checkpoints": {
       "SRC-004": {
@@ -141,13 +197,13 @@
       "multi_source_items": 0,
       "single_source_items": 0,
       "ugc_details_used": 0,
-      "skipped_for_budget": null
+      "skipped_for_budget": 0
     },
     "ai_insight": {
       "status": "skipped",
-      "reason": "Bukan slot Insight AI."
+      "reason": "Tidak ada dasar lokal baru yang terverifikasi masih berlaku hingga 10.00 WIB."
     },
-    "note": "Jadwal sholat hari ini sudah ada. Tiga putaran riset selesai; feed dan checkpoint parsial tetap."
+    "note": "Jadwal sholat hari ini sudah ada. Prakiraan ditahan karena periode slot belum terverifikasi. Checkpoint tetap."
   },
   "recent_delivery_metadata": [
     {
@@ -206,7 +262,8 @@
       "source_time": "2026-12-31T06:28:00+07:00",
       "canonical_url": "https://www.detik.com/jatim/wisata/d-8820852/wisata-kalimas-surabaya-disulap-jadi-city-of-light-di-malam-tahun-baru",
       "added_at": "2026-12-31T07:49:36+07:00",
-      "status": "in_feed"
+      "status": "removed",
+      "removed_at": "2027-01-02T08:14:54+07:00"
     },
     {
       "guid": "urn:surabaya-news:detikjatim:8820854",
@@ -216,7 +273,8 @@
       "source_time": "2026-12-31T06:45:00+07:00",
       "canonical_url": "https://www.detik.com/jatim/berita/d-8820854/warga-patra-raya-gresik-terbebani-biaya-beli-air-gegara-pdam-mampet",
       "added_at": "2026-12-31T07:49:36+07:00",
-      "status": "in_feed"
+      "status": "removed",
+      "removed_at": "2027-01-02T08:14:54+07:00"
     },
     {
       "guid": "urn:surabaya-news:detikinet:8820886",
@@ -226,7 +284,8 @@
       "source_time": "2026-12-31T07:15:00+07:00",
       "canonical_url": "https://inet.detik.com/business/d-8820886/indonesia-bantah-ekspor-ulang-chip-nvidia-ke-china-ini-penjelasannya",
       "added_at": "2026-12-31T07:49:36+07:00",
-      "status": "in_feed"
+      "status": "removed",
+      "removed_at": "2027-01-02T08:14:54+07:00"
     },
     {
       "source_id": "SRC-009",
@@ -628,8 +687,9 @@
       "canonical_url": "https://github.com/xilverkamui/surabaya-news#insight-ai",
       "added_at": "2027-01-02T04:16:43+07:00",
       "expires_at": "2027-01-02T08:00:00+07:00",
-      "status": "in_feed",
-      "sources": []
+      "status": "removed",
+      "sources": [],
+      "removed_at": "2027-01-02T08:14:54+07:00"
     }
   ]
 }
