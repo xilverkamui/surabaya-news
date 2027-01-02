@@ -5,18 +5,18 @@
     <link>https://github.com/xilverkamui/surabaya-news</link>
     <description>Berita riil terkurasi Surabaya Raya, layanan publik, dan teknologi nasional.</description>
     <language>id-ID</language>
-    <lastBuildDate>Sat, 02 Jan 2027 14:49:28 +0700</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 17:48:56 +0700</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/xilverkamui/surabaya-news/main/output/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
-      <title>BMKG: Hujan lebat berpotensi meluas ke Benowo dan Pakal hingga 17.30 WIB</title>
-      <link>https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/35</link>
-      <guid isPermaLink="false">urn:surabaya-news:bmkg:nowcast:35:2027-01-02T14:00+07:00</guid>
-      <pubDate>Sat, 02 Jan 2027 14:49:28 +0700</pubDate>
-      <category>P1</category>
-      <description>BMKG memperingatkan potensi hujan sedang hingga lebat disertai petir dan angin kencang. Peringatan mencakup sejumlah kecamatan di Mojokerto dan dapat meluas ke Benowo dan Pakal di Surabaya, Tarik dan Prambon di Sidoarjo, serta Manyar dan Kebomas di Gresik. Kondisi diperkirakan dapat bertahan hingga 17.30 WIB.
+      <title>Rombongan umrah dari Juanda tertahan saat transit di Brunei</title>
+      <link>https://www.suarasurabaya.net/kelanakota/2027/jemaah-umrah-amphuri-jatim-tertahan-usai-transit-di-brunei-diduga-imbas-konflik-timur-tengah/</link>
+      <guid isPermaLink="false">urn:surabaya-news:ss:2027-01-02:juanda-umrah-transit-brunei</guid>
+      <pubDate>Sat, 02 Jan 2027 17:48:56 +0700</pubDate>
+      <category>P2</category>
+      <description>Rombongan jemaah umrah yang berangkat dari Bandara Juanda pada Sabtu pagi tertahan saat transit di Brunei dalam perjalanan menuju Jeddah. AMPHURI Jawa Timur menyatakan masih berkoordinasi dengan Royal Brunei Airlines dan akan menyampaikan kondisi jemaah kepada Kementerian Haji dan Umrah.
 
-Sumber: BMKG Jawa Timur
-Waktu sumber: 2 Januari 2027, 14.00 WIB</description>
+Sumber: Suara Surabaya
+Waktu sumber: 2 Januari 2027, 13.33 WIB</description>
     </item>
     <item>
       <title>Erafone: Jangan transfer ke rekening pribadi atas permintaan lewat WhatsApp</title>

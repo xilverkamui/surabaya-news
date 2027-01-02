@@ -2,77 +2,63 @@
   "schema_version": 1,
   "mode": "live_rss",
   "last_run": {
-    "started_at": "2027-01-02T16:45:25+07:00",
-    "at_wib": "2027-01-02T16:48:38+07:00",
+    "started_at": "2027-01-02T17:45:25+07:00",
+    "at_wib": "2027-01-02T17:48:56+07:00",
     "trigger": "schedule",
-    "slot_wib": "17:00",
+    "slot_wib": "18:00",
     "mode": "live_rss",
     "result": "prepared_for_github_verification",
-    "added": 0,
-    "removed_expired": 0,
+    "added": 1,
+    "removed_expired": 1,
     "removed_superseded": 0,
     "removed_non_news": 0,
-    "retained": 32,
+    "retained": 31,
     "total_items": 32,
     "categories": {
-      "P1": 2,
-      "P2": 29,
+      "P1": 1,
+      "P2": 30,
       "P4": 1
     },
     "added_categories": {
       "P1": 0,
-      "P2": 0,
+      "P2": 1,
       "P4": 0
     },
     "coverage_complete": false,
-    "editorial_outcome": "INSUFFICIENT_COVERAGE",
+    "editorial_outcome": "NEWS_ADDED",
     "curation_audit": {
       "SRC-004": {
         "status": "partial",
         "discovered": 1,
-        "original_opened": 1,
+        "original_opened": 2,
         "eligible": 0,
         "added": 0,
-        "duplicate": 1,
+        "duplicate": null,
         "rejected": null,
-        "deferred_unverified": null,
-        "reason": "Laman resmi menampilkan masa berlaku 17.30 WIB, sama dengan RSS; waktu rilis tidak terlihat.",
+        "deferred_unverified": 1,
+        "reason": "Jam rilis pembaruan dan wilayah terbaca; batas akhir tidak terlihat. Laman cadangan resmi tidak dapat diakses.",
         "examples": [
-          "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/35"
+          "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/35",
+          "https://www.bmkg.go.id/alerts/nowcast/id"
         ]
       },
       "SRC-002": {
         "status": "partial",
         "discovered": null,
-        "original_opened": 6,
-        "eligible": 0,
-        "added": 0,
-        "duplicate": 2,
-        "rejected": 1,
-        "deferred_unverified": 4,
-        "reason": "Dua indeks bertanggal; artikel arus balik kedaluwarsa, dan ekstraksi sejumlah halaman kandidat tidak menunjukkan isi.",
+        "original_opened": 3,
+        "eligible": 1,
+        "added": 1,
+        "duplicate": 1,
+        "rejected": null,
+        "deferred_unverified": 1,
+        "reason": "Umrah terbit; dampak lalu lintas Gubeng tidak terlihat; kasus pinjol sudah tercakup dalam metadata.",
         "examples": [
           "https://www.suarasurabaya.net/kelanakota/",
-          "https://www.suarasurabaya.net/kelanakota/page/2/",
-          "https://www.suarasurabaya.net/kelanakota/2027/korlantas-polri-prediksi-puncak-arus-balik-libur-tahun-baru-terjadi-minggu-besok/"
+          "https://www.suarasurabaya.net/kelanakota/2027/jemaah-umrah-amphuri-jatim-tertahan-usai-transit-di-brunei-diduga-imbas-konflik-timur-tengah/",
+          "https://www.suarasurabaya.net/kelanakota/2027/mobil-diduga-bawa-rokok-ilegal-diamankan-usai-kejar-kejaran-hingga-terbalik-di-surabaya/"
         ]
       },
       "SRC-009": {
-        "status": "partial",
-        "discovered": null,
-        "original_opened": 2,
-        "eligible": 0,
-        "added": 0,
-        "duplicate": 1,
-        "rejected": null,
-        "deferred_unverified": 2,
-        "reason": "Indeks memakai waktu relatif; detail panduan CCTV dan hasil olah TKP tidak tampil.",
-        "examples": [
-          "https://www.detik.com/jatim/berita/indeks",
-          "https://www.detik.com/jatim/berita/d-8824001/tips-dan-cara-cek-cctv-jalan-tol-online-untuk-arus-balik-tahun-baru-2027"
-        ]
-      },
-      "local_discovery": {
         "status": "partial",
         "discovered": null,
         "original_opened": 0,
@@ -81,9 +67,23 @@
         "duplicate": null,
         "rejected": null,
         "deferred_unverified": null,
-        "reason": "Pencarian mobilitas, keselamatan, utilitas dan layanan tidak menghasilkan petunjuk perkembangan lokal baru.",
+        "reason": "Indeks berusia relatif; fallback tidak memberi artikel asli lokal yang dapat diperiksa dalam tiga putaran.",
         "examples": [
-          "https://www.surabaya.go.id/id/berita/26111/bpbd-surabaya-minta-warga-waspada-cuaca-ekstrem-hingga-4-januari-2027"
+          "https://www.detik.com/jatim/berita/indeks"
+        ]
+      },
+      "local_discovery": {
+        "status": "partial",
+        "discovered": null,
+        "original_opened": 2,
+        "eligible": 0,
+        "added": 0,
+        "duplicate": null,
+        "rejected": null,
+        "deferred_unverified": 1,
+        "reason": "Dua artikel memuat rute tambahan KAI, tetapi keduanya memakai keterangan KAI yang sama.",
+        "examples": [
+          "https://jatim.antaranews.com/rilis-pers/5946987/antisipasi-arus-balik-tahun-baru-kai-perpanjang-operasional-28-perjalanan-ka-tambahan-hingga-5-januari-2027"
         ]
       },
       "SRC-012": {
@@ -95,23 +95,24 @@
         "duplicate": null,
         "rejected": null,
         "deferred_unverified": null,
-        "reason": "Indeks terbaca; fallback memunculkan riset emas dan tarif Jakarta, bukan pembaruan ekonomi yang layak.",
+        "reason": "Indeks berusia relatif; hasil pencarian menampilkan laporan BBM kemarin tanpa perubahan harga.",
         "examples": [
           "https://www.cnbcindonesia.com/indeks"
         ]
       },
       "SRC-013": {
         "status": "partial",
-        "discovered": null,
+        "discovered": 1,
         "original_opened": 0,
         "eligible": 0,
         "added": 0,
         "duplicate": null,
         "rejected": null,
         "deferred_unverified": 1,
-        "reason": "Judul keamanan Google terlihat di kanal; halaman asli tidak dibuka sebelum batas putaran.",
+        "reason": "Judul Google terlihat di kanal; akses artikel asli dari antrean gagal.",
         "examples": [
-          "https://www.cnbcindonesia.com/tech"
+          "https://www.cnbcindonesia.com/tech",
+          "https://www.cnbcindonesia.com/tech/20270102134333-37-799192/hacker-serang-google-dunia-di-ambang-kiamat-internet"
         ]
       },
       "SRC-008": {
@@ -123,7 +124,7 @@
         "duplicate": null,
         "rejected": null,
         "deferred_unverified": null,
-        "reason": "Indeks terbuka; fallback tidak menghasilkan artikel teknologi praktis yang bisa diperiksa dalam putaran tersisa.",
+        "reason": "Indeks terbaca; fallback tidak memberi artikel teknologi praktis yang bisa diverifikasi dalam tiga putaran.",
         "examples": [
           "https://inet.detik.com/indeks"
         ]
@@ -147,33 +148,33 @@
     },
     "source_streaks": {
       "SRC-004": {
-        "count": 0,
-        "since_slot": null
+        "count": 1,
+        "since_slot": "2027-01-02T18:00:00+07:00"
       },
       "SRC-002": {
         "count": 0,
         "since_slot": null,
-        "latest_index_time": "2027-01-02T16:20:00+07:00",
+        "latest_index_time": "2027-01-02T17:20:00+07:00",
         "unchanged_runs": 0
       },
       "SRC-009": {
-        "count": 0,
-        "since_slot": null
+        "count": 1,
+        "since_slot": "2027-01-02T18:00:00+07:00"
       },
       "local_discovery": {
-        "count": 9,
+        "count": 10,
         "since_slot": "2027-01-02T09:00:00+07:00"
       },
       "SRC-012": {
-        "count": 8,
+        "count": 9,
         "since_slot": "2027-01-02T10:00:00+07:00"
       },
       "SRC-013": {
-        "count": 4,
+        "count": 5,
         "since_slot": "2027-01-02T14:00:00+07:00"
       },
       "SRC-008": {
-        "count": 2,
+        "count": 3,
         "since_slot": "2027-01-02T16:00:00+07:00"
       },
       "SRC-003": {
@@ -187,47 +188,41 @@
     },
     "event_synthesis": {
       "multi_source_items": 0,
-      "single_source_items": 0,
+      "single_source_items": 1,
       "ugc_details_used": 0,
-      "skipped_for_budget": null
+      "skipped_for_budget": 1
     },
     "ai_insight": {
       "status": "skipped",
-      "reason": "Slot 17.00 WIB bukan jadwal Insight AI."
+      "reason": "Slot 18.00 WIB bukan jadwal Insight AI."
     },
     "withheld": [
       {
-        "title": "Jemaah umrah Jatim tertahan saat transit di Brunei",
-        "url": "https://www.suarasurabaya.net/kelanakota/2027/jemaah-umrah-amphuri-jatim-tertahan-usai-transit-di-brunei-diduga-imbas-konflik-timur-tengah/",
-        "age_hours": 3.3,
-        "reason": "Indeks memuat judul dan jam; ekstraksi halaman asli tidak menampilkan isi untuk memastikan dampak dan status."
+        "title": "Pembaruan peringatan BMKG pukul 16.00",
+        "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/35",
+        "age_hours": 1.8,
+        "reason": "Jam rilis dan wilayah terlihat; masa berlaku minimal hingga 18.15 WIB tidak terbukti."
       },
       {
-        "title": "Mobil terbalik di Surabaya",
+        "title": "Mobil terbalik di depan Stasiun Gubeng",
         "url": "https://www.suarasurabaya.net/kelanakota/2027/mobil-diduga-bawa-rokok-ilegal-diamankan-usai-kejar-kejaran-hingga-terbalik-di-surabaya/",
-        "age_hours": 4,
-        "reason": "Judul dan jam terlihat di indeks; ekstraksi asli tidak memuat isi untuk memastikan lokasi rinci dan dampak."
+        "age_hours": 5,
+        "reason": "Lokasi dan waktu terbit terbaca; dampak lalu lintas atau layanan tidak dikonfirmasi."
       },
       {
-        "title": "Panduan cek CCTV tol untuk arus balik",
-        "url": "https://www.detik.com/jatim/berita/d-8824001/tips-dan-cara-cek-cctv-jalan-tol-online-untuk-arus-balik-tahun-baru-2027",
-        "age_hours": null,
-        "reason": "Indeks menunjukkan usia relatif; ekstraksi artikel asli tidak memuat jam terbit atau langkah yang dapat diperiksa."
-      },
-      {
-        "title": "Prediksi puncak arus balik Tahun Baru",
-        "url": "https://www.suarasurabaya.net/kelanakota/2027/korlantas-polri-prediksi-puncak-arus-balik-libur-tahun-baru-terjadi-minggu-besok/",
-        "age_hours": 27.2,
-        "reason": "Artikel asli menyebut Minggu 3 Januari, tetapi terbit Jumat 13.39 WIB, di luar jendela 24 jam."
+        "title": "Perpanjangan kereta tambahan KAI",
+        "url": "https://jatim.antaranews.com/rilis-pers/5946987/antisipasi-arus-balik-tahun-baru-kai-perpanjang-operasional-28-perjalanan-ka-tambahan-hingga-5-januari-2027",
+        "age_hours": 5.4,
+        "reason": "Dua halaman memuat rute, tetapi mengutip KAI yang sama; halaman asli KAI tidak ditemukan."
       },
       {
         "title": "Laporan keamanan Google",
         "url": "https://www.cnbcindonesia.com/tech/20270102134333-37-799192/hacker-serang-google-dunia-di-ambang-kiamat-internet",
         "age_hours": null,
-        "reason": "Judul terlihat di kanal CNBC Tech; halaman asli tidak dibuka dalam batas tiga putaran."
+        "reason": "Judul terlihat di kanal; artikel asli tidak dapat diakses untuk memeriksa isi dan waktu terbit."
       }
     ],
-    "note": "Tiga putaran riset selesai. Jadwal sholat hari ini sudah ada. Checkpoint parsial tidak maju; RSS dan lastBuildDate tidak berubah."
+    "note": "Tiga putaran. Jadwal sholat sudah ada. Checkpoint parsial tetap. Artikel Google dikeluarkan dari antrean setelah upaya akses."
   },
   "recent_delivery_metadata": [
     {
@@ -762,7 +757,7 @@
       "source_time": "2027-01-02T14:00:00+07:00",
       "expires_at": "2027-01-02T17:30:00+07:00",
       "added_at": "2027-01-02T14:49:28+07:00",
-      "status": "in_feed",
+      "status": "removed",
       "sources": [
         {
           "name": "BMKG Jawa Timur",
@@ -770,7 +765,8 @@
           "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/35",
           "source_time_wib": "2027-01-02T14:00:00+07:00"
         }
-      ]
+      ],
+      "removed_at": "2027-01-02T17:48:56+07:00"
     },
     {
       "guid": "urn:surabaya-news:detikinet:8823566",
@@ -789,15 +785,25 @@
           "source_time_wib": "2027-01-01T21:59:00+07:00"
         }
       ]
+    },
+    {
+      "guid": "urn:surabaya-news:ss:2027-01-02:juanda-umrah-transit-brunei",
+      "category": "P2",
+      "source_id": "SRC-002",
+      "event_key": "juanda-umrah-transit-brunei-2027-01-02",
+      "canonical_url": "https://www.suarasurabaya.net/kelanakota/2027/jemaah-umrah-amphuri-jatim-tertahan-usai-transit-di-brunei-diduga-imbas-konflik-timur-tengah/",
+      "source_time": "2027-01-02T13:33:00+07:00",
+      "added_at": "2027-01-02T17:48:56+07:00",
+      "status": "in_feed",
+      "sources": [
+        {
+          "name": "Suara Surabaya",
+          "role": "lead",
+          "url": "https://www.suarasurabaya.net/kelanakota/2027/jemaah-umrah-amphuri-jatim-tertahan-usai-transit-di-brunei-diduga-imbas-konflik-timur-tengah/",
+          "source_time_wib": "2027-01-02T13:33:00+07:00"
+        }
+      ]
     }
   ],
-  "deferred_queue": [
-    {
-      "url": "https://www.cnbcindonesia.com/tech/20270102134333-37-799192/hacker-serang-google-dunia-di-ambang-kiamat-internet",
-      "title": "Laporan keamanan Google",
-      "source_id": "SRC-013",
-      "published_at": null,
-      "first_seen_at": "2027-01-02T16:48:38+07:00"
-    }
-  ]
+  "deferred_queue": []
 }
