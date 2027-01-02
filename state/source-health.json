@@ -25,9 +25,9 @@
     },
     {
       "id": "SRC-004",
-      "status": "limited",
-      "last_checked_wib": "2027-01-02T19:48:32+07:00",
-      "note": "Pembaruan 17.30 sudah ada; cuplikan halaman pembanding tidak menampilkan ulang waktu akhir.",
+      "status": "ok",
+      "last_checked_wib": "2027-01-02T20:48:34+07:00",
+      "note": "Rilis 17.30 WIB dan akhir 21.00 WIB terbaca; pembaruan yang sama sudah ada di RSS.",
       "origin": "Newsroom_current_run"
     },
     {
