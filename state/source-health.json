@@ -25,9 +25,9 @@
     },
     {
       "id": "SRC-004",
-      "status": "limited",
-      "last_checked_wib": "2027-01-02T15:48:48+07:00",
-      "note": "Masa berlaku 17.30 WIB cocok dengan item RSS; waktu rilis tidak terlihat.",
+      "status": "ok",
+      "last_checked_wib": "2027-01-02T18:48:57+07:00",
+      "note": "Rilis 17.30 WIB berlaku hingga 21.00 WIB menurut laman pembanding resmi BMKG.",
       "origin": "Newsroom_current_run"
     },
     {
