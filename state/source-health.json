@@ -25,9 +25,9 @@
     },
     {
       "id": "SRC-004",
-      "status": "ok",
-      "last_checked_wib": "2027-01-02T12:49:43+07:00",
-      "note": "Halaman resmi memuat waktu rilis, wilayah terdampak, dan masa berlaku peringatan.",
+      "status": "limited",
+      "last_checked_wib": "2027-01-02T13:48:04+07:00",
+      "note": "Definisi nowcasting terbaca, tetapi waktu rilis dan masa berlaku tidak terkonfirmasi; kanal cadangan tidak dapat diakses.",
       "origin": "Newsroom_current_run"
     },
     {

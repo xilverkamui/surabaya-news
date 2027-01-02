@@ -5,7 +5,7 @@
     <link>https://github.com/xilverkamui/surabaya-news</link>
     <description>Berita riil terkurasi Surabaya Raya, layanan publik, dan teknologi nasional.</description>
     <language>id-ID</language>
-    <lastBuildDate>Sat, 02 Jan 2027 05:49:43 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 06:48:04 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/xilverkamui/surabaya-news/main/output/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>BMKG: Hujan lebat berpotensi meluas ke Surabaya, Sidoarjo, dan Mojokerto hingga 15.00 WIB</title>
@@ -355,28 +355,6 @@ https://www.suarasurabaya.net/kelanakota/2027/dua-meninggal-dalam-kecelakaan-mob
 Sumber: detikJatim
 Waktu sumber: 1 Januari 2027, 00.10 WIB
 https://www.detik.com/jatim/wisata/d-8822524/ganti-tahun-wisata-perahu-kalimas-surabaya-punya-wajah-baru</description>
-    </item>
-    <item>
-      <title>Astro laporkan insiden data pengguna dan minta pelanggan mengganti kata sandi</title>
-      <link>https://inet.detik.com/security/d-8821243/astro-alami-insiden-siber-data-pribadi-pengguna-bocor</link>
-      <guid isPermaLink="false">urn:surabaya-news:detikinet:8821243</guid>
-      <pubDate>Thu, 31 Dec 2026 13:15:31 +0700</pubDate>
-      <category>P2</category>
-      <description>Astro menyatakan mendeteksi akses tanpa izin ke sistem internalnya pada 28 Desember yang mengekspos data sejumlah pengguna. Dalam pemberitahuan di aplikasinya, perusahaan meminta pelanggan mengganti kata sandi dengan yang unik dan mewaspadai pesan atau telepon yang mengatasnamakan Astro. Jangan bagikan PIN atau kode OTP.
-Sumber: detikINET, mengutip pemberitahuan Astro
-Waktu sumber: 31 Desember 2026, 11.37 WIB
-https://inet.detik.com/security/d-8821243/astro-alami-insiden-siber-data-pribadi-pengguna-bocor</description>
-    </item>
-    <item>
-      <title>BNPB laporkan kerusakan bangunan di Trenggalek setelah gempa</title>
-      <link>https://www.suarasurabaya.net/kelanakota/2026/bnpb-belum-ada-laporan-korban-jiwa-akibat-gempa-m-64-trenggalek-tapi-sejumlah-bangunan-rusak/</link>
-      <guid isPermaLink="false">urn:surabaya-news:ss:2026-12-31:gempa-trenggalek-dampak-bangunan-bnpb</guid>
-      <pubDate>Thu, 31 Dec 2026 13:15:31 +0700</pubDate>
-      <category>P2</category>
-      <description>BNPB melaporkan kerusakan pada bagian atap dua bangunan pemerintahan desa di Kabupaten Trenggalek setelah gempa pagi ini. Kerusakan tercatat di Kantor Desa Cakul, Kecamatan Dongko, dan Balai Desa Gading, Kecamatan Tugu. Dalam pembaruan awal itu BNPB belum menerima laporan korban jiwa.
-Sumber: Suara Surabaya dan BNPB
-Waktu sumber: 31 Desember 2026, 11.06 WIB
-https://www.suarasurabaya.net/kelanakota/2026/bnpb-belum-ada-laporan-korban-jiwa-akibat-gempa-m-64-trenggalek-tapi-sejumlah-bangunan-rusak/</description>
     </item>
   </channel>
 </rss>
