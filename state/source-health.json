@@ -25,9 +25,9 @@
     },
     {
       "id": "SRC-004",
-      "status": "limited",
-      "last_checked_wib": "2027-01-02T13:48:04+07:00",
-      "note": "Definisi nowcasting terbaca, tetapi waktu rilis dan masa berlaku tidak terkonfirmasi; kanal cadangan tidak dapat diakses.",
+      "status": "ok",
+      "last_checked_wib": "2027-01-02T14:49:28+07:00",
+      "note": "Rilis BMKG 14.00 WIB, wilayah dan masa berlaku sampai 17.30 WIB terbaca.",
       "origin": "Newsroom_current_run"
     },
     {

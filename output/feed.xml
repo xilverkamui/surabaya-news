@@ -5,18 +5,29 @@
     <link>https://github.com/xilverkamui/surabaya-news</link>
     <description>Berita riil terkurasi Surabaya Raya, layanan publik, dan teknologi nasional.</description>
     <language>id-ID</language>
-    <lastBuildDate>Sat, 02 Jan 2027 06:48:04 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 14:49:28 +0700</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/xilverkamui/surabaya-news/main/output/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
-      <title>BMKG: Hujan lebat berpotensi meluas ke Surabaya, Sidoarjo, dan Mojokerto hingga 15.00 WIB</title>
+      <title>BMKG: Hujan lebat berpotensi meluas ke Benowo dan Pakal hingga 17.30 WIB</title>
       <link>https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/35</link>
-      <guid isPermaLink="false">urn:surabaya-news:bmkg:nowcast:35:2027-01-02T11:30+07:00</guid>
-      <pubDate>Sat, 02 Jan 2027 05:49:43 +0000</pubDate>
+      <guid isPermaLink="false">urn:surabaya-news:bmkg:nowcast:35:2027-01-02T14:00+07:00</guid>
+      <pubDate>Sat, 02 Jan 2027 14:49:28 +0700</pubDate>
       <category>P1</category>
-      <description>BMKG memperkirakan hujan sedang hingga lebat yang dapat disertai petir dan angin kencang meluas ke Rungkut, Sukolilo, dan Gunung Anyar di Surabaya; Sidoarjo, Buduran, Gedangan, Sedati, dan Waru di Sidoarjo; serta Jatirejo, Gondang, Pacet, Trawas, dan Trowulan di Mojokerto. Peringatan berlaku hingga 15.00 WIB.
+      <description>BMKG memperingatkan potensi hujan sedang hingga lebat disertai petir dan angin kencang. Peringatan mencakup sejumlah kecamatan di Mojokerto dan dapat meluas ke Benowo dan Pakal di Surabaya, Tarik dan Prambon di Sidoarjo, serta Manyar dan Kebomas di Gresik. Kondisi diperkirakan dapat bertahan hingga 17.30 WIB.
 
 Sumber: BMKG Jawa Timur
-Waktu sumber: 2 Januari 2027, 11.30 WIB</description>
+Waktu sumber: 2 Januari 2027, 14.00 WIB</description>
+    </item>
+    <item>
+      <title>Erafone: Jangan transfer ke rekening pribadi atas permintaan lewat WhatsApp</title>
+      <link>https://inet.detik.com/business/d-8823566/apa-admin-erafone-pernah-minta-transfer-ke-rekening-pribadi-lewat-whatsapp</link>
+      <guid isPermaLink="false">urn:surabaya-news:detikinet:8823566</guid>
+      <pubDate>Sat, 02 Jan 2027 14:49:28 +0700</pubDate>
+      <category>P2</category>
+      <description>Erafone menyatakan pembayaran resmi dilakukan lewat kasir gerai, situs resmi, atau aplikasinya, bukan melalui transfer ke rekening pribadi atas permintaan lewat WhatsApp. Bila menerima pesan seperti itu, jangan transfer atau bagikan PIN maupun kode OTP. Konfirmasikan permintaan lewat kanal resmi atau langsung ke gerai.
+
+Sumber: detikINET
+Waktu sumber: 1 Januari 2027, 21.59 WIB</description>
     </item>
     <item>
       <title>Check-in Terminal 1 Juanda pulih setelah gangguan jaringan</title>

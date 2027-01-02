@@ -2,44 +2,44 @@
   "schema_version": 1,
   "mode": "live_rss",
   "last_run": {
-    "started_at": "2027-01-02T13:45:25+07:00",
-    "at_wib": "2027-01-02T13:48:04+07:00",
+    "started_at": "2027-01-02T14:45:25+07:00",
+    "at_wib": "2027-01-02T14:49:28+07:00",
     "trigger": "schedule",
-    "slot_wib": "14:00",
+    "slot_wib": "15:00",
     "mode": "live_rss",
     "result": "prepared_for_github_verification",
-    "added": 0,
-    "removed_expired": 2,
-    "removed_superseded": 0,
+    "added": 2,
+    "removed_expired": 0,
+    "removed_superseded": 1,
     "removed_non_news": 0,
-    "retained": 31,
-    "total_items": 31,
+    "retained": 30,
+    "total_items": 32,
     "categories": {
       "P1": 2,
-      "P2": 28,
+      "P2": 29,
       "P4": 1
     },
     "added_categories": {
-      "P1": 0,
-      "P2": 0,
+      "P1": 1,
+      "P2": 1,
       "P4": 0
     },
     "coverage_complete": false,
-    "editorial_outcome": "INSUFFICIENT_COVERAGE",
+    "editorial_outcome": "NEWS_ADDED",
     "curation_audit": {
       "SRC-004": {
-        "status": "partial",
-        "discovered": null,
-        "original_opened": 0,
-        "eligible": 0,
-        "added": 0,
-        "duplicate": null,
-        "rejected": null,
-        "deferred_unverified": null,
-        "reason": "Definisi nowcasting terbaca, tetapi waktu rilis dan masa berlaku tidak terkonfirmasi; kanal cadangan tidak dapat diakses.",
+        "status": "complete",
+        "discovered": 1,
+        "original_opened": 2,
+        "eligible": 1,
+        "added": 1,
+        "duplicate": 0,
+        "rejected": 0,
+        "deferred_unverified": 0,
+        "reason": "Rilis 14.00 WIB dan masa berlaku 17.30 WIB terbaca pada laman BMKG.",
         "examples": [
           "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/35",
-          "https://www.bmkg.go.id/alerts/nowcast/id"
+          "https://stamet-tolitoli.bmkg.go.id/cuaca/peringatan-dini/detail?wilayah=CJT"
         ]
       },
       "SRC-002": {
@@ -48,10 +48,10 @@
         "original_opened": 3,
         "eligible": 0,
         "added": 0,
-        "duplicate": 1,
-        "rejected": 1,
+        "duplicate": null,
+        "rejected": null,
         "deferred_unverified": 3,
-        "reason": "Indeks terbaca hingga pagi; dua tautan berbeda dari judul indeks, dan isi artikel arus balik tidak tampil.",
+        "reason": "Indeks bertanggal; dua tautan membuka judul berbeda dan isi artikel arus balik tidak tampil.",
         "examples": [
           "https://www.suarasurabaya.net/kelanakota/",
           "https://www.suarasurabaya.net/kelanakota/page/2/",
@@ -66,40 +66,38 @@
         "added": 0,
         "duplicate": 1,
         "rejected": null,
-        "deferred_unverified": 1,
-        "reason": "Indeks bertanggal relatif; tautan wisata membuka artikel Pacitan, dan cakupan 24 jam belum terbukti.",
+        "deferred_unverified": null,
+        "reason": "Indeks memakai waktu relatif; artikel wisata tidak menambah perkembangan Kalimas.",
         "examples": [
           "https://www.detik.com/jatim/berita/indeks",
-          "https://www.detik.com/jatim/indeks",
-          "https://www.detik.com/jatim/berita/indeks?page=2",
           "https://www.detik.com/jatim/berita/d-8823452/tak-perlu-ke-luar-kota-walkot-eri-ajak-warga-liburan-di-surabaya"
         ]
       },
       "local_discovery": {
         "status": "partial",
         "discovered": null,
-        "original_opened": 0,
+        "original_opened": 1,
         "eligible": 0,
         "added": 0,
-        "duplicate": 1,
+        "duplicate": null,
         "rejected": null,
         "deferred_unverified": null,
-        "reason": "Hasil lalu lintas dan keselamatan lama atau duplikat; hasil utilitas dan layanan tidak memberi petunjuk baru yang jelas.",
+        "reason": "Hasil mobilitas, layanan dan keselamatan tidak memberi perkembangan lokal baru yang terverifikasi.",
         "examples": [
-          "https://www.surabaya.go.id/id/berita/26111/bpbd-surabaya-minta-warga-waspada-cuaca-ekstrem-hingga-4-januari-2027",
-          "https://www.detik.com/jatim/berita/d-8822766/pagi-maut-tahun-baru-xpander-kecelakaan-di-tol-gempas-tewaskan-2-orang"
+          "https://bnpb.go.id/index.php/berita/perkembangan-situasi-dan-penanganan-bencana-di-tanah-air-1-januari-2027",
+          "https://www.surabaya.go.id/id/berita/26111/bpbd-surabaya-minta-warga-waspada-cuaca-ekstrem-hingga-4-januari-2027"
         ]
       },
       "SRC-012": {
         "status": "partial",
         "discovered": null,
-        "original_opened": 1,
+        "original_opened": 0,
         "eligible": 0,
         "added": 0,
         "duplicate": null,
-        "rejected": 1,
+        "rejected": null,
         "deferred_unverified": null,
-        "reason": "Indeks menampilkan waktu relatif; artikel harga BBM terbit 1 Januari pukul 07.15 WIB, di luar 24 jam.",
+        "reason": "Indeks bertanggal relatif; hasil harga BBM berada di luar 24 jam.",
         "examples": [
           "https://www.cnbcindonesia.com/indeks",
           "https://www.cnbcindonesia.com/news/20270101061008-4-799012/resmi-daftar-harga-bbm-di-spbu-pertamina-berlaku-1-januari-2027"
@@ -111,27 +109,28 @@
         "original_opened": 1,
         "eligible": 0,
         "added": 0,
-        "duplicate": 1,
+        "duplicate": null,
         "rejected": 1,
         "deferred_unverified": null,
-        "reason": "Artikel stok ponsel pukul 08.00 WIB merangkum berita lama; cakupan kanal 24 jam belum terbukti.",
+        "reason": "Indeks bertanggal relatif; artikel bank global tanpa perkembangan praktis untuk pengguna Indonesia.",
         "examples": [
           "https://www.cnbcindonesia.com/tech",
-          "https://www.cnbcindonesia.com/tech/20270101205049-37-799128/jualan-hp-makin-susah-pedagang-itc-sebut-stok-kosong-di-mana-mana"
+          "https://www.cnbcindonesia.com/tech/20270102064735-37-799134/uang-nasabah-terancam-bank-pusing-dunia-cemas"
         ]
       },
       "SRC-008": {
         "status": "partial",
         "discovered": null,
-        "original_opened": 3,
-        "eligible": 0,
-        "added": 0,
-        "duplicate": 2,
-        "rejected": null,
-        "deferred_unverified": 2,
-        "reason": "Indeks tanpa jam; tautan panduan, erafone, dan prediksi membuka judul berbeda, sehingga kandidat asli belum diperiksa.",
+        "original_opened": 4,
+        "eligible": 1,
+        "added": 1,
+        "duplicate": null,
+        "rejected": 3,
+        "deferred_unverified": 3,
+        "reason": "Panduan Erafone terverifikasi; tautan roaming dan keamanan membuka artikel berbeda.",
         "examples": [
-          "https://inet.detik.com/indeks"
+          "https://inet.detik.com/indeks",
+          "https://inet.detik.com/business/d-8823566/apa-admin-erafone-pernah-minta-transfer-ke-rekening-pribadi-lewat-whatsapp"
         ]
       }
     },
@@ -145,7 +144,7 @@
     ],
     "source_checkpoints": {
       "SRC-004": {
-        "last_complete_successful_poll_at": "2027-01-02T12:49:43+07:00"
+        "last_complete_successful_poll_at": "2027-01-02T14:49:28+07:00"
       },
       "SRC-001": {
         "last_complete_successful_poll_at": "2027-01-02T02:14:20+07:00"
@@ -153,34 +152,34 @@
     },
     "source_streaks": {
       "SRC-004": {
-        "count": 1,
-        "since_slot": "2027-01-02T14:00:00+07:00"
+        "count": 0,
+        "since_slot": null
       },
       "SRC-002": {
-        "count": 1,
+        "count": 2,
         "since_slot": "2027-01-02T14:00:00+07:00",
-        "latest_index_time": "2027-01-02T13:33:00+07:00",
+        "latest_index_time": "2027-01-02T14:09:00+07:00",
         "unchanged_runs": 0
       },
       "SRC-009": {
-        "count": 3,
+        "count": 4,
         "since_slot": "2027-01-02T12:00:00+07:00"
       },
       "local_discovery": {
-        "count": 6,
+        "count": 7,
         "since_slot": "2027-01-02T09:00:00+07:00"
       },
       "SRC-012": {
-        "count": 5,
+        "count": 6,
         "since_slot": "2027-01-02T10:00:00+07:00"
       },
       "SRC-013": {
-        "count": 1,
+        "count": 2,
         "since_slot": "2027-01-02T14:00:00+07:00"
       },
       "SRC-008": {
-        "count": 1,
-        "since_slot": "2027-01-02T14:00:00+07:00"
+        "count": 0,
+        "since_slot": null
       },
       "SRC-003": {
         "count": 1,
@@ -195,7 +194,7 @@
       "multi_source_items": 0,
       "single_source_items": 0,
       "ugc_details_used": 0,
-      "skipped_for_budget": 0
+      "skipped_for_budget": null
     },
     "ai_insight": {
       "status": "skipped",
@@ -203,31 +202,31 @@
     },
     "withheld": [
       {
+        "title": "Dugaan penyalahgunaan data wali murid di Surabaya",
+        "url": "https://www.suarasurabaya.net/kelanakota/",
+        "age_hours": 0.6744444444444444,
+        "reason": "Judul dan jam terbaca; tautan membuka berita lain, sehingga perkembangan dugaan belum terverifikasi."
+      },
+      {
         "title": "Jemaah umrah Jawa Timur tertahan di Brunei",
         "url": "https://www.suarasurabaya.net/kelanakota/",
-        "age_hours": 0.2511111111111111,
-        "reason": "Indeks memuat judul dan jam; tautan membuka artikel lain."
+        "age_hours": 1.2744444444444445,
+        "reason": "Indeks memuat judul dan jam; tautan membuka berita Komisi III."
       },
       {
         "title": "Puncak arus balik Tahun Baru",
         "url": "https://www.suarasurabaya.net/kelanakota/2027/korlantas-polri-prediksi-puncak-arus-balik-libur-tahun-baru-terjadi-minggu-besok/",
         "age_hours": null,
-        "reason": "Halaman asli terbuka; isi, waktu rilis dan dampak lokal tidak tampil."
+        "reason": "Judul asli terbaca; waktu terbit dan dampak perjalanan lokal tidak tampil."
       },
       {
-        "title": "Wisata Surabaya pada libur Tahun Baru",
-        "url": "https://www.detik.com/jatim/berita/d-8823452/tak-perlu-ke-luar-kota-walkot-eri-ajak-warga-liburan-di-surabaya",
+        "title": "Panduan roaming dan kandidat keamanan digital",
+        "url": "https://inet.detik.com/indeks",
         "age_hours": null,
-        "reason": "Tautan indeks membuka artikel Pacitan; halaman kandidat belum dibuka."
-      },
-      {
-        "title": "Verifikasi permintaan transfer atas nama erafone",
-        "url": "https://inet.detik.com/business/d-8823566/apa-admin-erafone-pernah-minta-transfer-ke-rekening-pribadi-lewat-whatsapp",
-        "age_hours": null,
-        "reason": "Judul tampil di indeks; tautan membuka artikel lain, bukan penjelasan pembayaran."
+        "reason": "Judul kandidat terbaca; tautan membuka artikel gadget, SpaceX, dan rumor hiburan."
       }
     ],
-    "note": "Jadwal sholat hari ini sudah ada. Tidak ada checkpoint yang maju."
+    "note": "Sholat hari ini sudah ada; prakiraan tidak jatuh tempo. Kedua kandidat antrean dibuka."
   },
   "recent_delivery_metadata": [
     {
@@ -731,7 +730,7 @@
       "canonical_url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/35",
       "source_time": "2027-01-02T11:30:00+07:00",
       "added_at": "2027-01-02T12:49:43+07:00",
-      "status": "in_feed",
+      "status": "removed",
       "expires_at": "2027-01-02T15:00:00+07:00",
       "sources": [
         {
@@ -740,7 +739,8 @@
           "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/35",
           "source_time_wib": "2027-01-02T11:30:00+07:00"
         }
-      ]
+      ],
+      "removed_at": "2027-01-02T14:49:28+07:00"
     },
     {
       "guid": "urn:surabaya-news:ss:2027-01-02:juanda-check-in-pulih",
@@ -795,22 +795,44 @@
           "source_time_wib": "2027-01-01T13:00:00+07:00"
         }
       ]
-    }
-  ],
-  "deferred_queue": [
-    {
-      "url": "https://www.detik.com/jatim/berita/d-8823452/tak-perlu-ke-luar-kota-walkot-eri-ajak-warga-liburan-di-surabaya",
-      "title": "Wisata Surabaya pada libur Tahun Baru",
-      "source_id": "SRC-009",
-      "published_at": null,
-      "first_seen_at": "2027-01-02T13:48:04+07:00"
     },
     {
-      "url": "https://inet.detik.com/business/d-8823566/apa-admin-erafone-pernah-minta-transfer-ke-rekening-pribadi-lewat-whatsapp",
-      "title": "Verifikasi permintaan transfer atas nama erafone",
+      "guid": "urn:surabaya-news:bmkg:nowcast:35:2027-01-02T14:00+07:00",
+      "category": "P1",
+      "source_id": "SRC-004",
+      "event_key": "jatim-nowcast-2027-01-02-1400",
+      "canonical_url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/35",
+      "source_time": "2027-01-02T14:00:00+07:00",
+      "expires_at": "2027-01-02T17:30:00+07:00",
+      "added_at": "2027-01-02T14:49:28+07:00",
+      "status": "in_feed",
+      "sources": [
+        {
+          "name": "BMKG Jawa Timur",
+          "role": "lead",
+          "url": "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/35",
+          "source_time_wib": "2027-01-02T14:00:00+07:00"
+        }
+      ]
+    },
+    {
+      "guid": "urn:surabaya-news:detikinet:8823566",
+      "category": "P2",
       "source_id": "SRC-008",
-      "published_at": null,
-      "first_seen_at": "2027-01-02T13:48:04+07:00"
+      "event_key": "erafone-peringatan-transfer-rekening-pribadi-whatsapp-2027-01-01",
+      "canonical_url": "https://inet.detik.com/business/d-8823566/apa-admin-erafone-pernah-minta-transfer-ke-rekening-pribadi-lewat-whatsapp",
+      "source_time": "2027-01-01T21:59:00+07:00",
+      "added_at": "2027-01-02T14:49:28+07:00",
+      "status": "in_feed",
+      "sources": [
+        {
+          "name": "detikINET",
+          "role": "lead",
+          "url": "https://inet.detik.com/business/d-8823566/apa-admin-erafone-pernah-minta-transfer-ke-rekening-pribadi-lewat-whatsapp",
+          "source_time_wib": "2027-01-01T21:59:00+07:00"
+        }
+      ]
     }
-  ]
+  ],
+  "deferred_queue": []
 }
