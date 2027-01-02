@@ -74,7 +74,8 @@
     "stable_guid": true,
     "expire_time_bound_items": true,
     "retention_basis": "original_pubDate",
-    "content_encoded": false
+    "content_encoded": false,
+    "date_format": "RFC 822 in WIB with offset +0700, for lastBuildDate and pubDate of new items"
   },
   "publisher": {
     "type": "external_rss_reader",
