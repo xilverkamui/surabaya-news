@@ -25,9 +25,9 @@
     },
     {
       "id": "SRC-004",
-      "status": "ok",
-      "last_checked_wib": "2027-01-02T20:48:34+07:00",
-      "note": "Rilis 17.30 WIB dan akhir 21.00 WIB terbaca; pembaruan yang sama sudah ada di RSS.",
+      "status": "limited",
+      "last_checked_wib": "2027-01-02T21:48:56+07:00",
+      "note": "Halaman Jawa Timur terbuka, tetapi waktu aktif baru tidak terlihat; endpoint alternatif tidak terbuka.",
       "origin": "Newsroom_current_run"
     },
     {

@@ -5,7 +5,7 @@
     <link>https://github.com/xilverkamui/surabaya-news</link>
     <description>Berita riil terkurasi Surabaya Raya, layanan publik, dan teknologi nasional.</description>
     <language>id-ID</language>
-    <lastBuildDate>Sat, 02 Jan 2027 20:48:34 +0700</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 21:48:56 +0700</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/xilverkamui/surabaya-news/main/output/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>Prakiraan cuaca Surabaya Selatan, Minggu 3 Januari</title>
@@ -17,17 +17,6 @@
 
 Sumber: BMKG
 Waktu sumber: jam tidak tercantum</description>
-    </item>
-    <item>
-      <title>BMKG: Potensi hujan lebat di Surabaya Raya hingga pukul 21.00 WIB</title>
-      <link>https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/35</link>
-      <guid isPermaLink="false">urn:surabaya-news:bmkg:nowcast:35:2027-01-02T17:30+07:00</guid>
-      <pubDate>Sat, 02 Jan 2027 18:48:57 +0700</pubDate>
-      <category>P1</category>
-      <description>BMKG memperingatkan potensi hujan sedang hingga lebat disertai petir dan angin kencang hingga pukul 21.00 WIB. Peringatan mencakup Balongpanggang di Gresik serta Kemlagi dan Dawarblandong di Mojokerto. Potensi hujan dapat meluas ke sejumlah kecamatan di Surabaya, termasuk Jambangan, Wonokromo dan Wiyung, serta ke Waru dan sekitarnya di Sidoarjo.
-
-Sumber: BMKG Jawa Timur
-Waktu sumber: 2 Januari 2027, 17.30 WIB</description>
     </item>
     <item>
       <title>Rombongan umrah dari Juanda tertahan saat transit di Brunei</title>
