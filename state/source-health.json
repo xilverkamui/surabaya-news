@@ -38,13 +38,6 @@
       "origin": "Newsroom_current_run"
     },
     {
-      "id": "SRC-006",
-      "status": "limited",
-      "last_checked_wib": "2027-01-01T22:14:35+07:00",
-      "note": "Indeks Pemkot tidak memuat daftar berita, beranda BPBD menampilkan berita lama, dan Pusdalops tidak menampilkan daftar kejadian baru.",
-      "origin": "Newsroom_current_run"
-    },
-    {
       "id": "SRC-007",
       "status": "error",
       "last_checked_wib": "2026-12-28T22:15:00+07:00",

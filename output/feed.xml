@@ -5,7 +5,7 @@
     <link>https://github.com/xilverkamui/surabaya-news</link>
     <description>Berita riil terkurasi Surabaya Raya, layanan publik, dan teknologi nasional.</description>
     <language>id-ID</language>
-    <lastBuildDate>Sat, 02 Jan 2027 01:14:54 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 02:49:01 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/xilverkamui/surabaya-news/main/output/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>Jadwal Sholat Surabaya, Sabtu 2 Januari 2027</title>
@@ -36,6 +36,17 @@ Waktu sumber: 1 Januari 2027, 05.43 WIB</description>
 
 Sumber: Suara Surabaya
 Waktu sumber: 1 Januari 2027, 18.29 WIB</description>
+    </item>
+    <item>
+      <title>Sony beri tahu pengguna PlayStation soal penggunaan data untuk AI</title>
+      <link>https://inet.detik.com/games-news/d-8823663/sony-diam-diam-pakai-data-pengguna-playstation-untuk-latih-ai</link>
+      <guid isPermaLink="false">urn:surabaya-news:detikinet:8823663</guid>
+      <pubDate>Sat, 02 Jan 2027 02:49:01 +0000</pubDate>
+      <category>P2</category>
+      <description>Sony memberi tahu pengguna PlayStation melalui email bahwa kebijakan privasinya memungkinkan penggunaan informasi pribadi untuk mengembangkan dan melatih model AI. Menurut detikINET, perubahan itu berlaku sejak 29 September 2026. Laporan itu tidak menjelaskan apakah pengguna bisa menolak penggunaan datanya untuk pelatihan AI.
+
+Sumber: detikINET
+Waktu sumber: 2 Januari 2027, 07.14 WIB</description>
     </item>
     <item>
       <title>Akamai soroti perlunya membatasi akses agen AI di perusahaan</title>
@@ -322,17 +333,6 @@ https://www.suarasurabaya.net/kelanakota/2026/bnpb-belum-ada-laporan-korban-jiwa
 Sumber: Suara Surabaya dan BMKG
 Waktu sumber: 31 Desember 2026, 10.49 WIB
 https://www.suarasurabaya.net/kelanakota/2026/bmkg-update-gempa-trenggalek-magnitudo-64-masyarakat-diminta-tetap-tenang/</description>
-    </item>
-    <item>
-      <title>Polrestabes Surabaya masih menerima aduan dugaan penyalahgunaan data untuk pinjaman</title>
-      <link>https://www.detik.com/jatim/hukum-dan-kriminal/d-8820923/siasat-guru-sd-surabaya-pakai-data-wali-murid-untuk-pinjol-hingga-rp-2-m</link>
-      <guid isPermaLink="false">urn:surabaya-news:detikjatim:8820923</guid>
-      <pubDate>Thu, 31 Dec 2026 09:16:40 +0700</pubDate>
-      <category>P2</category>
-      <description>Polrestabes Surabaya masih membuka pengaduan bagi warga yang merasa dirugikan dalam perkara dugaan penyalahgunaan data pribadi untuk pinjaman. Kapolrestabes, dikutip detikJatim, mengatakan polisi sudah menerima laporan dari 37 korban. Warga lain yang merasa terdampak dapat melapor ke Polrestabes Surabaya.
-Sumber: detikJatim
-Waktu sumber: 31 Desember 2026, 08.15 WIB
-https://www.detik.com/jatim/hukum-dan-kriminal/d-8820923/siasat-guru-sd-surabaya-pakai-data-wali-murid-untuk-pinjol-hingga-rp-2-m</description>
     </item>
   </channel>
 </rss>

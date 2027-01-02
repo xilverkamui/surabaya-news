@@ -2,17 +2,17 @@
   "schema_version": 1,
   "mode": "live_rss",
   "last_run": {
-    "started_at": "2027-01-02T08:45:25+07:00",
-    "at_wib": "2027-01-02T08:47:57+07:00",
+    "started_at": "2027-01-02T09:45:25+07:00",
+    "at_wib": "2027-01-02T09:49:01+07:00",
     "trigger": "schedule",
-    "slot_wib": "09:00",
+    "slot_wib": "10:00",
     "mode": "live_rss",
     "result": "prepared_for_github_verification",
-    "added": 0,
-    "removed_expired": 0,
+    "added": 1,
+    "removed_expired": 1,
     "removed_superseded": 0,
     "removed_non_news": 0,
-    "retained": 29,
+    "retained": 28,
     "total_items": 29,
     "categories": {
       "P1": 1,
@@ -21,15 +21,14 @@
     },
     "added_categories": {
       "P1": 0,
-      "P2": 0,
+      "P2": 1,
       "P4": 0
     },
     "coverage_complete": false,
-    "editorial_outcome": "INSUFFICIENT_COVERAGE",
+    "editorial_outcome": "NEWS_ADDED",
     "curation_audit": {
       "SRC-004": {
         "status": "partial",
-        "reason": "Halaman utama nihil tanpa waktu pembaruan; kanal cadangan tidak dapat dibuka.",
         "discovered": null,
         "original_opened": 0,
         "eligible": 0,
@@ -37,6 +36,7 @@
         "duplicate": null,
         "rejected": null,
         "deferred_unverified": null,
+        "reason": "Halaman utama nihil tanpa waktu pembaruan; kanal cadangan tidak dapat dibuka.",
         "examples": [
           "https://www.bmkg.go.id/peringatan-dini/curah-hujan/nowcasting/35",
           "https://www.bmkg.go.id/alerts/nowcast/id"
@@ -44,22 +44,36 @@
       },
       "SRC-002": {
         "status": "partial",
-        "reason": "Indeks terbaru 08.37 WIB; pembukaan kandidat cuaca mengarah ke artikel lain. Belum ada pembaruan Benowo terverifikasi.",
         "discovered": null,
-        "original_opened": 1,
+        "original_opened": 3,
         "eligible": 0,
         "added": 0,
         "duplicate": null,
         "rejected": null,
-        "deferred_unverified": 1,
+        "deferred_unverified": 2,
+        "reason": "Indeks sampai 09.17 WIB; artikel cuaca adalah prakiraan; paginasi dan waktu artikel lain belum lengkap.",
         "examples": [
           "https://www.suarasurabaya.net/kelanakota/",
-          "https://www.suarasurabaya.net/kelanakota/2027/khofifah-pastikan-banjir-di-kota-batu-sudah-surut-total/"
+          "https://www.suarasurabaya.net/kelanakota/2027/hari-ini-sebagian-besar-jatim-berpotensi-hujan-mulai-ringan-hingga-lebat-disertai-petir/"
         ]
       },
-      "SRC-006": {
+      "SRC-009": {
         "status": "partial",
-        "reason": "Indeks Pemkot tidak menampilkan berita; Pusdalops memuat profil layanan; pencarian resmi belum memberi pembaruan segar.",
+        "discovered": null,
+        "original_opened": 3,
+        "eligible": 0,
+        "added": 0,
+        "duplicate": 2,
+        "rejected": null,
+        "deferred_unverified": 1,
+        "reason": "Dua indeks diperiksa; tautan kandidat banjir membuka artikel lain; waktu dan status belum terverifikasi.",
+        "examples": [
+          "https://www.detik.com/jatim/berita/indeks",
+          "https://www.detik.com/jatim/berita/d-8823573/kali-avour-meluap-jalan-desa-di-driyorejo-gresik-terendam-banjir"
+        ]
+      },
+      "local_discovery": {
+        "status": "partial",
         "discovered": null,
         "original_opened": 0,
         "eligible": 0,
@@ -67,15 +81,29 @@
         "duplicate": null,
         "rejected": null,
         "deferred_unverified": null,
+        "reason": "Pencarian menemukan laporan lama Benowo dan imbauan lama; belum ada informasi status baru.",
         "examples": [
-          "https://www.surabaya.go.id/id/berita",
-          "https://bpbd.surabaya.go.id/",
-          "https://bpbd.surabaya.go.id/view/pusdalops"
+          "https://www.suarasurabaya.net/kelanakota/2027/benowo-dan-pakal-surabaya-banjir-rel-kereta-api-tergenang/",
+          "https://www.surabaya.go.id/id/berita/26111/bpbd-surabaya-minta-warga-waspada-cuaca-ekstrem-hingga-4-januari-2027"
         ]
       },
-      "SRC-009": {
+      "SRC-012": {
         "status": "partial",
-        "reason": "Indeks berwaktu relatif; laporan awal Driyorejo melewati jendela P2 dan status banjir pagi ini belum terverifikasi.",
+        "discovered": null,
+        "original_opened": 0,
+        "eligible": 0,
+        "added": 0,
+        "duplicate": null,
+        "rejected": null,
+        "deferred_unverified": null,
+        "reason": "Beranda dan indeks menampilkan waktu relatif; tidak ada artikel ekonomi praktis yang terverifikasi.",
+        "examples": [
+          "https://www.cnbcindonesia.com/",
+          "https://www.cnbcindonesia.com/indeks"
+        ]
+      },
+      "SRC-013": {
+        "status": "partial",
         "discovered": null,
         "original_opened": 1,
         "eligible": 0,
@@ -83,39 +111,25 @@
         "duplicate": null,
         "rejected": null,
         "deferred_unverified": 1,
+        "reason": "Kanal menampilkan waktu relatif; ekstraksi artikel stok ponsel tidak memperlihatkan isi dan waktu terbit.",
         "examples": [
-          "https://www.detik.com/jatim/berita/indeks",
-          "https://www.detik.com/jatim/berita/d-8823573/kali-avour-meluap-jalan-desa-di-driyorejo-gresik-terendam-banjir"
+          "https://www.cnbcindonesia.com/tech",
+          "https://www.cnbcindonesia.com/tech/20270101205049-37-799128/jualan-hp-makin-susah-pedagang-itc-sebut-stok-kosong-di-mana-mana"
         ]
       },
       "SRC-008": {
         "status": "partial",
-        "reason": "Indeks tanpa jam; ekstraksi lima halaman asli tidak menampilkan waktu terbit dan isi untuk verifikasi.",
-        "discovered": null,
-        "original_opened": 5,
-        "eligible": 0,
-        "added": 0,
-        "duplicate": null,
-        "rejected": null,
-        "deferred_unverified": 5,
-        "examples": [
-          "https://inet.detik.com/indeks",
-          "https://inet.detik.com/games-news/d-8823663/sony-diam-diam-pakai-data-pengguna-playstation-untuk-latih-ai"
-        ]
-      },
-      "local_discovery": {
-        "status": "partial",
-        "reason": "Pencarian mobilitas, utilitas, keselamatan dan layanan belum memberi pembaruan terverifikasi; laporan warga bukan sumber tunggal.",
         "discovered": null,
         "original_opened": 1,
-        "eligible": 0,
-        "added": 0,
+        "eligible": 1,
+        "added": 1,
         "duplicate": null,
         "rejected": null,
         "deferred_unverified": null,
+        "reason": "Indeks tanpa jam; Sony terverifikasi pukul 07.14 WIB; cakupan artikel lain belum lengkap.",
         "examples": [
-          "https://www.detik.com/jatim/berita/d-8823573/kali-avour-meluap-jalan-desa-di-driyorejo-gresik-terendam-banjir",
-          "https://tribratanews.jatim.polri.go.id/jelang-nataru-2026-2027-satlantas-sidoarjo-perketat-penyekatan-dan-batasi-truk-besar"
+          "https://inet.detik.com/indeks",
+          "https://inet.detik.com/games-news/d-8823663/sony-diam-diam-pakai-data-pengguna-playstation-untuk-latih-ai"
         ]
       }
     },
@@ -125,9 +139,7 @@
       "SRC-005",
       "SRC-007",
       "SRC-010",
-      "SRC-011",
-      "SRC-012",
-      "SRC-013"
+      "SRC-011"
     ],
     "source_checkpoints": {
       "SRC-004": {
@@ -137,17 +149,63 @@
         "last_complete_successful_poll_at": "2027-01-02T02:14:20+07:00"
       }
     },
+    "source_streaks": {
+      "SRC-004": {
+        "count": 2,
+        "since_slot": "2027-01-02T09:00:00+07:00"
+      },
+      "SRC-002": {
+        "count": 0,
+        "since_slot": null,
+        "latest_index_time": "2027-01-02T09:17:00+07:00",
+        "unchanged_runs": 0
+      },
+      "SRC-009": {
+        "count": 2,
+        "since_slot": "2027-01-02T09:00:00+07:00"
+      },
+      "SRC-008": {
+        "count": 0,
+        "since_slot": null
+      },
+      "SRC-012": {
+        "count": 1,
+        "since_slot": "2027-01-02T10:00:00+07:00"
+      },
+      "SRC-013": {
+        "count": 1,
+        "since_slot": "2027-01-02T10:00:00+07:00"
+      },
+      "local_discovery": {
+        "count": 2,
+        "since_slot": "2027-01-02T09:00:00+07:00"
+      }
+    },
     "event_synthesis": {
       "multi_source_items": 0,
       "single_source_items": 0,
       "ugc_details_used": 0,
-      "skipped_for_budget": 0
+      "skipped_for_budget": null
     },
     "ai_insight": {
       "status": "skipped",
       "reason": "Bukan slot Insight AI."
     },
-    "note": "Jadwal sholat hari ini sudah ada. Tiga putaran riset; tidak ada item baru terverifikasi. Feed dan checkpoint tetap."
+    "withheld": [
+      {
+        "title": "Banjir Driyorejo",
+        "url": "https://www.detik.com/jatim/berita/d-8823573/kali-avour-meluap-jalan-desa-di-driyorejo-gresik-terendam-banjir",
+        "age_hours": null,
+        "reason": "Indeks memuat waktu relatif; tautan membuka artikel lain, sehingga waktu terbit dan status banjir belum terverifikasi."
+      },
+      {
+        "title": "Stok ponsel di ITC",
+        "url": "https://www.cnbcindonesia.com/tech/20270101205049-37-799128/jualan-hp-makin-susah-pedagang-itc-sebut-stok-kosong-di-mana-mana",
+        "age_hours": null,
+        "reason": "Ekstraksi artikel tidak memuat isi dan waktu terbit; tanggal URL bukan waktu terbit."
+      }
+    ],
+    "note": "Jadwal sholat sudah ada; prakiraan dan Insight AI tidak jatuh tempo. Checkpoint tidak berubah."
   },
   "recent_delivery_metadata": [
     {
@@ -239,7 +297,8 @@
       "canonical_url": "https://www.detik.com/jatim/hukum-dan-kriminal/d-8820923/siasat-guru-sd-surabaya-pakai-data-wali-murid-untuk-pinjol-hingga-rp-2-m",
       "category": "P2",
       "added_at": "2026-12-31T09:16:40+07:00",
-      "status": "in_feed"
+      "status": "removed",
+      "removed_at": "2027-01-02T09:49:01+07:00"
     },
     {
       "source_id": "SRC-002",
@@ -612,6 +671,33 @@
       "status": "removed",
       "sources": [],
       "removed_at": "2027-01-02T08:14:54+07:00"
+    },
+    {
+      "guid": "urn:surabaya-news:detikinet:8823663",
+      "category": "P2",
+      "source_id": "SRC-008",
+      "event_key": "playstation-pemberitahuan-privasi-penggunaan-data-ai-2027-01-02",
+      "source_time": "2027-01-02T07:14:00+07:00",
+      "canonical_url": "https://inet.detik.com/games-news/d-8823663/sony-diam-diam-pakai-data-pengguna-playstation-untuk-latih-ai",
+      "added_at": "2027-01-02T09:49:01+07:00",
+      "status": "in_feed",
+      "sources": [
+        {
+          "name": "detikINET",
+          "role": "lead",
+          "url": "https://inet.detik.com/games-news/d-8823663/sony-diam-diam-pakai-data-pengguna-playstation-untuk-latih-ai",
+          "source_time_wib": "2027-01-02T07:14:00+07:00"
+        }
+      ]
+    }
+  ],
+  "deferred_queue": [
+    {
+      "url": "https://www.detik.com/jatim/berita/d-8823573/kali-avour-meluap-jalan-desa-di-driyorejo-gresik-terendam-banjir",
+      "title": "Kali Avour Meluap, Jalan Desa di Driyorejo Gresik Terendam Banjir",
+      "source_id": "SRC-009",
+      "published_at": null,
+      "first_seen_at": "2027-01-02T09:49:01+07:00"
     }
   ]
 }
