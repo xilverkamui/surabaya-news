@@ -68,24 +68,9 @@
       ],
       "monitor": "four_hourly",
       "urls": [
-        "https://www.pdam-sby.go.id/"
+        "https://pdam-sby.go.id/"
       ],
-      "rules": "Website berita/pengumuman; buka artikel asli. P1 gangguan signifikan aktif; P2 pengumuman terencana; validasi area dan periode. Jangan simpulkan layanan normal dari ketiadaan berita."
-    },
-    {
-      "id": "SRC-006",
-      "name": "BPBD Surabaya",
-      "status": "active",
-      "classes": [
-        "P1",
-        "P2"
-      ],
-      "monitor": "hourly",
-      "urls": [
-        "https://bpbd.surabaya.go.id/",
-        "https://www.surabaya.go.id/id/berita"
-      ],
-      "rules": "Website resmi dan Pemkot; fallback Command Center 112, tidak bergantung Instagram. Cek kejadian aktif/imbauan; deduplikasi BMKG dan media."
+      "rules": "Jalur utama adalah pencarian web berita, bukan situs PDAM, karena situsnya sering tidak terbuka atau tidak memuat pengumuman baru. Pada slotnya, cari: gangguan air PAM Surya Sembada, PDAM Surabaya perbaikan pipa, air mati Surabaya. Buka artikel asli dari media tepercaya. Satu media sudah cukup sebagai sumber utama bila artikelnya mengutip pengumuman resmi atau humas PAM Surya Sembada. Situs resmi dibuka sekali sebagai pelengkap. P1 gangguan signifikan yang masih aktif; P2 pekerjaan terencana. Wajib ada wilayah terdampak dan periode atau estimasi selesai; abaikan kejadian lama. Jangan simpulkan layanan normal dari ketiadaan berita."
     },
     {
       "id": "SRC-007",
@@ -138,12 +123,12 @@
         "P1",
         "P2"
       ],
-      "monitor": "via_SRC-006",
+      "monitor": "via_local_discovery",
       "urls": [
         "https://www.instagram.com/call112surabaya/",
         "https://bpbd.surabaya.go.id/view/pusdalops"
       ],
-      "rules": "Gabung fallback SRC-006; tidak dipoll terpisah; verifikasi via Pemkot/BPBD/media tepercaya."
+      "rules": "Tidak dipoll terpisah; informasi darurat dicari melalui local_discovery dan diverifikasi lewat Pemkot, instansi terkait atau media tepercaya."
     },
     {
       "id": "SRC-011",
@@ -170,7 +155,7 @@
         "https://www.cnbcindonesia.com/",
         "https://www.cnbcindonesia.com/indeks"
       ],
-      "rules": "Uji daftar, WIB, URL asli, isi, freshness pada slot diagnostik berikutnya; catat hasil konklusif satu kali dan hentikan diagnostik berulang jika sudah konklusif. Tidak masuk feed sampai lulus dan disetujui. Fokus ekonomi sehari-hari, kebijakan, harga kebutuhan, layanan; skip trading, promosi dan opini."
+      "rules": "Uji daftar, WIB, URL asli, isi, freshness pada slot diagnostik berikutnya; catat hasil konklusif satu kali dan hentikan diagnostik berulang jika sudah konklusif. Tidak masuk feed sampai lulus dan disetujui. Fokus ekonomi sehari-hari, kebijakan, harga kebutuhan, layanan; skip trading, promosi dan opini. Tanggal di URL CNBC adalah waktu artikel dibuat, bukan waktu terbit; nilai freshness hanya dari tanggal dan jam terbit di halaman artikel."
     },
     {
       "id": "SRC-013",
@@ -183,7 +168,7 @@
       "urls": [
         "https://www.cnbcindonesia.com/tech"
       ],
-      "rules": "Uji daftar, WIB, URL asli, isi dan freshness pada slot diagnostik berikutnya; catat hasil konklusif satu kali dan hentikan diagnostik berulang jika sudah konklusif; tidak masuk feed sampai lulus dan disetujui. Kriteria teknologi nasional seperti SRC-008; deduplikasi lintas CNBC/detikINET."
+      "rules": "Uji daftar, WIB, URL asli, isi dan freshness pada slot diagnostik berikutnya; catat hasil konklusif satu kali dan hentikan diagnostik berulang jika sudah konklusif; tidak masuk feed sampai lulus dan disetujui. Kriteria teknologi nasional seperti SRC-008; deduplikasi lintas CNBC/detikINET. Tanggal di URL CNBC adalah waktu artikel dibuat, bukan waktu terbit; nilai freshness hanya dari tanggal dan jam terbit di halaman artikel."
     }
   ],
   "local_discovery": {

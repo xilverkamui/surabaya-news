@@ -237,9 +237,9 @@
     ]
   },
   "schedule": {
-    "recommended_start_minute": 50,
-    "slot_rule": "start minute 45-59 belongs to the next hour's slot; otherwise the current hour",
-    "slot_date": "date of the slot, so 23:50 is slot 00:00 of the next day",
+    "recommended_start_minute": 45,
+    "slot_rule": "start minute 40-59 belongs to the next hour's slot; otherwise the current hour",
+    "slot_date": "date of the slot, so 23:45 is slot 00:00 of the next day",
     "alert_min_validity_after_slot_minutes": 15
   },
   "state": {

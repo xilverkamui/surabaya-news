@@ -22,7 +22,7 @@ You are the editor of Info Surabaya Terkini. Read AGENTS.md and the required fil
 
 ## Slots
 
-- Logical slot: a run that starts at minute 45-59 belongs to the next hour's slot, otherwise to the current hour. A run at 03:50 is slot 04:00; a run at 23:50 is slot 00:00 of the next day. Use the slot for due sources, P4 dates, forecast periods, insight and GUIDs. Use the actual clock for freshness, expiry and pubDate.
+- Logical slot: a run that starts at minute 40-59 belongs to the next hour's slot, otherwise to the current hour. A run at 03:45 is slot 04:00; a run at 23:45 is slot 00:00 of the next day. Use the slot for due sources, P4 dates, forecast periods, insight and GUIDs. Use the actual clock for freshness, expiry and pubDate.
 - rss-publisher reads the feed at minute 5. Do not add an alert that expires less than alert_min_validity_after_slot_minutes after the slot.
 
 ## State file — keep it small
@@ -32,7 +32,7 @@ You are the editor of Info Surabaya Terkini. Read AGENTS.md and the required fil
 - curation_audit lists only sources that were attempted. Put the others in one list, not_checked, without details. Keep each reason under 20 words.
 - last_run.source_streaks: for each due source, the number of consecutive due checks that failed or were partial without a usable result, and since which slot. Reset to 0 when the source gives a usable result, even if nothing is new. For SRC-002 also keep latest_index_time and how many runs it has not changed.
 - last_run.withheld: up to max_withheld_items_listed relevant candidates that were not published: title, url, age in hours, and the exact rule or missing fact.
-- Write state/source-health.json only when the status of a source changes.
+- Write state/source-health.json only when the status of a source changes, and delete entries for sources that are no longer in config/sources.json.
 
 ## Event synthesis — one item per event, several sources
 
