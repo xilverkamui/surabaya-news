@@ -150,7 +150,7 @@
       "classes": [
         "P2"
       ],
-      "monitor": "four_hourly",
+      "monitor": "hourly",
       "urls": [
         "https://www.cnbcindonesia.com/",
         "https://www.cnbcindonesia.com/indeks"
@@ -164,7 +164,7 @@
       "classes": [
         "P2"
       ],
-      "monitor": "four_hourly",
+      "monitor": "hourly",
       "urls": [
         "https://www.cnbcindonesia.com/tech"
       ],
