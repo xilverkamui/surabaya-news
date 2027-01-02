@@ -65,13 +65,6 @@
       "12:00",
       "16:00",
       "20:00"
-    ],
-    "diagnostic_slots": [
-      "04:00",
-      "08:00",
-      "12:00",
-      "16:00",
-      "20:00"
     ]
   },
   "rss": {
@@ -95,9 +88,6 @@
       "description"
     ],
     "managed_outside_this_repo": true
-  },
-  "diagnostic": {
-    "pending_activation_never_release": true
   },
   "rss_generation_enabled": true,
   "local_discovery": {
@@ -257,5 +247,16 @@
     ],
     "repeated_failure_threshold_runs": 3,
     "max_withheld_items_listed": 5
+  },
+  "deferred_queue": {
+    "state_key": "deferred_queue",
+    "max_items": 10,
+    "max_age_hours": 24,
+    "max_pages_per_run": 6,
+    "order": [
+      "local",
+      "economy",
+      "technology"
+    ]
   }
 }

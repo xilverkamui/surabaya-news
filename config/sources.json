@@ -146,29 +146,29 @@
     {
       "id": "SRC-012",
       "name": "CNBC Indonesia Home",
-      "status": "diagnostic_only",
+      "status": "active",
       "classes": [
         "P2"
       ],
-      "monitor": "diagnostic_slots",
+      "monitor": "hourly",
       "urls": [
         "https://www.cnbcindonesia.com/",
         "https://www.cnbcindonesia.com/indeks"
       ],
-      "rules": "Uji daftar, WIB, URL asli, isi, freshness pada slot diagnostik berikutnya; catat hasil konklusif satu kali dan hentikan diagnostik berulang jika sudah konklusif. Tidak masuk feed sampai lulus dan disetujui. Fokus ekonomi sehari-hari, kebijakan, harga kebutuhan, layanan; skip trading, promosi dan opini. Tanggal di URL CNBC adalah waktu artikel dibuat, bukan waktu terbit; nilai freshness hanya dari tanggal dan jam terbit di halaman artikel."
+      "rules": "Aktivasi disetujui pengguna 2 Januari 2027. Buka indeks lalu artikel asli. Hanya ekonomi yang berdampak langsung pada warga: harga kebutuhan, BBM, tarif, pajak, bantuan, kebijakan dan layanan. Skip saham, trading, korporasi, riset, promosi, opini dan berita luar negeri tanpa dampak langsung. Tanggal di URL CNBC adalah waktu artikel dibuat, bukan waktu terbit; nilai freshness hanya dari tanggal dan jam terbit di halaman artikel. Cek setelah sumber lokal."
     },
     {
       "id": "SRC-013",
       "name": "CNBC Indonesia Tech",
-      "status": "diagnostic_only",
+      "status": "active",
       "classes": [
         "P2"
       ],
-      "monitor": "diagnostic_slots",
+      "monitor": "hourly",
       "urls": [
         "https://www.cnbcindonesia.com/tech"
       ],
-      "rules": "Uji daftar, WIB, URL asli, isi dan freshness pada slot diagnostik berikutnya; catat hasil konklusif satu kali dan hentikan diagnostik berulang jika sudah konklusif; tidak masuk feed sampai lulus dan disetujui. Kriteria teknologi nasional seperti SRC-008; deduplikasi lintas CNBC/detikINET. Tanggal di URL CNBC adalah waktu artikel dibuat, bukan waktu terbit; nilai freshness hanya dari tanggal dan jam terbit di halaman artikel."
+      "rules": "Aktivasi disetujui pengguna 2 Januari 2027. Kriteria sama dengan SRC-008. Buka artikel asli. Jika detikINET sudah memuat topik yang sama, jangan buat item baru. Skip judul sensasional yang isinya tidak memuat informasi praktis. Tanggal di URL CNBC adalah waktu artikel dibuat, bukan waktu terbit; nilai freshness hanya dari tanggal dan jam terbit di halaman artikel. Cek setelah sumber lokal."
     }
   ],
   "local_discovery": {
@@ -236,7 +236,7 @@
       "Setiap run cari topik dalam area prioritas; prioritaskan informasi 6 jam terakhir, tetapi 6 jam adalah urutan prioritas, bukan batas; berita sampai 24 jam tetap layak P2 sesuai guidelines/editorial-policy.md.",
       "Cari sumber primer yang dapat dibuka dan media lokal aktif SRC-002/SRC-009; buka halaman asli, verifikasi waktu, lokasi, status, dampak dan periode. Untuk kejadian lokal, halaman asli dari instansi resmi yang berwenang boleh menjadi sumber utama meski di luar registry; media tepercaya di luar registry boleh menjadi sumber pendukung, atau sumber utama bila dikonfirmasi satu sumber independen lain. Ikuti Penggabungan sumber per kejadian di guidelines/editorial-policy.md. Sumber tersebut tidak otomatis masuk polling reguler. Berita layanan PLN dapat masuk melalui sumber aktif yang mengutip pengumuman resmi terverifikasi meski SRC-007 belum aktif polling langsung.",
       "Info warga (UGC) hanya boleh menjadi detail pendukung berlabel \"Belum terkonfirmasi\" sesuai guidelines/editorial-policy.md, tidak pernah menjadi satu-satunya sumber. Jangan publish rumor, snippet pencarian, observasi cuaca lampau sebagai forecast, atau klaim normal/lancar bila data kosong. Catat keterbatasan akses; skip kategori kosong.",
-      "P1 hanya saat dampak signifikan, aktif, terverifikasi; P2 berita baru nonmendesak masuk pada polling setelah verifikasi tanpa menunggu slot; jangan duplikasi lintas pencarian dan polling. Jangan mengaktifkan polling SRC-007/011/012/013 melalui pencarian; halaman resmi PLN atau Satpas yang ditemukan, dapat dibuka dan terverifikasi tetap boleh dipakai untuk kejadian terkait. SRC-012/013 tetap diagnostik dan tidak dipakai; prakiraan hanya melalui SRC-003 P4 pada slot prakiraan.",
+      "P1 hanya saat dampak signifikan, aktif, terverifikasi; P2 berita baru nonmendesak masuk pada polling setelah verifikasi tanpa menunggu slot; jangan duplikasi lintas pencarian dan polling. Jangan mengaktifkan polling SRC-007/011 melalui pencarian; halaman resmi PLN atau Satpas yang ditemukan, dapat dibuka dan terverifikasi tetap boleh dipakai untuk kejadian terkait. Prakiraan hanya melalui SRC-003 P4 pada slot prakiraan.",
       "Fokus 04:00 antisipasi hari ini; 08:00 jam berangkat; 12:00 perkembangan siang; 16:00 jam pulang; 20:00 dampak hingga besok. Di jam lainnya tetap monitor P1/P2. Fokus bukan batas waktu rilis, kuota atau posting rangkuman."
     ]
   }
